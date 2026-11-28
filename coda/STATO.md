@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 28/11/2026, 15:17:54
+Ultimo controllo: 28/11/2026, 20:49:43
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -10,13 +10,13 @@ Ultimo controllo: 28/11/2026, 15:17:54
 
 | Quando | ID | Titolo | Instagram | Facebook | LinkedIn |
 |---|---|---|---|---|---|
-| 2026-11-29 11:00 | S01 | Sito del lunedì: il ristorante | manca_video | manca_video | manca_video |
+| 2026-12-05 11:00 | S01 | Sito del lunedì: il ristorante | manca_video | manca_video | manca_video |
 | 2026-11-30 18:30 | S07 | Sito del lunedì: il menu in PDF | manca_video | manca_video | manca_video |
 | 2026-12-01 18:30 | S05 | Il cliente delle 22 | manca_video | manca_video | manca_video |
 | 2026-12-02 18:30 | S03 | Il passaparola non basta | manca_video | manca_video | manca_video |
 | 2026-12-03 18:30 | S06 | WhatsApp, mail, DM | manca_video | manca_video | manca_video |
 | 2026-12-04 18:30 | S11 | Due idraulici | manca_video | manca_video | manca_video |
-| 2026-12-05 11:00 | R55 | Basta Instagram | da_programmare | da_programmare | programmato |
+| 2026-11-29 11:00 | R55 | Basta Instagram | da_programmare | da_programmare | programmato |
 | 2026-12-06 11:00 | R37 | Cosa misura l’INP | da_programmare | da_programmare | programmato |
 | 2026-12-07 18:30 | S04 | Sito del lunedì: l'agente immobiliare | manca_video | manca_video | manca_video |
 | 2026-12-08 18:30 | R39 | Accessibilita e microimprese | da_programmare | da_programmare | programmato |
@@ -40,7 +40,7 @@ Ultimo controllo: 28/11/2026, 15:17:54
 
 ### linkedin
 
-- 05/12/26, 11:00 · Basta Instagram per un'attività? Nel 2025 il 76,5% delle imprese itali
+- 29/11/26, 11:00 · 
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Accessibilità: le microimprese di servizi sono esenti dall'European Ac
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
@@ -49,13 +49,13 @@ Ultimo controllo: 28/11/2026, 15:17:54
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc
 - 16/12/26, 18:30 · Il titolo è la parte del sito che leggono tutti. Il resto, spesso no. 
 - 18/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
-- 19/12/26, 11:00 · 
+- 19/12/26, 11:00 · Cinque domande da fare a un'agenzia prima di firmare: 1. Chi lavora da
 
 
 ## Ultime sostituzioni automatiche
 
-- 21/11/2026, 21:00 · Correzione manuale preventiva: S01 "Sito del lunedì: il ristorante" ancora senza video la sera prima (quarto rinvio). Scambiato con R33 "Con cosa è fatto" (informativo, pilastro AI + mestiere, stesso slot 11:00, già su Buffer per LinkedIn): R33 esce il 2026-11-22 11:00, S01 passa al 2026-11-29 11:00 (scadenza video 29/11 09:00). Sequenza: R32 vero/falso normativa → R60 informativo prossimità → R26 A o B velocità → R33 informativo AI + mestiere → S10/sostituto. Scartato R31 "Banner cookie in regola" (A o B subito dopo l'A o B R26). Per 23/11 (S10 senza video) serve un sostituto 18:30 che non sia informativo: candidato R29 "Le voci nel menu" (quiz, oggi al 26/11). Attenzione: IG e FB ancora scollegati su Buffer, R33 esce solo su LinkedIn
 - 22/11/2026, 21:00 · Correzione manuale preventiva: S10 "Sito del lunedì: audit su richiesta" ancora senza video la sera prima. Rotazione a tre: R29 "Le voci nel menu" (quiz, UX/Hick-Hyman, già su Buffer su tutti e tre i canali, daAggiornare) esce il 2026-11-23 18:30; S10 passa a lunedì 2026-12-21 18:30 (resta un "Sito del lunedì", scadenza video 21/12 16:30); R65 "AI nelle imprese" (informativo, AI + mestiere, pronto) passa al 2026-11-26 18:30, così si allontana anche da R47 "Imprese che usano l'AI" (18/12). Sequenza: R60 informativo prossimità → R26 A o B velocità → R33 informativo AI + mestiere → R29 quiz UX → S03/sostituto. Niente doppioni di formato di fila. Scartato R31 "Banner cookie in regola" (A o B subito dopo l'A o B R26 di due giorni fa, e slot 11:00). Per 24/11 (S03 senza video) serve un sostituto 18:30 non quiz: candidato R50 "La X del banner" (informativo, 2/12). Attenzione: IG e FB ancora scollegati su Buffer, R33 è uscito solo su LinkedIn
 - 24/11/2026, 16:57:19 · S03 "Il passaparola non basta" (mancava il materiale) spostato al 2026-12-02 18:30; al suo posto il 2026-11-24 18:30 esce R50 "La X del banner"
 - 25/11/2026, 16:44:16 · S11 "Due idraulici" (mancava il materiale) spostato al 2026-12-04 18:30; al suo posto il 2026-11-25 18:30 esce R36 "Il nome su Maps"
 - 26/11/2026, 21:00 · Correzione manuale preventiva: S12 "10 giorni in 40 secondi" ancora senza video la sera prima. Rotazione a tre: R43 "Tre mesi" (informativo, pilastro velocità/metodo dieci giorni, stesso tema di S12, già su Buffer per LinkedIn) esce il 2026-11-27 18:30; S12 passa a domenica 2026-12-13 11:00 (scadenza video 13/12 09:00); R55 "Basta Instagram" (informativo, prossimità/sito vs social) passa al 2026-12-05 11:00, così tra S11 (4/12) e S04 (7/12) resta un contenuto pronto. Sequenza: R36 A o B prossimità → R65 informativo AI + mestiere → R43 informativo velocità → R31 A o B cookie → S01/sostituto. Scartati R39 e R44 (quiz di normativa subito prima dell'A o B cookie R31) e R47 (AI subito dopo R65). Attenzione: IG e FB ancora scollegati su Buffer, R43 esce solo su LinkedIn
+- 28/11/2026, 21:00 · Correzione manuale preventiva: S01 "Sito del lunedì: il ristorante" ancora senza video la sera prima (quinto rinvio). Scambiato con R55 "Basta Instagram" (informativo, pilastro prossimità/sito vs social, stesso slot 11:00, già su Buffer per LinkedIn, daAggiornare): R55 esce il 2026-11-29 11:00, S01 passa a sabato 2026-12-05 11:00 (scadenza video 5/12 09:00). Sequenza: R65 informativo AI + mestiere → R43 informativo velocità → R31 A o B cookie → R55 informativo prossimità → S07/sostituto. Prossimità assente dal 25/11 (R36). Scartati R37 "Cosa misura l'INP" (velocità subito dopo R43) e R42 "Google guarda il telefono" (vero/falso tecnico dopo l'A o B R31). Controllo del 27/11 non eseguito. Attenzione: IG e FB ancora scollegati su Buffer, R55 esce solo su LinkedIn. Per 30/11 (S07 senza video) serve un sostituto 18:30 non informativo: candidato R39 "Accessibilita e microimprese" (quiz)
