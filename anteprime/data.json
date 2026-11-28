@@ -1,74 +1,12 @@
 {
- "aggiornato": "2026-11-26T19:50+00:00",
+ "aggiornato": "2026-11-28T19:50+00:00",
  "contenuti": [
-  {
-   "id": "R43",
-   "titolo": "Tre mesi",
-   "tipo": "reel",
-   "quando": "2026-11-27 18:30",
-   "dueAt": "2026-11-27T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R43_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R43.mp4",
-   "durata": 24,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Tre mesi per un sito? Dieci giorni, non tre mesi.\nConsegnare in dieci giorni è dire al cliente: il tuo tempo conta quanto il nostro. La velocità non è una scorciatoia, è metodo.\n#velocita #metodo #sitiweb #bottegadigitale #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Tre mesi per un sito? Dieci giorni, non tre mesi.\n\nConsegnare in dieci giorni vuol dire: il tuo tempo conta quanto il nostro.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Perché un sito dovrebbe richiedere tre mesi?\n\nSpesso il tempo non va nel lavoro, va nelle attese: riunioni, approvazioni, passaggi di mano.\n\nConsegnare in dieci giorni è dire al cliente: il tuo tempo conta quanto il nostro. Non è una scorciatoia: è un metodo, con un calendario preciso e due round di revisione.\n\nVeloci, non frettolosi.\n\n#Metodo #PMI #WebDesign",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R31",
-   "titolo": "Banner cookie in regola",
-   "tipo": "reel",
-   "quando": "2026-11-28 11:00",
-   "dueAt": "2026-11-28T10:00:00.000Z",
-   "slide": [],
-   "poster": "img/R31_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R31.mp4",
-   "durata": 30,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Quale banner cookie è in regola? A o B nei commenti.\nUn indizio: per chiudere serve un comando preciso. E nel video c'è una pratica che molti siti usano ancora e che non è ammessa. Fonte: Garante Privacy, linee guida 2021.\n#cookie #privacy #gdpr #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Due banner dei cookie: uno ha solo \"Accetta tutto\", l'altro ha anche \"Rifiuta\". Quale è in regola, A o B?",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Un banner cookie in regola deve permettere di chiudere o rifiutare con la stessa facilità con cui si accetta. Chiudere con la X equivale a rifiutare.\n\nE bloccare il sito finché l'utente non accetta (il cosiddetto cookie wall) non è ammesso. (Garante Privacy, linee guida 2021)\n\nMolti siti aziendali usano ancora banner con il solo \"Accetta tutto\". È uno dei controlli che facciamo prima di mettere online un sito.\n\nInformazione generale, non è una consulenza legale.\n\n#GDPR #Cookie #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
   {
    "id": "S01",
    "titolo": "Sito del lunedì: il ristorante",
    "tipo": "reel",
-   "quando": "2026-11-29 11:00",
-   "dueAt": "2026-11-29T10:00:00.000Z",
+   "quando": "2026-12-05 11:00",
+   "dueAt": "2026-12-05T10:00:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -121,6 +59,12 @@
      "a": "2026-11-29 11:00",
      "conContenuto": "R33",
      "manuale": true
+    },
+    {
+     "il": "2026-11-28T20:00:00.000Z",
+     "da": "2026-11-29 11:00",
+     "a": "2026-12-05 11:00",
+     "conContenuto": "R55"
     }
    ]
   },
@@ -316,8 +260,8 @@
    "id": "R55",
    "titolo": "Basta Instagram",
    "tipo": "reel",
-   "quando": "2026-12-05 11:00",
-   "dueAt": "2026-12-05T10:00:00.000Z",
+   "quando": "2026-11-29 11:00",
+   "dueAt": "2026-11-29T10:00:00.000Z",
    "slide": [],
    "poster": "img/R55_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R55.mp4",
@@ -754,7 +698,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'intelligenza artificiale. Il doppio del 2024. (Istat, Imprese e ICT)\n\nMa la media nasconde una frattura: nelle grandi imprese siamo al 53,1%, nelle PMI al 15,7%.\n\nNon è una questione di budget. Molte automazioni utili a una piccola attività costano meno di un abbonamento software.\n\n#IntelligenzaArtificiale #Istat #PMI",
      "formato": "video",
      "errore": null
@@ -785,7 +729,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Chi lavora davvero al progetto?\n2. A chi è intestato il dominio?\n3. Con quale tecnologia, e perché?\n4. Quando si pensa a Google?\n5. Cosa succede dopo il lancio?\n\nLe nostre risposte: Lorenzo e Tommaso. A te. Next.js, codice scritto a mano. Dal primo giorno. Supporto post-lancio, incluso.\n\nPrezzi pubblici, tempi reali, limiti chiari.\n\n#PMI #Consigli #WebDesign",
      "formato": "video",
      "errore": null
@@ -1478,6 +1422,68 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50).\n\nÈ il motivo per cui una landing page funziona: una pagina, un obiettivo, un bottone. Niente menu con quindici voci, niente distrazioni.\n\nQuando l'obiettivo è farsi contattare, ogni elemento che non porta lì è un ostacolo.\n\n#LandingPage #UX #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R69",
+   "titolo": "Errori di accessibilita",
+   "tipo": "reel",
+   "quando": "2027-01-11 18:30",
+   "dueAt": "2027-01-11T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R69_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R69.mp4",
+   "durata": 29,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Il milione di siti più visitati al mondo: quante home page hanno errori di accessibilità? Il 25%, il 60% o il 95,9%?\nRispondi nei commenti. Nel video la risposta e l'errore più comune, quello che si vede a occhio nudo. Fonte: WebAIM Million.\n#accessibilita #webaim #webdesign #sitiweb #pmiitaliane",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Il milione di siti più visitati al mondo: quante home page hanno errori di accessibilità? Il 25%, il 60% o il 95,9%?\n\nScrivi la tua.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Il 95,9% delle home page del milione di siti più visitati al mondo ha errori di accessibilità rilevabili automaticamente. (WebAIM Million)\n\nL'errore più comune? Testo a basso contrasto, presente nell'83,9% delle home page.\n\nÈ anche il più facile da correggere. Basta scegliere colori pensando a chi legge, non solo a come appare in una presentazione.\n\n#Accessibilità #WebAIM #WebDesign",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R71",
+   "titolo": "La scheda Google",
+   "tipo": "reel",
+   "quando": "2027-01-12 18:30",
+   "dueAt": "2027-01-12T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R71_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R71.mp4",
+   "durata": 30,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Quale scheda Google ti fa scegliere? A o B nei commenti.\nOrari aggiornati, anche quelli stagionali. Nel video un errore frequente che crea problemi su Maps. Fonte: linee guida del Profilo dell'Attività di Google.\n#googlebusiness #googlemaps #seolocale #pmiitaliane #bologna",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Due schede Google della stessa attività: una con orari aggiornati, una senza. Quale ti fa scegliere, A o B?",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una delle prime cose che il cliente guarda su Maps prima di muoversi.\n\nE un'altra regola spesso ignorata: una sola scheda per sede. I doppioni confondono Google e creano problemi su Maps. (Google, linee guida del Profilo dell'Attività)\n\nControlla la tua scheda oggi: orari di Natale compresi.\n\n#GoogleMaps #SEOLocale #PMI",
      "formato": "video",
      "errore": null
     }
