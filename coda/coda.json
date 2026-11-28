@@ -1706,8 +1706,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-11-29 11:00",
-      "dueAt": "2026-11-29T10:00:00.000Z",
+      "quando": "2026-12-05 11:00",
+      "dueAt": "2026-12-05T10:00:00.000Z",
       "nota": "Da girare: Lorenzo in camera + registrazione schermo del sito fittizio «Osteria del Portico» (da creare, niente siti reali). Quando il video è pronto va in media/strategia/S01.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -1754,6 +1754,12 @@
           "a": "2026-11-29 11:00",
           "conContenuto": "R33",
           "manuale": true
+        },
+        {
+          "il": "2026-11-28T20:00:00.000Z",
+          "da": "2026-11-29 11:00",
+          "a": "2026-12-05 11:00",
+          "conContenuto": "R55"
         }
       ]
     },
@@ -1935,8 +1941,8 @@
       "titolo": "Basta Instagram",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2026-12-05 11:00",
-      "dueAt": "2026-12-05T10:00:00.000Z",
+      "quando": "2026-11-29 11:00",
+      "dueAt": "2026-11-29T10:00:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Basta Instagram?\nNel 2025 il 76,5% delle imprese italiane ha un sito, il 59% usa i social (fonte: Istat). Instagram è un profilo. Il sito è casa tua: un sito che ti fa prendere sul serio, trovato su Google, aggiornabile da te.\n#instagram #sitiweb #pmiitaliane #istat #bologna",
@@ -1953,7 +1959,8 @@
           "video": "media/reel/R55.mp4",
           "stato": "programmato",
           "bufferId": "6b088d803accdac92cf6a9df",
-          "programmatoIl": "2026-11-26T19:50:25.086Z"
+          "programmatoIl": "2026-11-26T19:50:25.086Z",
+          "daAggiornare": true
         }
       }
     },
