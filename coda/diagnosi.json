@@ -729,6 +729,32 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b0b30561a50ad40506141b7",
+        "dueAt": "2026-11-29T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Basta Instagram per un'attività?\n\nNel 2025 il 76,5% delle im",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b0ae291b8ec87c6cecf7900",
+        "dueAt": "2026-12-19T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Ch",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b0a21242a2e4f66cae6caba",
         "dueAt": "2026-12-18T17:30:00.000Z",
         "sentAt": null,
@@ -746,19 +772,6 @@
         "dueAt": "2026-12-16T17:30:00.000Z",
         "sentAt": null,
         "text": "Il titolo è la parte del sito che leggono tutti. Il resto, s",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b088d803accdac92cf6a9df",
-        "dueAt": "2026-12-05T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Basta Instagram per un'attività?\n\nNel 2025 il 76,5% delle im",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -837,19 +850,6 @@
         "dueAt": "2026-12-06T10:00:00.000Z",
         "sentAt": null,
         "text": "INP, Interaction to Next Paint, misura quanto il sito rispon",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6aee4fb4af7e526d43e50cad",
-        "dueAt": "2026-11-28T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Un banner cookie in regola deve permettere di chiudere o rif",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1083,6 +1083,19 @@
         "via": "buffer"
       },
       {
+        "id": "6aee4fb4af7e526d43e50cad",
+        "dueAt": "2026-11-28T10:00:00.000Z",
+        "sentAt": "2026-11-28T10:02:53.077Z",
+        "text": "Un banner cookie in regola deve permettere di chiudere o rif",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
         "id": "6aecddd2845dce9f7663b861",
         "dueAt": "2026-11-06T17:30:00.000Z",
         "sentAt": "2026-11-06T17:31:36.485Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6ae3a39ba50b3f7a41939da7",
-        "dueAt": "2026-10-30T17:30:00.000Z",
-        "sentAt": "2026-10-30T17:32:02.412Z",
-        "text": "Perché si chiama Dieci Bottega?\nDieci: dieci giorni dal brie",
-        "channelService": "instagram",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Fri, 27 Nov 2026 15:12:47 GMT 2888614",
-    "media/reel/R07.mp4": "200 Fri, 27 Nov 2026 15:12:47 GMT 3173777",
-    "index.html": "200 Fri, 27 Nov 2026 15:12:46 GMT 104461"
+    "media/reel/R02.mp4": "200 Sat, 28 Nov 2026 19:51:59 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sat, 28 Nov 2026 19:51:59 GMT 3173777",
+    "index.html": "200 Sat, 28 Nov 2026 19:51:59 GMT 104461"
   }
 }

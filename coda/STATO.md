@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 28/11/2026, 20:49:43
+Ultimo controllo: 28/11/2026, 23:48:06
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 28/11/2026, 20:49:43
 
 ### linkedin
 
-- 29/11/26, 11:00 · 
+- 29/11/26, 11:00 · Basta Instagram per un'attività? Nel 2025 il 76,5% delle imprese itali
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Accessibilità: le microimprese di servizi sono esenti dall'European Ac
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
