@@ -1770,8 +1770,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-11-30 18:30",
-      "dueAt": "2026-11-30T17:30:00.000Z",
+      "quando": "2026-12-14 18:30",
+      "dueAt": "2026-12-14T17:30:00.000Z",
       "nota": "Da girare: Lorenzo in camera + registrazione schermo da telefono: menu PDF vs menu HTML su trattoria fittizia. Quando il video è pronto va in media/strategia/S07.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -1796,6 +1796,13 @@
           "da": "2026-11-16 18:30",
           "a": "2026-11-30 18:30",
           "conContenuto": "R34",
+          "manuale": true
+        },
+        {
+          "il": "2026-11-29T20:00:00.000Z",
+          "da": "2026-11-30 18:30",
+          "a": "2026-12-14 18:30",
+          "conContenuto": "R39",
           "manuale": true
         }
       ]
@@ -2038,8 +2045,8 @@
       "titolo": "Accessibilita e microimprese",
       "formato": "Quiz",
       "tipo": "reel",
-      "quando": "2026-12-08 18:30",
-      "dueAt": "2026-12-08T17:30:00.000Z",
+      "quando": "2026-11-30 18:30",
+      "dueAt": "2026-11-30T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Accessibilità: le microimprese di servizi sono esenti. Ma sotto quanti dipendenti? 10, 50 o 250?\nRispondi nei commenti. Nel video la soglia esatta e un \"ma attenzione\" da non sottovalutare. Fonte: European Accessibility Act, D.Lgs. 82/2022.\n#accessibilita #eaa #pmiitaliane #sitiweb #ecommerce",
@@ -2056,7 +2063,8 @@
           "video": "media/reel/R39.mp4",
           "stato": "programmato",
           "bufferId": "6afb5e7f3509d4c5b87d6b9d",
-          "programmatoIl": "2026-11-16T19:50:23.933Z"
+          "programmatoIl": "2026-11-16T19:50:23.933Z",
+          "daAggiornare": true
         }
       }
     },
@@ -2203,8 +2211,8 @@
       "titolo": "Banner cookie dopo sei mesi",
       "formato": "Quiz",
       "tipo": "reel",
-      "quando": "2026-12-14 18:30",
-      "dueAt": "2026-12-14T17:30:00.000Z",
+      "quando": "2026-12-08 18:30",
+      "dueAt": "2026-12-08T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Il banner dei cookie si può riproporre dopo quanto? Un mese, sei mesi o un anno?\nRispondi nei commenti. Nel video la regola, e perché riproporlo apposta per strappare un sì non è una furbizia. Fonte: Garante Privacy, FAQ cookie 2021.\n#cookie #privacy #gdpr #sitiweb #pmiitaliane",
@@ -2221,7 +2229,8 @@
           "video": "media/reel/R44.mp4",
           "stato": "programmato",
           "bufferId": "6b063915c4ff71faa8249f6e",
-          "programmatoIl": "2026-11-25T01:25:41.962Z"
+          "programmatoIl": "2026-11-25T01:25:41.962Z",
+          "daAggiornare": true
         }
       }
     },
