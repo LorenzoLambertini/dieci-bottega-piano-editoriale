@@ -729,10 +729,36 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b0b30561a50ad40506141b7",
-        "dueAt": "2026-11-29T10:00:00.000Z",
+        "id": "6b0c81ec29c771e720d099da",
+        "dueAt": "2026-12-08T17:30:00.000Z",
         "sentAt": null,
-        "text": "Basta Instagram per un'attività?\n\nNel 2025 il 76,5% delle im",
+        "text": "Se un utente ha rifiutato i cookie, il banner non va ripropo",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b0c81eb7409e3e862a83638",
+        "dueAt": "2026-11-30T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Accessibilità: le microimprese di servizi sono esenti dall'E",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b0c34c0ccd8867028fef651",
+        "dueAt": "2026-12-20T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Solo il 37% delle aziende risponde a un nuovo contatto entro",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -794,19 +820,6 @@
         "via": "buffer"
       },
       {
-        "id": "6b063915c4ff71faa8249f6e",
-        "dueAt": "2026-12-14T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Se un utente ha rifiutato i cookie, il banner non va ripropo",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
         "id": "6b019d2b846b0ee9070e9c08",
         "dueAt": "2026-12-12T10:00:00.000Z",
         "sentAt": null,
@@ -833,19 +846,6 @@
         "via": "buffer"
       },
       {
-        "id": "6afb5e7f3509d4c5b87d6b9d",
-        "dueAt": "2026-12-08T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Accessibilità: le microimprese di servizi sono esenti dall'E",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
         "id": "6af851024b28296eb1572a9f",
         "dueAt": "2026-12-06T10:00:00.000Z",
         "sentAt": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b0b30561a50ad40506141b7",
+        "dueAt": "2026-11-29T10:00:00.000Z",
+        "sentAt": "2026-11-29T10:00:42.901Z",
+        "text": "Basta Instagram per un'attività?\n\nNel 2025 il 76,5% delle im",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b088d80f0a96d0f2186ec78",
         "dueAt": "2026-11-27T17:30:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6ae3a39c1026f5c4e0c05d06",
-        "dueAt": "2026-10-30T17:30:00.000Z",
-        "sentAt": "2026-10-30T17:31:08.121Z",
-        "text": "Perché ci chiamiamo Dieci Bottega.\n\nDieci, come i giorni dal",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Sat, 28 Nov 2026 19:51:59 GMT 2888614",
-    "media/reel/R07.mp4": "200 Sat, 28 Nov 2026 19:51:59 GMT 3173777",
-    "index.html": "200 Sat, 28 Nov 2026 19:51:59 GMT 104461"
+    "media/reel/R02.mp4": "200 Sun, 29 Nov 2026 19:52:03 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sun, 29 Nov 2026 19:52:04 GMT 3173777",
+    "index.html": "200 Sun, 29 Nov 2026 19:52:03 GMT 104461"
   }
 }

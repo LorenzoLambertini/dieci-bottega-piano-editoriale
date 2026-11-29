@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 29/11/2026, 20:50:04
+Ultimo controllo: 30/11/2026, 00:08:34
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,9 +40,9 @@ Ultimo controllo: 29/11/2026, 20:50:04
 
 ### linkedin
 
-- 30/11/26, 18:30 · 
+- 30/11/26, 18:30 · Accessibilità: le microimprese di servizi sono esenti dall'European Ac
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
-- 08/12/26, 18:30 · 
+- 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
 - 12/12/26, 11:00 · Vero. Si chiama mobile-first indexing: Google usa la versione mobile d
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc

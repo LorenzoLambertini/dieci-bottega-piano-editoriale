@@ -1,12 +1,34 @@
 {
   "linkedin": [
     {
+      "id": "6b0c81eb7409e3e862a83638",
+      "dueAt": "2026-11-30T17:30:00.000Z",
+      "text": "Accessibilità: le microimprese di servizi sono esenti dall'European Accessibility Act. Microimpresa significa meno di 10 dipendenti e fatturato o bilancio fino a 2 milioni.\n\nAttenzione però: l'esenzione riguarda i servizi, non i prodotti. Chi vende prodotti rientrati nella norma non è esente per il solo fatto di essere piccolo.\n\nPrima di dire \"non mi riguarda\", conviene verificare.\n\nInformazione generale, non è una consulenza legale.\n\n#Accessibilità #EAA #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R39.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6af851024b28296eb1572a9f",
       "dueAt": "2026-12-06T10:00:00.000Z",
       "text": "INP, Interaction to Next Paint, misura quanto il sito risponde quando lo tocchi. Un valore buono è sotto i 200 millisecondi. (web.dev, Core Web Vitals)\n\nÈ la metrica più ignorata: un sito può caricare velocemente e poi \"impastarsi\" a ogni tocco, per colpa di script pesanti, chat, pixel di tracciamento.\n\nPer chi lo usa, la sensazione è una sola: questo sito non funziona.\n\n#CoreWebVitals #Performance #UX",
       "assets": [
         {
           "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R37.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b0c81ec29c771e720d099da",
+      "dueAt": "2026-12-08T17:30:00.000Z",
+      "text": "Se un utente ha rifiutato i cookie, il banner non va riproposto prima di sei mesi, salvo cambiamenti nel trattamento. (Garante Privacy, FAQ cookie 2021)\n\nRiproporlo apposta a ogni visita per strappare un sì è considerato illecito.\n\nÈ uno di quei dettagli che i plugin gratuiti spesso sbagliano di default.\n\nInformazione generale, non è una consulenza legale.\n\n#GDPR #Cookie #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R44.mp4",
           "tipo": "video/mp4"
         }
       ]
