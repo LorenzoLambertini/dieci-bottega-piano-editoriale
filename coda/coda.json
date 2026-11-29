@@ -2382,7 +2382,9 @@
         "linkedin": {
           "testo": "Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. Il tempo medio di risposta è di 42 ore: quasi due giorni. (Harvard Business Review)\n\nNel frattempo il cliente ha scritto ad altri tre.\n\nLa velocità di risposta è il vantaggio competitivo più economico che esista. Basta un modulo che arriva al telefono giusto e un promemoria se nessuno ha risposto.\n\n#Vendite #Lead #PMI",
           "video": "media/reel/R49.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b0c34c0ccd8867028fef651",
+          "programmatoIl": "2026-11-29T14:20:48.380Z"
         }
       }
     },

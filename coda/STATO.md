@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 28/11/2026, 23:48:06
+Ultimo controllo: 29/11/2026, 15:20:48
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -16,7 +16,6 @@ Ultimo controllo: 28/11/2026, 23:48:06
 | 2026-12-02 18:30 | S03 | Il passaparola non basta | manca_video | manca_video | manca_video |
 | 2026-12-03 18:30 | S06 | WhatsApp, mail, DM | manca_video | manca_video | manca_video |
 | 2026-12-04 18:30 | S11 | Due idraulici | manca_video | manca_video | manca_video |
-| 2026-11-29 11:00 | R55 | Basta Instagram | da_programmare | da_programmare | programmato |
 | 2026-12-06 11:00 | R37 | Cosa misura l’INP | da_programmare | da_programmare | programmato |
 | 2026-12-07 18:30 | S04 | Sito del lunedì: l'agente immobiliare | manca_video | manca_video | manca_video |
 | 2026-12-08 18:30 | R39 | Accessibilita e microimprese | da_programmare | da_programmare | programmato |
@@ -31,16 +30,16 @@ Ultimo controllo: 28/11/2026, 23:48:06
 | 2026-12-17 18:30 | S02 | Il numero che non si clicca | manca_video | manca_video | manca_video |
 | 2026-12-18 18:30 | R47 | Imprese che usano l’AI | da_programmare | da_programmare | programmato |
 | 2026-12-19 11:00 | R63 | Cinque domande | da_programmare | da_programmare | programmato |
-| 2026-12-20 11:00 | R49 | Chi risponde entro un’ora | da_programmare | da_programmare | da_programmare |
+| 2026-12-20 11:00 | R49 | Chi risponde entro un’ora | da_programmare | da_programmare | programmato |
 | 2026-12-21 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | da_programmare |
 | 2026-12-23 18:30 | R68 | Il giorno undici | da_programmare | da_programmare | da_programmare |
+| 2026-12-24 18:30 | R52 | Le foto stock | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 29/11/26, 11:00 · Basta Instagram per un'attività? Nel 2025 il 76,5% delle imprese itali
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Accessibilità: le microimprese di servizi sono esenti dall'European Ac
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
@@ -50,6 +49,7 @@ Ultimo controllo: 28/11/2026, 23:48:06
 - 16/12/26, 18:30 · Il titolo è la parte del sito che leggono tutti. Il resto, spesso no. 
 - 18/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
 - 19/12/26, 11:00 · Cinque domande da fare a un'agenzia prima di firmare: 1. Chi lavora da
+- 20/12/26, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche
