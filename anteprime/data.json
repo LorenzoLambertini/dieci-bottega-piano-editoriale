@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T19:50+00:00",
+ "aggiornato": "2026-11-29T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -72,8 +72,8 @@
    "id": "S07",
    "titolo": "Sito del lunedì: il menu in PDF",
    "tipo": "reel",
-   "quando": "2026-11-30 18:30",
-   "dueAt": "2026-11-30T17:30:00.000Z",
+   "quando": "2026-12-14 18:30",
+   "dueAt": "2026-12-14T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -104,6 +104,13 @@
      "da": "2026-11-16 18:30",
      "a": "2026-11-30 18:30",
      "conContenuto": "R34",
+     "manuale": true
+    },
+    {
+     "il": "2026-11-29T20:00:00.000Z",
+     "da": "2026-11-30 18:30",
+     "a": "2026-12-14 18:30",
+     "conContenuto": "R39",
      "manuale": true
     }
    ]
@@ -257,37 +264,6 @@
    ]
   },
   {
-   "id": "R55",
-   "titolo": "Basta Instagram",
-   "tipo": "reel",
-   "quando": "2026-11-29 11:00",
-   "dueAt": "2026-11-29T10:00:00.000Z",
-   "slide": [],
-   "poster": "img/R55_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R55.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Basta Instagram?\nNel 2025 il 76,5% delle imprese italiane ha un sito, il 59% usa i social (fonte: Istat). Instagram è un profilo. Il sito è casa tua: un sito che ti fa prendere sul serio, trovato su Google, aggiornabile da te.\n#instagram #sitiweb #pmiitaliane #istat #bologna",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Basta Instagram per un'attività?\n\nInstagram è un profilo, il sito è casa tua. Chi ti cerca su Google deve trovarti lì, non solo sui social.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Basta Instagram per un'attività?\n\nNel 2025 il 76,5% delle imprese italiane con almeno 10 addetti ha un sito, mentre il 59% usa i social. (Istat)\n\nInstagram è un profilo: le regole le decide la piattaforma, e chi ti cerca su Google non ti trova lì. Il sito è casa tua: trovato su Google, aggiornabile da te, con i tuoi contenuti e i tuoi contatti.\n\nI social portano persone. Il sito le fa diventare clienti.\n\n#Instagram #SitiWeb #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R37",
    "titolo": "Cosa misura l’INP",
    "tipo": "reel",
@@ -368,8 +344,8 @@
    "id": "R39",
    "titolo": "Accessibilita e microimprese",
    "tipo": "reel",
-   "quando": "2026-12-08 18:30",
-   "dueAt": "2026-12-08T17:30:00.000Z",
+   "quando": "2026-11-30 18:30",
+   "dueAt": "2026-11-30T17:30:00.000Z",
    "slide": [],
    "poster": "img/R39_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R39.mp4",
@@ -554,8 +530,8 @@
    "id": "R44",
    "titolo": "Banner cookie dopo sei mesi",
    "tipo": "reel",
-   "quando": "2026-12-14 18:30",
-   "dueAt": "2026-12-14T17:30:00.000Z",
+   "quando": "2026-12-08 18:30",
+   "dueAt": "2026-12-08T17:30:00.000Z",
    "slide": [],
    "poster": "img/R44_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R44.mp4",
@@ -760,7 +736,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. Il tempo medio di risposta è di 42 ore: quasi due giorni. (Harvard Business Review)\n\nNel frattempo il cliente ha scritto ad altri tre.\n\nLa velocità di risposta è il vantaggio competitivo più economico che esista. Basta un modulo che arriva al telefono giusto e un promemoria se nessuno ha risposto.\n\n#Vendite #Lead #PMI",
      "formato": "video",
      "errore": null
@@ -1484,6 +1460,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una delle prime cose che il cliente guarda su Maps prima di muoversi.\n\nE un'altra regola spesso ignorata: una sola scheda per sede. I doppioni confondono Google e creano problemi su Maps. (Google, linee guida del Profilo dell'Attività)\n\nControlla la tua scheda oggi: orari di Natale compresi.\n\n#GoogleMaps #SEOLocale #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R72",
+   "titolo": "Parole chiave e AI",
+   "tipo": "reel",
+   "quando": "2027-01-13 18:30",
+   "dueAt": "2027-01-13T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R72_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R72.mp4",
+   "durata": 29,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Vero o falso: \"Ripetere le parole chiave ti fa citare dalle AI.\"\nVota nei commenti. Nel video cosa funziona davvero secondo lo studio sulla GEO, e quanto può pesare.\n#geo #seo #intelligenzaartificiale #verofalso #sitiweb",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Vero o falso: \"Ripetere le parole chiave ti fa citare dall'intelligenza artificiale.\"\n\nVota qui sotto.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti, citazioni e dati: nello studio di Aggarwal et al. (KDD 2024) hanno portato fino al 40% di visibilità in più nelle risposte generate.\n\nLe vecchie scorciatoie della SEO qui non pagano. Paga la sostanza.\n\n#GEO #SEO #Contenuti",
      "formato": "video",
      "errore": null
     }
