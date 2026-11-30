@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T19:50+00:00",
+ "aggiornato": "2026-11-30T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -119,8 +119,8 @@
    "id": "S05",
    "titolo": "Il cliente delle 22",
    "tipo": "reel",
-   "quando": "2026-12-01 18:30",
-   "dueAt": "2026-12-01T17:30:00.000Z",
+   "quando": "2026-12-23 18:30",
+   "dueAt": "2026-12-23T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -339,37 +339,6 @@
      "manuale": true
     }
    ]
-  },
-  {
-   "id": "R39",
-   "titolo": "Accessibilita e microimprese",
-   "tipo": "reel",
-   "quando": "2026-11-30 18:30",
-   "dueAt": "2026-11-30T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R39_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R39.mp4",
-   "durata": 29,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Accessibilità: le microimprese di servizi sono esenti. Ma sotto quanti dipendenti? 10, 50 o 250?\nRispondi nei commenti. Nel video la soglia esatta e un \"ma attenzione\" da non sottovalutare. Fonte: European Accessibility Act, D.Lgs. 82/2022.\n#accessibilita #eaa #pmiitaliane #sitiweb #ecommerce",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Accessibilità dei siti: le microimprese di servizi sono esenti. Ma sotto quanti dipendenti? 10, 50 o 250?\n\nRispondi qui sotto.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Accessibilità: le microimprese di servizi sono esenti dall'European Accessibility Act. Microimpresa significa meno di 10 dipendenti e fatturato o bilancio fino a 2 milioni.\n\nAttenzione però: l'esenzione riguarda i servizi, non i prodotti. Chi vende prodotti rientrati nella norma non è esente per il solo fatto di essere piccolo.\n\nPrima di dire \"non mi riguarda\", conviene verificare.\n\nInformazione generale, non è una consulenza legale.\n\n#Accessibilità #EAA #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
   },
   {
    "id": "S08",
@@ -818,8 +787,8 @@
    "id": "R68",
    "titolo": "Il giorno undici",
    "tipo": "reel",
-   "quando": "2026-12-23 18:30",
-   "dueAt": "2026-12-23T17:30:00.000Z",
+   "quando": "2026-12-01 18:30",
+   "dueAt": "2026-12-01T17:30:00.000Z",
    "slide": [],
    "poster": "img/R68_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R68.mp4",
@@ -1491,6 +1460,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti, citazioni e dati: nello studio di Aggarwal et al. (KDD 2024) hanno portato fino al 40% di visibilità in più nelle risposte generate.\n\nLe vecchie scorciatoie della SEO qui non pagano. Paga la sostanza.\n\n#GEO #SEO #Contenuti",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R74",
+   "titolo": "Il carrello abbandonato",
+   "tipo": "reel",
+   "quando": "2027-01-14 18:30",
+   "dueAt": "2027-01-14T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R74_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R74.mp4",
+   "durata": 25,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Perché tanti abbandonano il carrello? Per i colori, per troppe foto o per i costi extra?\nRispondi nei commenti. Nel video la percentuale e cosa intendiamo per costi extra. Fonte: Baymard Institute.\n#ecommerce #carrello #ux #pmiitaliane #vendereonline",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Perché tante persone abbandonano il carrello? Per i colori, per troppe foto o per i costi extra?\n\nScrivi la tua. Se vendi online, la risposta ti riguarda.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Il 48% di chi abbandona un carrello online lo fa per i costi extra troppo alti: spedizione, tasse, commissioni scoperte all'ultimo passaggio. (Baymard Institute)\n\nLa soluzione non è sempre abbassare i prezzi. Spesso basta mostrarli prima: costi chiari dalla scheda prodotto, niente sorprese al checkout.\n\n#Ecommerce #Checkout #PMI",
      "formato": "video",
      "errore": null
     }
