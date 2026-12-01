@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T19:49+00:00",
+ "aggiornato": "2026-12-01T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -776,7 +776,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni minime di un sito pensato per il telefono.\n\nE non è solo una questione di comodità: Google usa la versione mobile del sito per indicizzarlo. Se da telefono il sito è una versione rimpicciolita del desktop, è quella che Google valuta.\n\nFonte: Google Search Central, mobile-first indexing\n\n#MobileFirst #UX #SEO",
      "formato": "video",
      "errore": null
