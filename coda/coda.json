@@ -1842,8 +1842,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-02 18:30",
-      "dueAt": "2026-12-02T17:30:00.000Z",
+      "quando": "2026-12-16 18:30",
+      "dueAt": "2026-12-16T17:30:00.000Z",
       "nota": "Da girare: Lorenzo o Tommaso in camera + mani su tastiera/telefono con ricerca Google di un nome fittizio. Quando il video è pronto va in media/strategia/S03.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2264,8 +2264,8 @@
       "titolo": "Quale titolo",
       "formato": "A o B?",
       "tipo": "reel",
-      "quando": "2026-12-16 18:30",
-      "dueAt": "2026-12-16T17:30:00.000Z",
+      "quando": "2026-12-02 18:30",
+      "dueAt": "2026-12-02T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Quale titolo funziona meglio per un idraulico di Bologna? A o B nei commenti.\nLe prime parole dicono chi sei e cosa fai. Nel video perché il titolo lo vedono tutti e il resto spesso no. Fonte: Nielsen Norman Group.\n#copywriting #webdesign #homepage #sitiweb #pmiitaliane",
@@ -2282,7 +2282,8 @@
           "video": "media/reel/R46.mp4",
           "stato": "programmato",
           "bufferId": "6b088d813accdac92cf6aa1d",
-          "programmatoIl": "2026-11-26T19:50:25.582Z"
+          "programmatoIl": "2026-11-26T19:50:25.582Z",
+          "daAggiornare": true
         }
       }
     },
