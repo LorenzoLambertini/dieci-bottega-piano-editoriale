@@ -2281,9 +2281,8 @@
           "testo": "Il titolo è la parte del sito che leggono tutti. Il resto, spesso no.\n\nSi legge in alto, da sinistra (Nielsen Norman Group). Quindi le prime parole devono dire chi sei e cosa fai. \"Benvenuti nel sito della ditta Rossi\" spreca la posizione più preziosa della pagina. \"Idraulico a Bologna. Pronto intervento.\" la usa.\n\nRileggi il titolo della tua homepage: le prime tre parole dicono cosa fai?\n\n#Copywriting #Homepage #PMI",
           "video": "media/reel/R46.mp4",
           "stato": "programmato",
-          "bufferId": "6b088d813accdac92cf6aa1d",
-          "programmatoIl": "2026-11-26T19:50:25.582Z",
-          "daAggiornare": true
+          "bufferId": "6b0f24c9824b31a28e3f404a",
+          "programmatoIl": "2026-12-01T19:49:29.487Z"
         }
       }
     },
@@ -2454,7 +2453,9 @@
         "linkedin": {
           "testo": "Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni minime di un sito pensato per il telefono.\n\nE non è solo una questione di comodità: Google usa la versione mobile del sito per indicizzarlo. Se da telefono il sito è una versione rimpicciolita del desktop, è quella che Google valuta.\n\nFonte: Google Search Central, mobile-first indexing\n\n#MobileFirst #UX #SEO",
           "video": "media/reel/R51.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b0f24c9786142508d674f7c",
+          "programmatoIl": "2026-12-01T19:49:29.923Z"
         }
       }
     },
