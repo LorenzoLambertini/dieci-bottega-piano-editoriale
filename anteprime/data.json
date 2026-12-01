@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T19:50+00:00",
+ "aggiornato": "2026-12-01T19:49+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -150,8 +150,8 @@
    "id": "S03",
    "titolo": "Il passaparola non basta",
    "tipo": "reel",
-   "quando": "2026-12-02 18:30",
-   "dueAt": "2026-12-02T17:30:00.000Z",
+   "quando": "2026-12-16 18:30",
+   "dueAt": "2026-12-16T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -561,8 +561,8 @@
    "id": "R46",
    "titolo": "Quale titolo",
    "tipo": "reel",
-   "quando": "2026-12-16 18:30",
-   "dueAt": "2026-12-16T17:30:00.000Z",
+   "quando": "2026-12-02 18:30",
+   "dueAt": "2026-12-02T17:30:00.000Z",
    "slide": [],
    "poster": "img/R46_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R46.mp4",
@@ -778,37 +778,6 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni minime di un sito pensato per il telefono.\n\nE non è solo una questione di comodità: Google usa la versione mobile del sito per indicizzarlo. Se da telefono il sito è una versione rimpicciolita del desktop, è quella che Google valuta.\n\nFonte: Google Search Central, mobile-first indexing\n\n#MobileFirst #UX #SEO",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R68",
-   "titolo": "Il giorno undici",
-   "tipo": "reel",
-   "quando": "2026-12-01 18:30",
-   "dueAt": "2026-12-01T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R68_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R68.mp4",
-   "durata": 24,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Il sito è online. E il giorno undici?\nLe chiavi sono tue: credenziali e dominio a tuo nome. Lo aggiorni da solo, con una guida scritta per te. Supporto post-lancio, incluso nel prezzo. E se serve altro, te lo diciamo chiaro.\nNiente sorprese alla consegna.\n#sitiweb #trasparenza #pmiitaliane #bottegadigitale #bologna",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Il sito è online. E il giorno undici?\n\nLe chiavi sono tue, lo aggiorni da solo con una guida, il supporto dopo il lancio è incluso. E se serve altro, te lo diciamo chiaro.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "da_programmare",
-     "testo": "Il sito è online. Cosa succede il giorno undici?\n\nLe chiavi sono del cliente: credenziali e dominio a suo nome.\nLo aggiorna da solo, con una guida scritta per lui.\nIl supporto post-lancio è incluso nel prezzo.\nSe serve altro, lo diciamo chiaro, con un prezzo prima.\n\nNiente sorprese alla consegna. Né dopo.\n\n#Trasparenza #WebDesign #PMI",
      "formato": "video",
      "errore": null
     }
@@ -1491,6 +1460,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Il 48% di chi abbandona un carrello online lo fa per i costi extra troppo alti: spedizione, tasse, commissioni scoperte all'ultimo passaggio. (Baymard Institute)\n\nLa soluzione non è sempre abbassare i prezzi. Spesso basta mostrarli prima: costi chiari dalla scheda prodotto, niente sorprese al checkout.\n\n#Ecommerce #Checkout #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R76",
+   "titolo": "Form o WhatsApp",
+   "tipo": "reel",
+   "quando": "2027-01-15 18:30",
+   "dueAt": "2027-01-15T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R76_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R76.mp4",
+   "durata": 30,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Quale contatto risponde prima: un modulo lungo o WhatsApp a un tocco? A o B nei commenti.\nMeno passaggi, conversazione più veloce. E rispondere entro un'ora cambia tutto: nel video quanto. Fonte: Harvard Business Review.\n#whatsapp #lead #ux #sitiweb #pmiitaliane",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Per contattarti: un modulo lungo o WhatsApp a un tocco? Quale risponde prima, A o B?",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
      "formato": "video",
      "errore": null
     }
