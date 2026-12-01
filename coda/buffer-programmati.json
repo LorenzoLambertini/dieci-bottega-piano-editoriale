@@ -1,6 +1,17 @@
 {
   "linkedin": [
     {
+      "id": "6b0dd3d5b616c948fb225157",
+      "dueAt": "2026-12-01T17:30:00.000Z",
+      "text": "Il sito è online. Cosa succede il giorno undici?\n\nLe chiavi sono del cliente: credenziali e dominio a suo nome.\nLo aggiorna da solo, con una guida scritta per lui.\nIl supporto post-lancio è incluso nel prezzo.\nSe serve altro, lo diciamo chiaro, con un prezzo prima.\n\nNiente sorprese alla consegna. Né dopo.\n\n#Trasparenza #WebDesign #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R68.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6af851024b28296eb1572a9f",
       "dueAt": "2026-12-06T10:00:00.000Z",
       "text": "INP, Interaction to Next Paint, misura quanto il sito risponde quando lo tocchi. Un valore buono è sotto i 200 millisecondi. (web.dev, Core Web Vitals)\n\nÈ la metrica più ignorata: un sito può caricare velocemente e poi \"impastarsi\" a ogni tocco, per colpa di script pesanti, chat, pixel di tracciamento.\n\nPer chi lo usa, la sensazione è una sola: questo sito non funziona.\n\n#CoreWebVitals #Performance #UX",

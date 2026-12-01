@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 30/11/2026, 20:51:50
+Ultimo controllo: 01/12/2026, 08:43:16
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 30/11/2026, 20:51:50
 
 ### linkedin
 
-- 01/12/26, 18:30 · 
+- 01/12/26, 18:30 · Il sito è online. Cosa succede il giorno undici? Le chiavi sono del cl
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
