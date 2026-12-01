@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 01/12/2026, 20:49:29
+Ultimo controllo: 02/12/2026, 00:57:47
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 01/12/2026, 20:49:29
 
 ### linkedin
 
-- 02/12/26, 18:30 · 
+- 02/12/26, 18:30 · Il titolo è la parte del sito che leggono tutti. Il resto, spesso no. 
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
@@ -49,7 +49,7 @@ Ultimo controllo: 01/12/2026, 20:49:29
 - 18/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
 - 19/12/26, 11:00 · Cinque domande da fare a un'agenzia prima di firmare: 1. Chi lavora da
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
-- 22/12/26, 18:30 · 
+- 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 
 
 ## Ultime sostituzioni automatiche
