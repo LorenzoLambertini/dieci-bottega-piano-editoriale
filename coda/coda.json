@@ -2538,7 +2538,9 @@
         "linkedin": {
           "testo": "La SEO la conosci. La GEO, Generative Engine Optimization, è il passo successivo: farsi citare nelle risposte delle AI.\n\nDall'8 ottobre 2025 AI Mode di Google parla anche italiano. Secondo lo studio di Aggarwal et al. (KDD 2024), fonti, citazioni e dati possono portare fino al 40% di visibilità in più nelle risposte generate. Riempire le pagine di parole chiave, invece, non funziona.\n\nScrivi chiaro. Cita le fonti. Usa dati veri.\n\n#GEO #SEO #IntelligenzaArtificiale",
           "video": "media/reel/R70.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b1076b4442fea7c730ee00d",
+          "programmatoIl": "2026-12-02T19:51:17.088Z"
         }
       }
     },
