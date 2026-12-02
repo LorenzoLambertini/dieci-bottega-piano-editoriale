@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T19:50+00:00",
+ "aggiornato": "2026-12-02T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -189,8 +189,8 @@
    "id": "S06",
    "titolo": "WhatsApp, mail, DM",
    "tipo": "reel",
-   "quando": "2026-12-03 18:30",
-   "dueAt": "2026-12-03T17:30:00.000Z",
+   "quando": "2026-12-25 18:30",
+   "dueAt": "2026-12-25T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -221,6 +221,12 @@
      "da": "2026-11-13 18:30",
      "a": "2026-12-03 18:30",
      "conContenuto": "R40"
+    },
+    {
+     "il": "2026-12-02T20:00:00Z",
+     "da": "2026-12-03 18:30",
+     "a": "2026-12-25 18:30",
+     "conContenuto": "R70"
     }
    ]
   },
@@ -558,37 +564,6 @@
    }
   },
   {
-   "id": "R46",
-   "titolo": "Quale titolo",
-   "tipo": "reel",
-   "quando": "2026-12-02 18:30",
-   "dueAt": "2026-12-02T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R46_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R46.mp4",
-   "durata": 30,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Quale titolo funziona meglio per un idraulico di Bologna? A o B nei commenti.\nLe prime parole dicono chi sei e cosa fai. Nel video perché il titolo lo vedono tutti e il resto spesso no. Fonte: Nielsen Norman Group.\n#copywriting #webdesign #homepage #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Due titoli per un idraulico di Bologna: \"Benvenuti nel sito di Rossi\" o \"Idraulico a Bologna, pronto intervento\". Quale funziona, A o B?",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Il titolo è la parte del sito che leggono tutti. Il resto, spesso no.\n\nSi legge in alto, da sinistra (Nielsen Norman Group). Quindi le prime parole devono dire chi sei e cosa fai. \"Benvenuti nel sito della ditta Rossi\" spreca la posizione più preziosa della pagina. \"Idraulico a Bologna. Pronto intervento.\" la usa.\n\nRileggi il titolo della tua homepage: le prime tre parole dicono cosa fai?\n\n#Copywriting #Homepage #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "S02",
    "titolo": "Il numero che non si clicca",
    "tipo": "reel",
@@ -818,8 +793,8 @@
    "id": "R70",
    "titolo": "Cosa e la GEO",
    "tipo": "reel",
-   "quando": "2026-12-25 18:30",
-   "dueAt": "2026-12-25T17:30:00.000Z",
+   "quando": "2026-12-03 18:30",
+   "dueAt": "2026-12-03T17:30:00.000Z",
    "slide": [],
    "poster": "img/R70_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R70.mp4",
@@ -1491,6 +1466,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R77",
+   "titolo": "Quanti domini .it",
+   "tipo": "reel",
+   "quando": "2027-01-16 11:00",
+   "dueAt": "2027-01-16T10:00:00.000Z",
+   "slide": [],
+   "poster": "img/R77_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R77.mp4",
+   "durata": 29,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Quanti domini .it sono registrati? 350 mila, 3,5 milioni o 35 milioni?\nRispondi nei commenti. Nel video il numero esatto e quando è stato registrato il primo. Fonte: Registro .it, CNR.\n#dominio #italia #curiosita #sitiweb #storiadelweb",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Quanti domini .it sono registrati? 350 mila, 3,5 milioni o 35 milioni?\n\nScrivi la tua.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 2023, Registro .it).\n\nIl primo fu cnr.it, il 23 dicembre 1987.\n\nTre milioni e mezzo di indirizzi. La differenza non la fa averne uno: la fa cosa c'è quando qualcuno lo apre.\n\n#Domini #Italia #Curiosità",
      "formato": "video",
      "errore": null
     }
