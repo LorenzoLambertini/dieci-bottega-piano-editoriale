@@ -1878,8 +1878,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-03 18:30",
-      "dueAt": "2026-12-03T17:30:00.000Z",
+      "quando": "2026-12-25 18:30",
+      "dueAt": "2026-12-25T17:30:00.000Z",
       "nota": "Da girare: Animazione notifiche (possiamo farla in motion) + Lorenzo o Tommaso in camera. Quando il video è pronto va in media/strategia/S06.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -1904,6 +1904,12 @@
           "da": "2026-11-13 18:30",
           "a": "2026-12-03 18:30",
           "conContenuto": "R40"
+        },
+        {
+          "il": "2026-12-02T20:00:00Z",
+          "da": "2026-12-03 18:30",
+          "a": "2026-12-25 18:30",
+          "conContenuto": "R70"
         }
       ]
     },
@@ -2516,8 +2522,8 @@
       "titolo": "Cosa e la GEO",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2026-12-25 18:30",
-      "dueAt": "2026-12-25T17:30:00.000Z",
+      "quando": "2026-12-03 18:30",
+      "dueAt": "2026-12-03T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "La SEO la conosci. E la GEO?\nGenerative Engine Optimization: farsi citare nelle risposte delle AI. Dall'8 ottobre 2025 AI Mode di Google parla anche italiano. Fonti, citazioni e dati possono portare fino al 40% di visibilità in più nelle risposte. Riempire di parole chiave? Non funziona.\nScrivi chiaro, cita le fonti, usa dati veri.\n#geo #seo #intelligenzaartificiale #sitiweb #pmiitaliane",
