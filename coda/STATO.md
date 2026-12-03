@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 02/12/2026, 20:51:17
+Ultimo controllo: 03/12/2026, 06:10:06
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 02/12/2026, 20:51:17
 
 ### linkedin
 
-- 03/12/26, 18:30 · 
+- 03/12/26, 18:30 · La SEO la conosci. La GEO, Generative Engine Optimization, è il passo 
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
