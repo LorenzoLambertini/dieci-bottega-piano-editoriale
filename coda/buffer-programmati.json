@@ -1,17 +1,6 @@
 {
   "linkedin": [
     {
-      "id": "6b1076b4442fea7c730ee00d",
-      "dueAt": "2026-12-03T17:30:00.000Z",
-      "text": "La SEO la conosci. La GEO, Generative Engine Optimization, è il passo successivo: farsi citare nelle risposte delle AI.\n\nDall'8 ottobre 2025 AI Mode di Google parla anche italiano. Secondo lo studio di Aggarwal et al. (KDD 2024), fonti, citazioni e dati possono portare fino al 40% di visibilità in più nelle risposte generate. Riempire le pagine di parole chiave, invece, non funziona.\n\nScrivi chiaro. Cita le fonti. Usa dati veri.\n\n#GEO #SEO #IntelligenzaArtificiale",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R70.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
       "id": "6af851024b28296eb1572a9f",
       "dueAt": "2026-12-06T10:00:00.000Z",
       "text": "INP, Interaction to Next Paint, misura quanto il sito risponde quando lo tocchi. Un valore buono è sotto i 200 millisecondi. (web.dev, Core Web Vitals)\n\nÈ la metrica più ignorata: un sito può caricare velocemente e poi \"impastarsi\" a ogni tocco, per colpa di script pesanti, chat, pixel di tracciamento.\n\nPer chi lo usa, la sensazione è una sola: questo sito non funziona.\n\n#CoreWebVitals #Performance #UX",

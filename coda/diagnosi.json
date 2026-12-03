@@ -729,10 +729,10 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b0f24c9824b31a28e3f404a",
-        "dueAt": "2026-12-02T17:30:00.000Z",
+        "id": "6b11b9a39500881264b28832",
+        "dueAt": "2026-12-24T17:30:00.000Z",
         "sentAt": null,
-        "text": "Il titolo è la parte del sito che leggono tutti. Il resto, s",
+        "text": "Le foto stock non rendono un sito più professionale. Gli ute",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -861,6 +861,32 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b1076b4442fea7c730ee00d",
+        "dueAt": "2026-12-03T17:30:00.000Z",
+        "sentAt": "2026-12-03T17:31:47.378Z",
+        "text": "La SEO la conosci. La GEO, Generative Engine Optimization, è",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
+        "id": "6b0f24c9824b31a28e3f404a",
+        "dueAt": "2026-12-02T17:30:00.000Z",
+        "sentAt": "2026-12-02T17:32:06.107Z",
+        "text": "Il titolo è la parte del sito che leggono tutti. Il resto, s",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b0dd3d5b616c948fb225157",
         "dueAt": "2026-12-01T17:30:00.000Z",
@@ -1224,39 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6ae798335604f9d85b850cc7",
-        "dueAt": "2026-11-21T10:00:00.000Z",
-        "sentAt": "2026-11-21T10:02:41.489Z",
-        "text": "Quando la pagina si sposta mentre carica e il bottone ti sca",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
-      },
-      {
-        "id": "6ae7981d5604f9d85b85074b",
-        "dueAt": "2026-11-02T17:30:00.000Z",
-        "sentAt": "2026-11-02T17:31:58.482Z",
-        "text": "Sul banner dei cookie, chiudere con la X equivale a rifiutar",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Tue, 01 Dec 2026 23:58:39 GMT 2888614",
-    "media/reel/R07.mp4": "200 Tue, 01 Dec 2026 23:58:39 GMT 3173777",
-    "index.html": "200 Tue, 01 Dec 2026 23:58:38 GMT 104461"
+    "media/reel/R02.mp4": "200 Thu, 03 Dec 2026 05:10:57 GMT 2888614",
+    "media/reel/R07.mp4": "200 Thu, 03 Dec 2026 05:10:57 GMT 3173777",
+    "index.html": "200 Thu, 03 Dec 2026 05:10:56 GMT 104461"
   }
 }

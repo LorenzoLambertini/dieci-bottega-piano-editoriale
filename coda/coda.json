@@ -2513,7 +2513,9 @@
         "linkedin": {
           "testo": "Le foto stock non rendono un sito più professionale. Gli utenti le ignorano.\n\nGli studi di eyetracking di Nielsen Norman Group mostrano che le immagini vengono guardate a una condizione: che siano persone reali che lavorano davvero in azienda.\n\nUna foto del titolare in bottega, anche fatta con il telefono e con la luce giusta, vale più della stretta di mano generica in ufficio.\n\n#Fotografia #WebDesign #PMI",
           "video": "media/reel/R52.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b11b9a39500881264b28832",
+          "programmatoIl": "2026-12-03T18:49:08.067Z"
         }
       }
     },
