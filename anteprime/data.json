@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T19:50+00:00",
+ "aggiornato": "2026-12-03T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -234,8 +234,8 @@
    "id": "S11",
    "titolo": "Due idraulici",
    "tipo": "reel",
-   "quando": "2026-12-04 18:30",
-   "dueAt": "2026-12-04T17:30:00.000Z",
+   "quando": "2026-12-28 18:30",
+   "dueAt": "2026-12-28T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -266,6 +266,12 @@
      "da": "2026-11-25 18:30",
      "a": "2026-12-04 18:30",
      "conContenuto": "R36"
+    },
+    {
+     "il": "2026-12-03T20:00:00Z",
+     "da": "2026-12-04 18:30",
+     "a": "2026-12-28 18:30",
+     "conContenuto": "R52"
     }
    ]
   },
@@ -762,8 +768,8 @@
    "id": "R52",
    "titolo": "Le foto stock",
    "tipo": "reel",
-   "quando": "2026-12-24 18:30",
-   "dueAt": "2026-12-24T17:30:00.000Z",
+   "quando": "2026-12-04 18:30",
+   "dueAt": "2026-12-04T17:30:00.000Z",
    "slide": [],
    "poster": "img/R52_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R52.mp4",
@@ -782,39 +788,8 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Le foto stock non rendono un sito più professionale. Gli utenti le ignorano.\n\nGli studi di eyetracking di Nielsen Norman Group mostrano che le immagini vengono guardate a una condizione: che siano persone reali che lavorano davvero in azienda.\n\nUna foto del titolare in bottega, anche fatta con il telefono e con la luce giusta, vale più della stretta di mano generica in ufficio.\n\n#Fotografia #WebDesign #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R70",
-   "titolo": "Cosa e la GEO",
-   "tipo": "reel",
-   "quando": "2026-12-03 18:30",
-   "dueAt": "2026-12-03T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R70_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R70.mp4",
-   "durata": 26,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "La SEO la conosci. E la GEO?\nGenerative Engine Optimization: farsi citare nelle risposte delle AI. Dall'8 ottobre 2025 AI Mode di Google parla anche italiano. Fonti, citazioni e dati possono portare fino al 40% di visibilità in più nelle risposte. Riempire di parole chiave? Non funziona.\nScrivi chiaro, cita le fonti, usa dati veri.\n#geo #seo #intelligenzaartificiale #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "La SEO la conosci. E la GEO?\n\nÈ farsi citare quando qualcuno chiede all'intelligenza artificiale. La regola è semplice: scrivi chiaro, cita le fonti, usa dati veri.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "da_programmare",
-     "testo": "La SEO la conosci. La GEO, Generative Engine Optimization, è il passo successivo: farsi citare nelle risposte delle AI.\n\nDall'8 ottobre 2025 AI Mode di Google parla anche italiano. Secondo lo studio di Aggarwal et al. (KDD 2024), fonti, citazioni e dati possono portare fino al 40% di visibilità in più nelle risposte generate. Riempire le pagine di parole chiave, invece, non funziona.\n\nScrivi chiaro. Cita le fonti. Usa dati veri.\n\n#GEO #SEO #IntelligenzaArtificiale",
      "formato": "video",
      "errore": null
     }
@@ -886,8 +861,8 @@
    "id": "R56",
    "titolo": "Rispondere alle recensioni",
    "tipo": "reel",
-   "quando": "2026-12-28 18:30",
-   "dueAt": "2026-12-28T17:30:00.000Z",
+   "quando": "2026-12-24 18:30",
+   "dueAt": "2026-12-24T17:30:00.000Z",
    "slide": [],
    "poster": "img/R56_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R56.mp4",
@@ -1497,6 +1472,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 2023, Registro .it).\n\nIl primo fu cnr.it, il 23 dicembre 1987.\n\nTre milioni e mezzo di indirizzi. La differenza non la fa averne uno: la fa cosa c'è quando qualcuno lo apre.\n\n#Domini #Italia #Curiosità",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R79",
+   "titolo": "Cosa misura il CLS",
+   "tipo": "reel",
+   "quando": "2027-01-17 11:00",
+   "dueAt": "2027-01-17T10:00:00.000Z",
+   "slide": [],
+   "poster": "img/R79_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R79.mp4",
+   "durata": 25,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Cosa misura il CLS di Google? I colori della pagina, il numero di link o quanto si sposta mentre carica?\nRispondi nei commenti. Nel video la risposta e la soglia \"buona\". Fonte: web.dev, Core Web Vitals.\n#corewebvitals #ux #velocita #sitiweb #pmiitaliane",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Cosa misura il CLS di Google? I colori, il numero di link o quanto si sposta la pagina mentre carica?\n\nScrivi la tua.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "CLS, Cumulative Layout Shift, misura quanto la pagina si sposta mentre carica. Un valore buono è entro 0,1. (web.dev, Core Web Vitals)\n\nÈ la metrica che spiega il bottone che \"scappa\" sotto il dito. Si sistema quasi sempre con dimensioni fisse per immagini, banner e caratteri.\n\n#CoreWebVitals #UX #Performance",
      "formato": "video",
      "errore": null
     }
