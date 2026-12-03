@@ -1920,8 +1920,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-04 18:30",
-      "dueAt": "2026-12-04T17:30:00.000Z",
+      "quando": "2026-12-28 18:30",
+      "dueAt": "2026-12-28T17:30:00.000Z",
       "nota": "Da girare: Lorenzo in camera + split screen di due siti fittizi (da creare). Niente nomi di ditte reali. Quando il video è pronto va in media/strategia/S11.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -1946,6 +1946,12 @@
           "da": "2026-11-25 18:30",
           "a": "2026-12-04 18:30",
           "conContenuto": "R36"
+        },
+        {
+          "il": "2026-12-03T20:00:00Z",
+          "da": "2026-12-04 18:30",
+          "a": "2026-12-28 18:30",
+          "conContenuto": "R52"
         }
       ]
     },
@@ -2497,8 +2503,8 @@
       "titolo": "Le foto stock",
       "formato": "Vero o falso?",
       "tipo": "reel",
-      "quando": "2026-12-24 18:30",
-      "dueAt": "2026-12-24T17:30:00.000Z",
+      "quando": "2026-12-04 18:30",
+      "dueAt": "2026-12-04T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Vero o falso: \"Le foto stock fanno sembrare il sito più professionale.\"\nVota nei commenti. Nel video cosa fanno davvero gli utenti con le foto stock, e a quale condizione le foto funzionano. Fonte: Nielsen Norman Group.\n#fotografia #webdesign #verofalso #sitiweb #pmiitaliane",
@@ -2515,7 +2521,8 @@
           "video": "media/reel/R52.mp4",
           "stato": "programmato",
           "bufferId": "6b11b9a39500881264b28832",
-          "programmatoIl": "2026-12-03T18:49:08.067Z"
+          "programmatoIl": "2026-12-03T18:49:08.067Z",
+          "daAggiornare": true
         }
       }
     },
@@ -2601,8 +2608,8 @@
       "titolo": "Rispondere alle recensioni",
       "formato": "A o B?",
       "tipo": "reel",
-      "quando": "2026-12-28 18:30",
-      "dueAt": "2026-12-28T17:30:00.000Z",
+      "quando": "2026-12-24 18:30",
+      "dueAt": "2026-12-24T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Arriva una recensione. Come reagisci? A o B nei commenti.\nRispondere mostra che tieni ai clienti. E nel video c'è un dettaglio che pochi sanno su cosa succede quando rispondi. Fonte: Google, guida del Profilo dell'Attività.\n#recensioni #googlebusiness #clienti #pmiitaliane #bologna",
