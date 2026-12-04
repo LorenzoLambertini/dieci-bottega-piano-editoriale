@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-03T19:50+00:00",
+ "aggiornato": "2026-12-04T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
    "titolo": "Sito del lunedì: il ristorante",
    "tipo": "reel",
-   "quando": "2026-12-05 11:00",
-   "dueAt": "2026-12-05T10:00:00.000Z",
+   "quando": "2026-12-27 11:00",
+   "dueAt": "2026-12-27T10:00:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -65,6 +65,12 @@
      "da": "2026-11-29 11:00",
      "a": "2026-12-05 11:00",
      "conContenuto": "R55"
+    },
+    {
+     "il": "2026-12-04T20:00:00Z",
+     "da": "2026-12-05 11:00",
+     "a": "2026-12-27 11:00",
+     "conContenuto": "R73"
     }
    ]
   },
@@ -234,8 +240,8 @@
    "id": "S11",
    "titolo": "Due idraulici",
    "tipo": "reel",
-   "quando": "2026-12-28 18:30",
-   "dueAt": "2026-12-28T17:30:00.000Z",
+   "quando": "2026-12-29 18:30",
+   "dueAt": "2026-12-29T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -272,6 +278,12 @@
      "da": "2026-12-04 18:30",
      "a": "2026-12-28 18:30",
      "conContenuto": "R52"
+    },
+    {
+     "il": "2026-12-04T20:00:00Z",
+     "da": "2026-12-28 18:30",
+     "a": "2026-12-29 18:30",
+     "conContenuto": "R75"
     }
    ]
   },
@@ -765,37 +777,6 @@
    }
   },
   {
-   "id": "R52",
-   "titolo": "Le foto stock",
-   "tipo": "reel",
-   "quando": "2026-12-04 18:30",
-   "dueAt": "2026-12-04T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R52_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R52.mp4",
-   "durata": 29,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Vero o falso: \"Le foto stock fanno sembrare il sito più professionale.\"\nVota nei commenti. Nel video cosa fanno davvero gli utenti con le foto stock, e a quale condizione le foto funzionano. Fonte: Nielsen Norman Group.\n#fotografia #webdesign #verofalso #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Vero o falso: \"Le foto stock fanno sembrare il sito più professionale.\"\n\nVota qui sotto.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Le foto stock non rendono un sito più professionale. Gli utenti le ignorano.\n\nGli studi di eyetracking di Nielsen Norman Group mostrano che le immagini vengono guardate a una condizione: che siano persone reali che lavorano davvero in azienda.\n\nUna foto del titolare in bottega, anche fatta con il telefono e con la luce giusta, vale più della stretta di mano generica in ufficio.\n\n#Fotografia #WebDesign #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R54",
    "titolo": "Il primo banner",
    "tipo": "reel",
@@ -830,8 +811,8 @@
    "id": "R73",
    "titolo": "Lead caldi",
    "tipo": "reel",
-   "quando": "2026-12-27 11:00",
-   "dueAt": "2026-12-27T10:00:00.000Z",
+   "quando": "2026-12-05 11:00",
+   "dueAt": "2026-12-05T10:00:00.000Z",
    "slide": [],
    "poster": "img/R73_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R73.mp4",
@@ -850,7 +831,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Un cliente scrive dal sito alle 19:40. Quando rispondi?\n\nRispondere entro un'ora rende 7 volte più probabile qualificare il contatto. Rispetto a chi risponde dopo 24 ore, 60 volte. Eppure solo il 37% delle aziende risponde entro un'ora. (Harvard Business Review)\n\nIl sito porta il contatto. La velocità la porti tu. Oppure un'automazione che conferma subito la richiesta e ti avvisa.\n\n#Lead #Automazioni #PMI",
      "formato": "video",
      "errore": null
@@ -892,8 +873,8 @@
    "id": "R75",
    "titolo": "Cosa e un funnel",
    "tipo": "reel",
-   "quando": "2026-12-29 18:30",
-   "dueAt": "2026-12-29T17:30:00.000Z",
+   "quando": "2026-12-28 18:30",
+   "dueAt": "2026-12-28T17:30:00.000Z",
    "slide": [],
    "poster": "img/R75_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R75.mp4",
@@ -1503,6 +1484,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "CLS, Cumulative Layout Shift, misura quanto la pagina si sposta mentre carica. Un valore buono è entro 0,1. (web.dev, Core Web Vitals)\n\nÈ la metrica che spiega il bottone che \"scappa\" sotto il dito. Si sistema quasi sempre con dimensioni fisse per immagini, banner e caratteri.\n\n#CoreWebVitals #UX #Performance",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R82",
+   "titolo": "Il primo dominio .it",
+   "tipo": "reel",
+   "quando": "2027-01-18 18:30",
+   "dueAt": "2027-01-18T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R82_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R82.mp4",
+   "durata": 25,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Vero o falso: \"Il primo dominio .it è nato negli anni '80.\"\nVota nei commenti, poi guarda il video: c'è il nome del dominio e la data esatta. Fonte: CNR.\n#dominio #storiadelweb #verofalso #curiosita #italia",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Vero o falso: \"Il primo dominio .it è nato negli anni '80.\"\n\nVota qui sotto.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Vero: il primo dominio .it è cnr.it, registrato il 23 dicembre 1987. (CNR)\n\nQuasi quarant'anni di web italiano. E una regola che vale ancora oggi: il dominio è la tua casa online, e va intestato a te.\n\n#Domini #StoriaDelWeb #Italia",
      "formato": "video",
      "errore": null
     }
