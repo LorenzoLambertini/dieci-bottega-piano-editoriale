@@ -1706,8 +1706,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-12-05 11:00",
-      "dueAt": "2026-12-05T10:00:00.000Z",
+      "quando": "2026-12-27 11:00",
+      "dueAt": "2026-12-27T10:00:00.000Z",
       "nota": "Da girare: Lorenzo in camera + registrazione schermo del sito fittizio «Osteria del Portico» (da creare, niente siti reali). Quando il video è pronto va in media/strategia/S01.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -1760,6 +1760,12 @@
           "da": "2026-11-29 11:00",
           "a": "2026-12-05 11:00",
           "conContenuto": "R55"
+        },
+        {
+          "il": "2026-12-04T20:00:00Z",
+          "da": "2026-12-05 11:00",
+          "a": "2026-12-27 11:00",
+          "conContenuto": "R73"
         }
       ]
     },
@@ -1920,8 +1926,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-28 18:30",
-      "dueAt": "2026-12-28T17:30:00.000Z",
+      "quando": "2026-12-29 18:30",
+      "dueAt": "2026-12-29T17:30:00.000Z",
       "nota": "Da girare: Lorenzo in camera + split screen di due siti fittizi (da creare). Niente nomi di ditte reali. Quando il video è pronto va in media/strategia/S11.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -1952,6 +1958,12 @@
           "da": "2026-12-04 18:30",
           "a": "2026-12-28 18:30",
           "conContenuto": "R52"
+        },
+        {
+          "il": "2026-12-04T20:00:00Z",
+          "da": "2026-12-28 18:30",
+          "a": "2026-12-29 18:30",
+          "conContenuto": "R75"
         }
       ]
     },
@@ -2582,8 +2594,8 @@
       "titolo": "Lead caldi",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2026-12-27 11:00",
-      "dueAt": "2026-12-27T10:00:00.000Z",
+      "quando": "2026-12-05 11:00",
+      "dueAt": "2026-12-05T10:00:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Un cliente ti scrive alle 19:40. Quanto aspetti a rispondere?\nRispondere entro un'ora rende 7 volte più probabile qualificare il contatto, e fino a 60 volte rispetto a chi risponde dopo 24 ore. Eppure solo il 37% delle aziende risponde entro un'ora (fonte: Harvard Business Review).\nIl sito porta il contatto. La velocità la porti tu.\n#lead #clienti #automazioni #crm #pmiitaliane",
@@ -2632,8 +2644,8 @@
       "titolo": "Cosa e un funnel",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2026-12-29 18:30",
-      "dueAt": "2026-12-29T17:30:00.000Z",
+      "quando": "2026-12-28 18:30",
+      "dueAt": "2026-12-28T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Cos'è un funnel?\nIl modello AIDA, il percorso di chi ti sceglie. Attenzione: ti trovano su Google o sui social. Interesse: il sito spiega chiaro. Desiderio: lavori, prezzi, persone vere. Azione: un bottone, scrivici.\nOgni passaggio perde qualcuno. Il sito serve a perderne meno.\n#funnel #marketing #sitiweb #pmiitaliane #bottegadigitale",
