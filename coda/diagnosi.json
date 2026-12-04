@@ -729,10 +729,10 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b11b9a39500881264b28832",
-        "dueAt": "2026-12-24T17:30:00.000Z",
+        "id": "6b13196d8375ebce2d7a0efb",
+        "dueAt": "2026-12-05T10:00:00.000Z",
         "sentAt": null,
-        "text": "Le foto stock non rendono un sito più professionale. Gli ute",
+        "text": "Un cliente scrive dal sito alle 19:40. Quando rispondi?\n\nRis",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b11c80c430632ecb815bda3",
+        "dueAt": "2026-12-04T17:30:00.000Z",
+        "sentAt": "2026-12-04T17:31:46.687Z",
+        "text": "Le foto stock non rendono un sito più professionale. Gli ute",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b1076b4442fea7c730ee00d",
         "dueAt": "2026-12-03T17:30:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6ae8e9a54efbf4f5475f14b7",
-        "dueAt": "2026-11-03T17:30:00.000Z",
-        "sentAt": "2026-11-03T17:33:12.271Z",
-        "text": "Chi c'è dietro Dieci Bottega?\nLorenzo Lambertini, design e w",
-        "channelService": "instagram",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Thu, 03 Dec 2026 05:10:57 GMT 2888614",
-    "media/reel/R07.mp4": "200 Thu, 03 Dec 2026 05:10:57 GMT 3173777",
-    "index.html": "200 Thu, 03 Dec 2026 05:10:56 GMT 104461"
+    "media/reel/R02.mp4": "200 Fri, 04 Dec 2026 19:52:24 GMT 2888614",
+    "media/reel/R07.mp4": "200 Fri, 04 Dec 2026 19:52:24 GMT 3173777",
+    "index.html": "200 Fri, 04 Dec 2026 19:52:24 GMT 104461"
   }
 }

@@ -1,6 +1,17 @@
 {
   "linkedin": [
     {
+      "id": "6b13196d8375ebce2d7a0efb",
+      "dueAt": "2026-12-05T10:00:00.000Z",
+      "text": "Un cliente scrive dal sito alle 19:40. Quando rispondi?\n\nRispondere entro un'ora rende 7 volte più probabile qualificare il contatto. Rispetto a chi risponde dopo 24 ore, 60 volte. Eppure solo il 37% delle aziende risponde entro un'ora. (Harvard Business Review)\n\nIl sito porta il contatto. La velocità la porti tu. Oppure un'automazione che conferma subito la richiesta e ti avvisa.\n\n#Lead #Automazioni #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R73.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6af851024b28296eb1572a9f",
       "dueAt": "2026-12-06T10:00:00.000Z",
       "text": "INP, Interaction to Next Paint, misura quanto il sito risponde quando lo tocchi. Un valore buono è sotto i 200 millisecondi. (web.dev, Core Web Vitals)\n\nÈ la metrica più ignorata: un sito può caricare velocemente e poi \"impastarsi\" a ogni tocco, per colpa di script pesanti, chat, pixel di tracciamento.\n\nPer chi lo usa, la sensazione è una sola: questo sito non funziona.\n\n#CoreWebVitals #Performance #UX",

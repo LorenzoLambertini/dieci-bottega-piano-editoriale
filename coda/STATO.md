@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 04/12/2026, 20:50:05
+Ultimo controllo: 05/12/2026, 00:55:45
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 04/12/2026, 20:50:05
 
 ### linkedin
 
-- 05/12/26, 11:00 · 
+- 05/12/26, 11:00 · Un cliente scrive dal sito alle 19:40. Quando rispondi? Rispondere ent
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
