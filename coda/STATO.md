@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 05/12/2026, 15:27:16
+Ultimo controllo: 06/12/2026, 00:15:26
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 05/12/2026, 15:27:16
 - 19/12/26, 11:00 · Cinque domande da fare a un'agenzia prima di firmare: 1. Chi lavora da
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
-- 24/12/26, 18:30 · 
+- 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
 
 
 ## Ultime sostituzioni automatiche
