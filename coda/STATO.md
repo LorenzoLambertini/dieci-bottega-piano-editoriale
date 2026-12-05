@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 05/12/2026, 00:55:45
+Ultimo controllo: 05/12/2026, 15:27:16
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -32,15 +32,14 @@ Ultimo controllo: 05/12/2026, 00:55:45
 | 2026-12-21 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | programmato |
 | 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | da_programmare |
-| 2026-12-05 11:00 | R73 | Lead caldi | da_programmare | da_programmare | programmato |
-| 2026-12-24 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | da_programmare |
+| 2026-12-24 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | programmato |
 | 2026-12-28 18:30 | R75 | Cosa e un funnel | da_programmare | da_programmare | da_programmare |
+| 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 05/12/26, 11:00 · Un cliente scrive dal sito alle 19:40. Quando rispondi? Rispondere ent
 - 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
@@ -50,6 +49,7 @@ Ultimo controllo: 05/12/2026, 00:55:45
 - 19/12/26, 11:00 · Cinque domande da fare a un'agenzia prima di firmare: 1. Chi lavora da
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
+- 24/12/26, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche

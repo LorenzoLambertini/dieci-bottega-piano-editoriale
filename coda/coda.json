@@ -2637,7 +2637,9 @@
         "linkedin": {
           "testo": "Rispondere alle recensioni su Google mostra ai potenziali clienti che tieni al parere di chi ti ha scelto.\n\nE c'è un dettaglio che pochi conoscono: quando rispondi, chi ha scritto la recensione riceve una notifica. È un secondo contatto con un cliente, gratuito. (Google, guida del Profilo dell'Attività)\n\nUna risposta breve, personale, anche alle recensioni negative. Due minuti al giorno.\n\n#Recensioni #GoogleBusiness #PMI",
           "video": "media/reel/R56.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b141f44d6128a66acb03cdc",
+          "programmatoIl": "2026-12-05T14:27:16.464Z"
         }
       }
     },
