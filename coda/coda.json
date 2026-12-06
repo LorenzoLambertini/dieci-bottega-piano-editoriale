@@ -2028,8 +2028,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-12-07 18:30",
-      "dueAt": "2026-12-07T17:30:00.000Z",
+      "quando": "2027-01-04 18:30",
+      "dueAt": "2027-01-04T17:30:00.000Z",
       "nota": "Da girare: Lorenzo in camera + green screen su sito fittizio «Casa Saragozza Immobiliare». Quando il video è pronto va in media/strategia/S04.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2060,6 +2060,13 @@
           "da": "2026-11-17 18:30",
           "a": "2026-12-07 18:30",
           "conContenuto": "R48",
+          "manuale": true
+        },
+        {
+          "il": "2026-12-06T20:00:00.000Z",
+          "da": "2026-12-07 18:30",
+          "a": "2027-01-04 18:30",
+          "conContenuto": "R75",
           "manuale": true
         }
       ]
@@ -2650,8 +2657,8 @@
       "titolo": "Cosa e un funnel",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2026-12-28 18:30",
-      "dueAt": "2026-12-28T17:30:00.000Z",
+      "quando": "2026-12-07 18:30",
+      "dueAt": "2026-12-07T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Cos'è un funnel?\nIl modello AIDA, il percorso di chi ti sceglie. Attenzione: ti trovano su Google o sui social. Interesse: il sito spiega chiaro. Desiderio: lavori, prezzi, persone vere. Azione: un bottone, scrivici.\nOgni passaggio perde qualcuno. Il sito serve a perderne meno.\n#funnel #marketing #sitiweb #pmiitaliane #bottegadigitale",
@@ -2800,8 +2807,8 @@
       "titolo": "Perche su Maps",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-04 18:30",
-      "dueAt": "2027-01-04T17:30:00.000Z",
+      "quando": "2026-12-28 18:30",
+      "dueAt": "2026-12-28T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Perché su Maps compaiono loro e non tu?\nGoogle guarda tre cose: pertinenza, quanto il profilo risponde a ciò che si cerca; distanza, quanto sei lontano da chi cerca; prominenza, quanto sei conosciuto: link, recensioni, valutazioni. E rispondi alle recensioni: mostra che tieni al parere dei clienti.\nDa noi, il giorno dieci, Google Business Profile collegato.\n#googlemaps #seolocale #googlebusiness #pmiitaliane #bologna",
