@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T19:49+00:00",
+ "aggiornato": "2026-12-06T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -288,42 +288,11 @@
    ]
   },
   {
-   "id": "R37",
-   "titolo": "Cosa misura l’INP",
-   "tipo": "reel",
-   "quando": "2026-12-06 11:00",
-   "dueAt": "2026-12-06T10:00:00.000Z",
-   "slide": [],
-   "poster": "img/R37_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R37.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Cosa misura l'INP di Google? Il tempo di caricamento, la risposta quando tocchi o la posizione su Google?\nRispondi nei commenti. Nel video la risposta e la soglia da rispettare. Fonte: web.dev, Core Web Vitals.\n#corewebvitals #ux #velocita #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Cosa misura l'INP di Google? Il caricamento, la risposta quando tocchi o la posizione nei risultati?\n\nScrivi la tua.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "INP, Interaction to Next Paint, misura quanto il sito risponde quando lo tocchi. Un valore buono è sotto i 200 millisecondi. (web.dev, Core Web Vitals)\n\nÈ la metrica più ignorata: un sito può caricare velocemente e poi \"impastarsi\" a ogni tocco, per colpa di script pesanti, chat, pixel di tracciamento.\n\nPer chi lo usa, la sensazione è una sola: questo sito non funziona.\n\n#CoreWebVitals #Performance #UX",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "S04",
    "titolo": "Sito del lunedì: l'agente immobiliare",
    "tipo": "reel",
-   "quando": "2026-12-07 18:30",
-   "dueAt": "2026-12-07T17:30:00.000Z",
+   "quando": "2027-01-04 18:30",
+   "dueAt": "2027-01-04T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -360,6 +329,13 @@
      "da": "2026-11-17 18:30",
      "a": "2026-12-07 18:30",
      "conContenuto": "R48",
+     "manuale": true
+    },
+    {
+     "il": "2026-12-06T20:00:00.000Z",
+     "da": "2026-12-07 18:30",
+     "a": "2027-01-04 18:30",
+     "conContenuto": "R75",
      "manuale": true
     }
    ]
@@ -842,8 +818,8 @@
    "id": "R75",
    "titolo": "Cosa e un funnel",
    "tipo": "reel",
-   "quando": "2026-12-28 18:30",
-   "dueAt": "2026-12-28T17:30:00.000Z",
+   "quando": "2026-12-07 18:30",
+   "dueAt": "2026-12-07T17:30:00.000Z",
    "slide": [],
    "poster": "img/R75_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R75.mp4",
@@ -862,7 +838,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Il modello AIDA, ovvero il percorso di chi sceglie un fornitore:\n\nAttenzione · ti trova su Google o sui social.\nInteresse · il sito spiega chiaro cosa fai.\nDesiderio · lavori, prezzi, persone vere.\nAzione · un bottone: scrivici.\n\nOgni passaggio perde qualcuno. Un buon sito non aggiunge magia: toglie gli ostacoli tra un passaggio e l'altro.\n\n#Marketing #SitiWeb #PMI",
      "formato": "video",
      "errore": null
@@ -1028,8 +1004,8 @@
    "id": "R83",
    "titolo": "Perche su Maps",
    "tipo": "reel",
-   "quando": "2027-01-04 18:30",
-   "dueAt": "2027-01-04T17:30:00.000Z",
+   "quando": "2026-12-28 18:30",
+   "dueAt": "2026-12-28T17:30:00.000Z",
    "slide": [],
    "poster": "img/R83_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R83.mp4",
@@ -1515,6 +1491,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non accetta i cookie, non è ammesso: il sito si deve poter usare anche senza accettare. (Garante Privacy, linee guida 2021)\n\nSe il tuo sito lo fa, va corretto.\n\nInformazione generale, non è una consulenza legale.\n\n#GDPR #Cookie #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R86",
+   "titolo": "Il dominio intestato",
+   "tipo": "reel",
+   "quando": "2027-01-20 18:30",
+   "dueAt": "2027-01-20T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R86_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R86.mp4",
+   "durata": 30,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Il tuo dominio: a chi è intestato? A o B nei commenti.\nIl dominio va intestato a te. Se è dell'agenzia, cambiare fornitore diventa difficile. Controlla oggi il tuo.\n#dominio #sitiweb #trasparenza #pmiitaliane #consigli",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Il dominio del tuo sito a chi è intestato: all'agenzia o a te? A o B?\n\nControlla oggi. Se è dell'agenzia, cambiare fornitore diventa difficile.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Il dominio del tuo sito a chi è intestato?\n\nSe è intestato all'agenzia, cambiare fornitore diventa difficile: il tuo indirizzo, le tue email, il tuo posizionamento su Google dipendono da qualcun altro.\n\nIl dominio va intestato a te. È la prima cosa che controlliamo, e la prima che consegniamo.\n\n#Dominio #Trasparenza #PMI",
      "formato": "video",
      "errore": null
     }
