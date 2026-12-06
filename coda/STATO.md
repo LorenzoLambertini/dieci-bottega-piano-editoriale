@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 06/12/2026, 20:50:10
+Ultimo controllo: 07/12/2026, 00:23:22
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 06/12/2026, 20:50:10
 
 ### linkedin
 
-- 07/12/26, 18:30 · 
+- 07/12/26, 18:30 · Il modello AIDA, ovvero il percorso di chi sceglie un fornitore: Atten
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
 - 12/12/26, 11:00 · Vero. Si chiama mobile-first indexing: Google usa la versione mobile d

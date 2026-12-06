@@ -729,6 +729,19 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b15bc71d2f760b7339ddd13",
+        "dueAt": "2026-12-07T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Il modello AIDA, ovvero il percorso di chi sceglie un fornit",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b141f44d6128a66acb03cdc",
         "dueAt": "2026-12-24T17:30:00.000Z",
         "sentAt": null,
@@ -837,19 +850,6 @@
         "dueAt": "2026-12-10T17:30:00.000Z",
         "sentAt": null,
         "text": "Il testo grigio chiaro su fondo bianco è elegante sul monito",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6af851024b28296eb1572a9f",
-        "dueAt": "2026-12-06T10:00:00.000Z",
-        "sentAt": null,
-        "text": "INP, Interaction to Next Paint, misura quanto il sito rispon",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1096,6 +1096,19 @@
         "via": "buffer"
       },
       {
+        "id": "6af851024b28296eb1572a9f",
+        "dueAt": "2026-12-06T10:00:00.000Z",
+        "sentAt": "2026-12-06T10:02:45.089Z",
+        "text": "INP, Interaction to Next Paint, misura quanto il sito rispon",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
         "id": "6af61863b3f03c1403ea569f",
         "dueAt": "2026-11-13T17:30:00.000Z",
         "sentAt": "2026-11-13T17:31:27.108Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6ae8e9a69299fa2e50059aea",
-        "dueAt": "2026-11-03T17:30:00.000Z",
-        "sentAt": "2026-11-03T17:31:24.433Z",
-        "text": "Chi c'è dietro Dieci Bottega?\n\nLorenzo, design e web. Tommas",
-        "channelService": "facebook",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Sat, 05 Dec 2026 19:51:17 GMT 2888614",
-    "media/reel/R07.mp4": "200 Sat, 05 Dec 2026 19:51:17 GMT 3173777",
-    "index.html": "200 Sat, 05 Dec 2026 19:51:17 GMT 104461"
+    "media/reel/R02.mp4": "200 Sun, 06 Dec 2026 19:52:36 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sun, 06 Dec 2026 19:52:37 GMT 3173777",
+    "index.html": "200 Sun, 06 Dec 2026 19:52:37 GMT 104461"
   }
 }
