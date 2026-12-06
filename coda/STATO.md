@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 06/12/2026, 00:15:26
+Ultimo controllo: 06/12/2026, 15:29:14
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -16,7 +16,6 @@ Ultimo controllo: 06/12/2026, 00:15:26
 | 2026-12-16 18:30 | S03 | Il passaparola non basta | manca_video | manca_video | manca_video |
 | 2026-12-25 18:30 | S06 | WhatsApp, mail, DM | manca_video | manca_video | manca_video |
 | 2026-12-29 18:30 | S11 | Due idraulici | manca_video | manca_video | manca_video |
-| 2026-12-06 11:00 | R37 | Cosa misura l’INP | da_programmare | da_programmare | programmato |
 | 2026-12-07 18:30 | S04 | Sito del lunedì: l'agente immobiliare | manca_video | manca_video | manca_video |
 | 2026-12-09 18:30 | S08 | Cosa c'è in 800 € | manca_video | manca_video | manca_video |
 | 2026-12-10 18:30 | R41 | Testo accessibile | da_programmare | da_programmare | programmato |
@@ -31,16 +30,16 @@ Ultimo controllo: 06/12/2026, 00:15:26
 | 2026-12-20 11:00 | R49 | Chi risponde entro un’ora | da_programmare | da_programmare | programmato |
 | 2026-12-21 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | programmato |
-| 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | da_programmare |
+| 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | programmato |
 | 2026-12-24 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | programmato |
 | 2026-12-28 18:30 | R75 | Cosa e un funnel | da_programmare | da_programmare | da_programmare |
 | 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | da_programmare |
+| 2026-12-31 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 06/12/26, 11:00 · INP, Interaction to Next Paint, misura quanto il sito risponde quando 
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
 - 12/12/26, 11:00 · Vero. Si chiama mobile-first indexing: Google usa la versione mobile d
@@ -50,6 +49,7 @@ Ultimo controllo: 06/12/2026, 00:15:26
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
+- 26/12/26, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche

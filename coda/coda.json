@@ -2585,7 +2585,9 @@
         "linkedin": {
           "testo": "Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44% di chi lo vide. (The Drum)\n\nIl testo diceva: \"Hai mai cliccato qui con il mouse? Lo farai.\"\n\nOggi i tassi di clic sono una frazione di allora. Non perché la pubblicità sia peggiorata, ma perché l'attenzione si è fatta preziosa. Ed è proprio per questo che un sito chiaro, veloce e onesto vale più di un banner in più.\n\n#StoriaDelWeb #Marketing #Curiosità",
           "video": "media/reel/R54.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b15713a1835e1e9e95a7d5e",
+          "programmatoIl": "2026-12-06T14:29:14.229Z"
         }
       }
     },
