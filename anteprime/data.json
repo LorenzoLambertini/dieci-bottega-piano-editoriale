@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T19:50+00:00",
+ "aggiornato": "2026-12-07T19:49+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -815,37 +815,6 @@
    }
   },
   {
-   "id": "R75",
-   "titolo": "Cosa e un funnel",
-   "tipo": "reel",
-   "quando": "2026-12-07 18:30",
-   "dueAt": "2026-12-07T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R75_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R75.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Cos'è un funnel?\nIl modello AIDA, il percorso di chi ti sceglie. Attenzione: ti trovano su Google o sui social. Interesse: il sito spiega chiaro. Desiderio: lavori, prezzi, persone vere. Azione: un bottone, scrivici.\nOgni passaggio perde qualcuno. Il sito serve a perderne meno.\n#funnel #marketing #sitiweb #pmiitaliane #bottegadigitale",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Cos'è un funnel? Detto semplice: è il percorso di chi ti sceglie. Ti trova, capisce cosa fai, si fida, ti scrive.\n\nA ogni passaggio qualcuno si perde. Il sito serve a perderne meno.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Il modello AIDA, ovvero il percorso di chi sceglie un fornitore:\n\nAttenzione · ti trova su Google o sui social.\nInteresse · il sito spiega chiaro cosa fai.\nDesiderio · lavori, prezzi, persone vere.\nAzione · un bottone: scrivici.\n\nOgni passaggio perde qualcuno. Un buon sito non aggiunge magia: toglie gli ostacoli tra un passaggio e l'altro.\n\n#Marketing #SitiWeb #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R57",
    "titolo": "Il primo dominio .it",
    "tipo": "reel",
@@ -1522,6 +1491,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Il dominio del tuo sito a chi è intestato?\n\nSe è intestato all'agenzia, cambiare fornitore diventa difficile: il tuo indirizzo, le tue email, il tuo posizionamento su Google dipendono da qualcun altro.\n\nIl dominio va intestato a te. È la prima cosa che controlliamo, e la prima che consegniamo.\n\n#Dominio #Trasparenza #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R87",
+   "titolo": "Una scheda per sede",
+   "tipo": "reel",
+   "quando": "2027-01-21 18:30",
+   "dueAt": "2027-01-21T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R87_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R87.mp4",
+   "durata": 29,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Su Google, quante schede per ogni sede? Tre, quante vuoi o una?\nRispondi nei commenti. Nel video la risposta e la regola sul nome che molti ignorano. Fonte: linee guida del Profilo dell'Attività di Google.\n#googlebusiness #googlemaps #seolocale #pmiitaliane #bologna",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Su Google, quante schede puoi avere per una sede? Tre, quante vuoi o una?\n\nScrivi la tua.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Per ogni sede è ammessa una sola scheda su Google. I doppioni creano problemi su Maps e possono portare alla sospensione.\n\nE il nome deve essere quello reale, senza parole chiave aggiunte. (Google, linee guida del Profilo dell'Attività)\n\nDue regole semplici che, da sole, mettono in ordine metà dei profili che vediamo.\n\n#GoogleBusiness #SEOLocale #PMI",
      "formato": "video",
      "errore": null
     }
