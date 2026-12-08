@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 07/12/2026, 18:09:46
+Ultimo controllo: 08/12/2026, 06:40:54
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -30,17 +30,16 @@ Ultimo controllo: 07/12/2026, 18:09:46
 | 2026-12-20 11:00 | R49 | Chi risponde entro un’ora | da_programmare | da_programmare | programmato |
 | 2026-12-21 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | programmato |
-| 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | da_programmare |
+| 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | programmato |
 | 2026-12-24 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | programmato |
-| 2026-12-07 18:30 | R75 | Cosa e un funnel | da_programmare | da_programmare | programmato |
 | 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | da_programmare |
 | 2026-12-31 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | da_programmare |
+| 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 07/12/26, 18:30 · Il modello AIDA, ovvero il percorso di chi sceglie un fornitore: Atten
 - 08/12/26, 18:30 · Se un utente ha rifiutato i cookie, il banner non va riproposto prima 
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
 - 12/12/26, 11:00 · Vero. Si chiama mobile-first indexing: Google usa la versione mobile d
@@ -50,6 +49,7 @@ Ultimo controllo: 07/12/2026, 18:09:46
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
+- 26/12/26, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche

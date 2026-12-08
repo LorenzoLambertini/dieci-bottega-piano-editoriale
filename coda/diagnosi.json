@@ -729,10 +729,10 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b15bc71d2f760b7339ddd13",
-        "dueAt": "2026-12-07T17:30:00.000Z",
+        "id": "6b17986694f7f1d40f7291cf",
+        "dueAt": "2026-12-26T10:00:00.000Z",
         "sentAt": null,
-        "text": "Il modello AIDA, ovvero il percorso di chi sceglie un fornit",
+        "text": "Il primo banner pubblicitario della storia è del 1994. Lo cl",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b15bc71d2f760b7339ddd13",
+        "dueAt": "2026-12-07T17:30:00.000Z",
+        "sentAt": "2026-12-07T17:31:12.314Z",
+        "text": "Il modello AIDA, ovvero il percorso di chi sceglie un fornit",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b13196d8375ebce2d7a0efb",
         "dueAt": "2026-12-05T10:00:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6aea3b622128cca0a51e459b",
-        "dueAt": "2026-11-04T17:30:00.000Z",
-        "sentAt": "2026-11-04T17:31:35.023Z",
-        "text": "Vero o falso: \"Se il sito ci mette più di 3 secondi, perdi s",
-        "channelService": "facebook",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Sun, 06 Dec 2026 19:52:36 GMT 2888614",
-    "media/reel/R07.mp4": "200 Sun, 06 Dec 2026 19:52:37 GMT 3173777",
-    "index.html": "200 Sun, 06 Dec 2026 19:52:37 GMT 104461"
+    "media/reel/R02.mp4": "200 Mon, 07 Dec 2026 19:51:17 GMT 2888614",
+    "media/reel/R07.mp4": "200 Mon, 07 Dec 2026 19:51:18 GMT 3173777",
+    "index.html": "200 Mon, 07 Dec 2026 19:51:17 GMT 104461"
   }
 }
