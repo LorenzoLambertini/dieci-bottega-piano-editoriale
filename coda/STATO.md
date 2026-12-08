@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 08/12/2026, 06:40:54
+Ultimo controllo: 08/12/2026, 17:49:45
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 08/12/2026, 06:40:54
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
-- 26/12/26, 11:00 · 
+- 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 
 
 ## Ultime sostituzioni automatiche
