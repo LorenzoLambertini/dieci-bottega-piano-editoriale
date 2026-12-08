@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T19:49+00:00",
+ "aggiornato": "2026-12-08T19:49+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -344,8 +344,8 @@
    "id": "S08",
    "titolo": "Cosa c'è in 800 €",
    "tipo": "reel",
-   "quando": "2026-12-09 18:30",
-   "dueAt": "2026-12-09T17:30:00.000Z",
+   "quando": "2026-12-31 18:30",
+   "dueAt": "2026-12-31T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -490,37 +490,6 @@
     "linkedin": {
      "stato": "manca_video",
      "testo": "Dieci giorni di un progetto reale, in quaranta secondi:\n\nGiorno 1 · brief, mezz'ora per capire il mestiere.\nGiorni 2–3 · struttura e testi.\nGiorni 4–6 · design, dettaglio per dettaglio.\nGiorno 7 · prima versione al cliente.\nGiorni 8–9 · correzioni e test da telefono.\nGiorno 10 · online.\n\nVeloci, non frettolosi.\n\nhttps://diecibottega.it/inizia-progetto?utm_source=linkedin&utm_medium=reel&utm_campaign=S12\n\n#Processo #WebDesign #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R44",
-   "titolo": "Banner cookie dopo sei mesi",
-   "tipo": "reel",
-   "quando": "2026-12-08 18:30",
-   "dueAt": "2026-12-08T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R44_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R44.mp4",
-   "durata": 29,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Il banner dei cookie si può riproporre dopo quanto? Un mese, sei mesi o un anno?\nRispondi nei commenti. Nel video la regola, e perché riproporlo apposta per strappare un sì non è una furbizia. Fonte: Garante Privacy, FAQ cookie 2021.\n#cookie #privacy #gdpr #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Il banner dei cookie si può riproporre dopo quanto? Un mese, sei mesi o un anno?\n\nScrivi la tua.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Se un utente ha rifiutato i cookie, il banner non va riproposto prima di sei mesi, salvo cambiamenti nel trattamento. (Garante Privacy, FAQ cookie 2021)\n\nRiproporlo apposta a ogni visita per strappare un sì è considerato illecito.\n\nÈ uno di quei dettagli che i plugin gratuiti spesso sbagliano di default.\n\nInformazione generale, non è una consulenza legale.\n\n#GDPR #Cookie #PMI",
      "formato": "video",
      "errore": null
     }
@@ -776,7 +745,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44% di chi lo vide. (The Drum)\n\nIl testo diceva: \"Hai mai cliccato qui con il mouse? Lo farai.\"\n\nOggi i tassi di clic sono una frazione di allora. Non perché la pubblicità sia peggiorata, ma perché l'attenzione si è fatta preziosa. Ed è proprio per questo che un sito chiaro, veloce e onesto vale più di un banner in più.\n\n#StoriaDelWeb #Marketing #Curiosità",
      "formato": "video",
      "errore": null
@@ -849,8 +818,8 @@
    "id": "R78",
    "titolo": "Metterci la faccia",
    "tipo": "reel",
-   "quando": "2026-12-31 18:30",
-   "dueAt": "2026-12-31T17:30:00.000Z",
+   "quando": "2026-12-28 18:30",
+   "dueAt": "2026-12-28T17:30:00.000Z",
    "slide": [],
    "poster": "img/R78_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R78.mp4",
@@ -973,8 +942,8 @@
    "id": "R83",
    "titolo": "Perche su Maps",
    "tipo": "reel",
-   "quando": "2026-12-28 18:30",
-   "dueAt": "2026-12-28T17:30:00.000Z",
+   "quando": "2026-12-09 18:30",
+   "dueAt": "2026-12-09T17:30:00.000Z",
    "slide": [],
    "poster": "img/R83_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R83.mp4",
@@ -1522,6 +1491,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Per ogni sede è ammessa una sola scheda su Google. I doppioni creano problemi su Maps e possono portare alla sospensione.\n\nE il nome deve essere quello reale, senza parole chiave aggiunte. (Google, linee guida del Profilo dell'Attività)\n\nDue regole semplici che, da sole, mettono in ordine metà dei profili che vediamo.\n\n#GoogleBusiness #SEOLocale #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R89",
+   "titolo": "Contatti senza risposta",
+   "tipo": "reel",
+   "quando": "2027-01-22 18:30",
+   "dueAt": "2027-01-22T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R89_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R89.mp4",
+   "durata": 25,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Quante aziende non hanno mai risposto a un contatto? Il 3%, il 23% o il 53%?\nRispondi nei commenti, poi guarda il dato. Fonte: Harvard Business Review. Ogni contatto senza risposta è un cliente che va da un altro.\n#clienti #lead #crm #pmiitaliane #automazioni",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Quante aziende non hanno mai risposto a un contatto ricevuto? Il 3%, il 23% o il 53%?\n\nScrivi la tua. Ogni contatto senza risposta è un cliente che va da un altro.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Il 23% delle aziende non risponde mai a un contatto ricevuto online. Quasi una su quattro. (Harvard Business Review)\n\nNon per cattiva volontà: la richiesta finisce in una casella che nessuno guarda, o in un'email che si perde.\n\nUn contatto senza risposta non fa rumore. Ma è un cliente che ha scelto un altro.\n\n#Lead #CRM #PMI",
      "formato": "video",
      "errore": null
     }
