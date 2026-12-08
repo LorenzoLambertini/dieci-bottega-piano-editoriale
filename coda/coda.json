@@ -2825,7 +2825,9 @@
         "linkedin": {
           "testo": "Perché su Google Maps compaiono i concorrenti e non tu?\n\nGoogle usa tre criteri:\nPertinenza · quanto il profilo risponde a ciò che si cerca.\nDistanza · quanto sei vicino a chi cerca.\nProminenza · quanto sei conosciuto: link, recensioni, valutazioni.\n\nLa distanza non la cambi. Gli altri due sì. E rispondere alle recensioni mostra che tieni al parere dei clienti.\n\nFonte: Google, guida del Profilo dell'Attività\n\n#GoogleMaps #SEOLocale #PMI",
           "video": "media/reel/R83.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b185f67c731c7cb6cd4b95d",
+          "programmatoIl": "2026-12-08T19:49:59.624Z"
         }
       }
     },
