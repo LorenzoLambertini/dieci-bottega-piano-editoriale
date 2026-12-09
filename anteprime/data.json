@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T19:49+00:00",
+ "aggiornato": "2026-12-09T19:49+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -838,7 +838,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Foto stock o la tua faccia?\n\nGli utenti ignorano le foto decorative. Guardano con attenzione le foto di chi lavora davvero in azienda. (Nielsen Norman Group)\n\nPer una piccola impresa è il vantaggio più sottovalutato: la fiducia passa dalle persone, e le persone ce le hai già.\n\nMetterci la faccia. Niente testimonial inventati.\n\n#Fiducia #WebDesign #PMI",
      "formato": "video",
      "errore": null
@@ -933,37 +933,6 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Falso. Più scelte significano più tempo per decidere: è la legge di Hick-Hyman, formulata negli anni '50 e ancora valida.\n\nUn menu con quindici voci non dà più possibilità al cliente. Gli dà più fatica.\n\nPer una landing page la regola è ancora più netta: una pagina, un obiettivo.\n\n#UX #Menu #LandingPage",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R83",
-   "titolo": "Perche su Maps",
-   "tipo": "reel",
-   "quando": "2026-12-09 18:30",
-   "dueAt": "2026-12-09T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R83_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R83.mp4",
-   "durata": 26,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Perché su Maps compaiono loro e non tu?\nGoogle guarda tre cose: pertinenza, quanto il profilo risponde a ciò che si cerca; distanza, quanto sei lontano da chi cerca; prominenza, quanto sei conosciuto: link, recensioni, valutazioni. E rispondi alle recensioni: mostra che tieni al parere dei clienti.\nDa noi, il giorno dieci, Google Business Profile collegato.\n#googlemaps #seolocale #googlebusiness #pmiitaliane #bologna",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Perché su Maps compaiono gli altri e non tu?\n\nGoogle guarda tre cose: quanto il profilo risponde a ciò che si cerca, quanto sei vicino, quanto sei conosciuto. E rispondere alle recensioni aiuta.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "da_programmare",
-     "testo": "Perché su Google Maps compaiono i concorrenti e non tu?\n\nGoogle usa tre criteri:\nPertinenza · quanto il profilo risponde a ciò che si cerca.\nDistanza · quanto sei vicino a chi cerca.\nProminenza · quanto sei conosciuto: link, recensioni, valutazioni.\n\nLa distanza non la cambi. Gli altri due sì. E rispondere alle recensioni mostra che tieni al parere dei clienti.\n\nFonte: Google, guida del Profilo dell'Attività\n\n#GoogleMaps #SEOLocale #PMI",
      "formato": "video",
      "errore": null
     }
@@ -1522,6 +1491,37 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Il 23% delle aziende non risponde mai a un contatto ricevuto online. Quasi una su quattro. (Harvard Business Review)\n\nNon per cattiva volontà: la richiesta finisce in una casella che nessuno guarda, o in un'email che si perde.\n\nUn contatto senza risposta non fa rumore. Ma è un cliente che ha scelto un altro.\n\n#Lead #CRM #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R91",
+   "titolo": "Quale checkout",
+   "tipo": "reel",
+   "quando": "2027-01-23 11:00",
+   "dueAt": "2027-01-23T10:00:00.000Z",
+   "slide": [],
+   "poster": "img/R91_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R91.mp4",
+   "durata": 30,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Quale checkout fa comprare? A o B nei commenti.\nCosti chiari da subito, niente sorprese. Nel video quanti abbandonano il carrello per i costi extra. Fonte: Baymard Institute.\n#ecommerce #checkout #ux #pmiitaliane #vendereonline",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Due checkout: uno con i costi chiari da subito, uno con le spese che spuntano alla fine. Quale ti fa comprare, A o B?",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
      "formato": "video",
      "errore": null
     }
