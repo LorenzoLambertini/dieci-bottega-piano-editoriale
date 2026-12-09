@@ -1,17 +1,6 @@
 {
   "linkedin": [
     {
-      "id": "6b185f67c731c7cb6cd4b95d",
-      "dueAt": "2026-12-09T17:30:00.000Z",
-      "text": "Perché su Google Maps compaiono i concorrenti e non tu?\n\nGoogle usa tre criteri:\nPertinenza · quanto il profilo risponde a ciò che si cerca.\nDistanza · quanto sei vicino a chi cerca.\nProminenza · quanto sei conosciuto: link, recensioni, valutazioni.\n\nLa distanza non la cambi. Gli altri due sì. E rispondere alle recensioni mostra che tieni al parere dei clienti.\n\nFonte: Google, guida del Profilo dell'Attività\n\n#GoogleMaps #SEOLocale #PMI",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R83.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
       "id": "6b00d232d9cbb430a1029521",
       "dueAt": "2026-12-10T17:30:00.000Z",
       "text": "Il testo grigio chiaro su fondo bianco è elegante sul monitor del designer e illeggibile per molti utenti.\n\nIl riferimento è WCAG 2.1, livello AA, che fissa un contrasto minimo. E dal 28 giugno 2025 per molti servizi digitali, e-commerce compreso, non è più una buona pratica: è un obbligo.\n\nInformazione generale, non è una consulenza legale.\n\n#Accessibilità #Ecommerce #WCAG",

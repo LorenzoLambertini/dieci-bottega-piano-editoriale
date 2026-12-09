@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 09/12/2026, 03:37:52
+Ultimo controllo: 09/12/2026, 20:03:28
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -32,7 +32,7 @@ Ultimo controllo: 09/12/2026, 03:37:52
 | 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | programmato |
 | 2026-12-24 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | programmato |
 | 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | da_programmare |
-| 2026-12-28 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | da_programmare |
+| 2026-12-28 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | programmato |
 | 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | da_programmare |
 | 2027-01-02 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | da_programmare |
 
@@ -40,7 +40,6 @@ Ultimo controllo: 09/12/2026, 03:37:52
 
 ### linkedin
 
-- 09/12/26, 18:30 · Perché su Google Maps compaiono i concorrenti e non tu? Google usa tre
 - 10/12/26, 18:30 · Il testo grigio chiaro su fondo bianco è elegante sul monitor del desi
 - 12/12/26, 11:00 · Vero. Si chiama mobile-first indexing: Google usa la versione mobile d
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc
@@ -50,6 +49,7 @@ Ultimo controllo: 09/12/2026, 03:37:52
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
+- 28/12/26, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche
