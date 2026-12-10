@@ -2160,8 +2160,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-11 18:30",
-      "dueAt": "2026-12-11T17:30:00.000Z",
+      "quando": "2027-01-06 18:30",
+      "dueAt": "2027-01-06T17:30:00.000Z",
       "nota": "Da girare: Lorenzo in camera + schermo con FAQ e demo risposta automatica (attività fittizia). Contenuto AI-assisted: dichiararlo. Quando il video è pronto va in media/strategia/S09.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2179,7 +2179,16 @@
           "video": "media/strategia/S09.mp4",
           "stato": "manca_video"
         }
-      }
+      },
+      "sostituzioni": [
+        {
+          "il": "2026-12-10T19:50:52.906675Z",
+          "da": "2026-12-11 18:30",
+          "a": "2027-01-06 18:30",
+          "conContenuto": "R53",
+          "nota": "correzione manuale serale"
+        }
+      ]
     },
     {
       "id": "R42",
@@ -2863,8 +2872,8 @@
       "titolo": "Come leggono il sito",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-06 18:30",
-      "dueAt": "2027-01-06T17:30:00.000Z",
+      "quando": "2027-01-27 18:30",
+      "dueAt": "2027-01-27T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Come leggono il tuo sito?\nNon leggono parola per parola. Due passate in alto, poi giù a sinistra. Le prime parole decidono quasi tutto (fonte: Nielsen Norman Group, eyetracking).\nPer questo pesiamo ogni parola. Soprattutto le prime.\n#copywriting #ux #webdesign #sitiweb #bottegadigitale",
@@ -3388,8 +3397,8 @@
       "titolo": "Tre secondi",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-27 18:30",
-      "dueAt": "2027-01-27T17:30:00.000Z",
+      "quando": "2026-12-11 18:30",
+      "dueAt": "2026-12-11T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Quanto aspetti che un sito si apra? Due secondi, forse tre.\nIl 53% delle visite da mobile viene abbandonato se il sito ci mette più di 3 secondi (fonte: Google). Per questo da noi: mobile-first, codice pulito, performance vere.\nOgni millisecondo è una scelta consapevole.\n#velocita #mobilefirst #sitiweb #webdesign #pmiitaliane",
