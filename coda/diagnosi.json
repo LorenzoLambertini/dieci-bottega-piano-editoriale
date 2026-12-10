@@ -729,10 +729,10 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b185f67c731c7cb6cd4b95d",
-        "dueAt": "2026-12-09T17:30:00.000Z",
+        "id": "6b19a6003c728527582c416f",
+        "dueAt": "2026-12-28T17:30:00.000Z",
         "sentAt": null,
-        "text": "Perché su Google Maps compaiono i concorrenti e non tu?\n\nGoo",
+        "text": "Foto stock o la tua faccia?\n\nGli utenti ignorano le foto dec",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b185f67c731c7cb6cd4b95d",
+        "dueAt": "2026-12-09T17:30:00.000Z",
+        "sentAt": "2026-12-09T17:32:05.518Z",
+        "text": "Perché su Google Maps compaiono i concorrenti e non tu?\n\nGoo",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b15bc71d2f760b7339ddd13",
         "dueAt": "2026-12-07T17:30:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6aea3b635a7c19a37cd0373a",
-        "dueAt": "2026-11-04T17:30:00.000Z",
-        "sentAt": "2026-11-04T17:31:45.278Z",
-        "text": "\"Se il sito è un po' lento, perdo solo qualche visita.\" Fals",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Tue, 08 Dec 2026 19:51:40 GMT 2888614",
-    "media/reel/R07.mp4": "200 Tue, 08 Dec 2026 19:51:40 GMT 3173777",
-    "index.html": "200 Tue, 08 Dec 2026 19:51:40 GMT 104461"
+    "media/reel/R02.mp4": "200 Wed, 09 Dec 2026 19:50:44 GMT 2888614",
+    "media/reel/R07.mp4": "200 Wed, 09 Dec 2026 19:53:18 GMT 3173777",
+    "index.html": "200 Wed, 09 Dec 2026 19:52:14 GMT 104461"
   }
 }

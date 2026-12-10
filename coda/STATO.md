@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 09/12/2026, 20:03:28
+Ultimo controllo: 10/12/2026, 07:52:49
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 09/12/2026, 20:03:28
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
-- 28/12/26, 18:30 · 
+- 28/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 
 
 ## Ultime sostituzioni automatiche
