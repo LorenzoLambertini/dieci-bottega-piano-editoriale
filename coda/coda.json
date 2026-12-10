@@ -3413,7 +3413,9 @@
         "linkedin": {
           "testo": "Il 53% delle visite da mobile viene abbandonato se il sito ci mette più di 3 secondi a caricare. (Google)\n\nPer questo, in ogni progetto, tre scelte non sono negoziabili:\npensato prima per il telefono,\ncodice pulito, senza plugin superflui,\nperformance misurate sui telefoni reali, non sul computer.\n\nOgni millisecondo è una scelta consapevole.\n\n#Performance #MobileFirst #WebDesign",
           "video": "media/reel/R53.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b1b0307625585b8a1cac88b",
+          "programmatoIl": "2026-12-10T19:52:39.710Z"
         }
       }
     },
