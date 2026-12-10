@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T19:49+00:00",
+ "aggiornato": "2026-12-10T19:52+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -372,42 +372,11 @@
    }
   },
   {
-   "id": "R41",
-   "titolo": "Testo accessibile",
-   "tipo": "reel",
-   "quando": "2026-12-10 18:30",
-   "dueAt": "2026-12-10T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R41_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R41.mp4",
-   "durata": 30,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Quale testo è accessibile? A o B nei commenti.\nContrasto sufficiente significa WCAG 2.1, livello AA. E dal 28 giugno 2025 per molti servizi digitali, e-commerce compreso, è un obbligo.\n#accessibilita #wcag #ecommerce #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Due testi per un e-commerce: grigio chiaro su bianco o scuro e ben leggibile. Quale è accessibile, A o B?",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Il testo grigio chiaro su fondo bianco è elegante sul monitor del designer e illeggibile per molti utenti.\n\nIl riferimento è WCAG 2.1, livello AA, che fissa un contrasto minimo. E dal 28 giugno 2025 per molti servizi digitali, e-commerce compreso, non è più una buona pratica: è un obbligo.\n\nInformazione generale, non è una consulenza legale.\n\n#Accessibilità #Ecommerce #WCAG",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "S09",
    "titolo": "Le 5 domande",
    "tipo": "reel",
-   "quando": "2026-12-11 18:30",
-   "dueAt": "2026-12-11T17:30:00.000Z",
+   "quando": "2027-01-06 18:30",
+   "dueAt": "2027-01-06T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -431,7 +400,16 @@
      "formato": "video",
      "errore": null
     }
-   }
+   },
+   "sostituzioni": [
+    {
+     "il": "2026-12-10T19:50:52.906675Z",
+     "da": "2026-12-11 18:30",
+     "a": "2027-01-06 18:30",
+     "conContenuto": "R53",
+     "nota": "correzione manuale serale"
+    }
+   ]
   },
   {
    "id": "R42",
@@ -970,37 +948,6 @@
    }
   },
   {
-   "id": "R85",
-   "titolo": "Come leggono il sito",
-   "tipo": "reel",
-   "quando": "2027-01-06 18:30",
-   "dueAt": "2027-01-06T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R85_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R85.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Come leggono il tuo sito?\nNon leggono parola per parola. Due passate in alto, poi giù a sinistra. Le prime parole decidono quasi tutto (fonte: Nielsen Norman Group, eyetracking).\nPer questo pesiamo ogni parola. Soprattutto le prime.\n#copywriting #ux #webdesign #sitiweb #bottegadigitale",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Come leggono il tuo sito? Non parola per parola: due occhiate in alto, poi giù a sinistra.\n\nPer questo pesiamo ogni parola, soprattutto le prime.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "da_programmare",
-     "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R66",
    "titolo": "Quale caricamento",
    "tipo": "reel",
@@ -1522,6 +1469,68 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R92",
+   "titolo": "Risposte alle recensioni",
+   "tipo": "reel",
+   "quando": "2027-01-24 11:00",
+   "dueAt": "2027-01-24T10:00:00.000Z",
+   "slide": [],
+   "poster": "img/R92_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R92.mp4",
+   "durata": 29,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Vero o falso: \"Se rispondi a una recensione, chi l'ha scritta viene avvisato.\"\nVota nei commenti. Nel video la risposta, e un dettaglio su con quale nome compare la tua risposta. Fonte: Google, guida del Profilo dell'Attività.\n#recensioni #googlebusiness #verofalso #pmiitaliane #bologna",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Vero o falso: \"Se rispondi a una recensione su Google, chi l'ha scritta viene avvisato.\"\n\nVota qui sotto.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Vero: quando rispondi a una recensione su Google, chi l'ha scritta riceve una notifica.\n\nE la risposta compare a nome dell'attività: il tuo nome personale non si vede. (Google, guida del Profilo dell'Attività)\n\nRispondere costa due minuti, riapre un contatto con un cliente e mostra a tutti gli altri che l'attività è presente.\n\n#Recensioni #GoogleBusiness #PMI",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
+   "id": "R53",
+   "titolo": "Tre secondi",
+   "tipo": "reel",
+   "quando": "2026-12-11 18:30",
+   "dueAt": "2026-12-11T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R53_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R53.mp4",
+   "durata": 25,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Quanto aspetti che un sito si apra? Due secondi, forse tre.\nIl 53% delle visite da mobile viene abbandonato se il sito ci mette più di 3 secondi (fonte: Google). Per questo da noi: mobile-first, codice pulito, performance vere.\nOgni millisecondo è una scelta consapevole.\n#velocita #mobilefirst #sitiweb #webdesign #pmiitaliane",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Quanto aspetti che un sito si apra? Due secondi, forse tre. Poi chiudi.\n\nLo fanno anche i tuoi clienti: il 53% abbandona un sito che ci mette più di 3 secondi da telefono.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Il 53% delle visite da mobile viene abbandonato se il sito ci mette più di 3 secondi a caricare. (Google)\n\nPer questo, in ogni progetto, tre scelte non sono negoziabili:\npensato prima per il telefono,\ncodice pulito, senza plugin superflui,\nperformance misurate sui telefoni reali, non sul computer.\n\nOgni millisecondo è una scelta consapevole.\n\n#Performance #MobileFirst #WebDesign",
      "formato": "video",
      "errore": null
     }
