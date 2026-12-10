@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 10/12/2026, 20:52:39
+Ultimo controllo: 10/12/2026, 21:57:46
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 10/12/2026, 20:52:39
 
 ### linkedin
 
-- 11/12/26, 18:30 · 
+- 11/12/26, 18:30 · Il 53% delle visite da mobile viene abbandonato se il sito ci mette pi
 - 12/12/26, 11:00 · Vero. Si chiama mobile-first indexing: Google usa la versione mobile d
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc
 - 18/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
