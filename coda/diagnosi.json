@@ -729,6 +729,19 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b1b0307625585b8a1cac88b",
+        "dueAt": "2026-12-11T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Il 53% delle visite da mobile viene abbandonato se il sito c",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b19a6003c728527582c416f",
         "dueAt": "2026-12-28T17:30:00.000Z",
         "sentAt": null,
@@ -837,19 +850,6 @@
         "dueAt": "2026-12-12T10:00:00.000Z",
         "sentAt": null,
         "text": "Vero. Si chiama mobile-first indexing: Google usa la version",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b00d232d9cbb430a1029521",
-        "dueAt": "2026-12-10T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Il testo grigio chiaro su fondo bianco è elegante sul monito",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1070,6 +1070,19 @@
         "via": "buffer"
       },
       {
+        "id": "6b00d232d9cbb430a1029521",
+        "dueAt": "2026-12-10T17:30:00.000Z",
+        "sentAt": "2026-12-10T17:34:37.594Z",
+        "text": "Il testo grigio chiaro su fondo bianco è elegante sul monito",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
         "id": "6aff53176eef0cb67e4d6926",
         "dueAt": "2026-11-20T17:30:00.000Z",
         "sentAt": "2026-11-20T17:31:14.528Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6aecddd2845dce9f7663b861",
-        "dueAt": "2026-11-06T17:30:00.000Z",
-        "sentAt": "2026-11-06T17:31:36.485Z",
-        "text": "Nella pagina \"Chi siamo\" le persone vere vengono guardate. L",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Wed, 09 Dec 2026 19:50:44 GMT 2888614",
-    "media/reel/R07.mp4": "200 Wed, 09 Dec 2026 19:53:18 GMT 3173777",
-    "index.html": "200 Wed, 09 Dec 2026 19:52:14 GMT 104461"
+    "media/reel/R02.mp4": "200 Thu, 10 Dec 2026 20:58:45 GMT 2888614",
+    "media/reel/R07.mp4": "200 Thu, 10 Dec 2026 20:58:45 GMT 3173777",
+    "index.html": "200 Thu, 10 Dec 2026 20:58:46 GMT 104461"
   }
 }
