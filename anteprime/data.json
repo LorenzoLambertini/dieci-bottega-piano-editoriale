@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T19:52+00:00",
+ "aggiornato": "2026-12-11T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -1506,31 +1506,31 @@
    }
   },
   {
-   "id": "R53",
-   "titolo": "Tre secondi",
+   "id": "R93",
+   "titolo": "Il primo sguardo",
    "tipo": "reel",
-   "quando": "2026-12-11 18:30",
-   "dueAt": "2026-12-11T17:30:00.000Z",
+   "quando": "2027-01-25 18:30",
+   "dueAt": "2027-01-25T17:30:00.000Z",
    "slide": [],
-   "poster": "img/R53_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R53.mp4",
-   "durata": 25,
+   "poster": "img/R93_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R93.mp4",
+   "durata": 30,
    "canali": {
     "instagram": {
      "stato": "da_programmare",
-     "testo": "Quanto aspetti che un sito si apra? Due secondi, forse tre.\nIl 53% delle visite da mobile viene abbandonato se il sito ci mette più di 3 secondi (fonte: Google). Per questo da noi: mobile-first, codice pulito, performance vere.\nOgni millisecondo è una scelta consapevole.\n#velocita #mobilefirst #sitiweb #webdesign #pmiitaliane",
+     "testo": "Primo sguardo: quale sito di uno studio dentistico ispira fiducia? A o B nei commenti.\nOrdine, spazio, un messaggio chiaro. Nel video in quanto tempo si forma il giudizio estetico: prima ancora di leggere. Fonte: Lindgaard et al.\n#webdesign #primaimpressione #fiducia #sitiweb #pmiitaliane",
      "formato": "video",
      "errore": null
     },
     "facebook": {
      "stato": "da_programmare",
-     "testo": "Quanto aspetti che un sito si apra? Due secondi, forse tre. Poi chiudi.\n\nLo fanno anche i tuoi clienti: il 53% abbandona un sito che ci mette più di 3 secondi da telefono.",
+     "testo": "Primo sguardo: il sito di uno studio dentistico ordinato e chiaro, o pieno di colori e offerte? Quale ti ispira fiducia, A o B?",
      "formato": "video",
      "errore": null
     },
     "linkedin": {
      "stato": "da_programmare",
-     "testo": "Il 53% delle visite da mobile viene abbandonato se il sito ci mette più di 3 secondi a caricare. (Google)\n\nPer questo, in ogni progetto, tre scelte non sono negoziabili:\npensato prima per il telefono,\ncodice pulito, senza plugin superflui,\nperformance misurate sui telefoni reali, non sul computer.\n\nOgni millisecondo è una scelta consapevole.\n\n#Performance #MobileFirst #WebDesign",
+     "testo": "Il giudizio estetico su un sito si forma in 50 millisecondi, prima di leggere una sola parola. (Lindgaard et al., 2006)\n\nPer uno studio dentistico, come per ogni attività dove conta la fiducia, la scelta è chiara: ordine, spazio, un messaggio solo.\n\nI colori accesi e le offerte lampeggianti funzionano al mercato. Non quando qualcuno deve affidarti la propria salute.\n\n#WebDesign #Fiducia #PMI",
      "formato": "video",
      "errore": null
     }
