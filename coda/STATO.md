@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 11/12/2026, 09:31:51
+Ultimo controllo: 11/12/2026, 23:03:47
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -30,7 +30,7 @@ Ultimo controllo: 11/12/2026, 09:31:51
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | programmato |
 | 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | programmato |
 | 2026-12-24 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | programmato |
-| 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | da_programmare |
+| 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | programmato |
 | 2026-12-28 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | programmato |
 | 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | da_programmare |
 | 2027-01-02 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | da_programmare |
@@ -40,7 +40,6 @@ Ultimo controllo: 11/12/2026, 09:31:51
 
 ### linkedin
 
-- 11/12/26, 18:30 · Il 53% delle visite da mobile viene abbandonato se il sito ci mette pi
 - 12/12/26, 11:00 · Vero. Si chiama mobile-first indexing: Google usa la versione mobile d
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc
 - 18/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
@@ -50,6 +49,7 @@ Ultimo controllo: 11/12/2026, 09:31:51
 - 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
+- 30/12/26, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche
