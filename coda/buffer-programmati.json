@@ -1,17 +1,6 @@
 {
   "linkedin": [
     {
-      "id": "6b019d2b846b0ee9070e9c08",
-      "dueAt": "2026-12-12T10:00:00.000Z",
-      "text": "Vero. Si chiama mobile-first indexing: Google usa la versione mobile di un sito per indicizzarlo e posizionarlo. (Google Search Central)\n\nSe il sito da telefono è una versione ridotta, lenta o con contenuti nascosti, per Google quello è il tuo sito.\n\nIl controllo più utile che puoi fare oggi dura un minuto: apri il tuo sito dal telefono e cerca quello che cercherebbe un cliente.\n\n#SEO #MobileFirst #PMI",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R42.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
       "id": "6b0784859f6dda31ccaee1a3",
       "dueAt": "2026-12-15T17:30:00.000Z",
       "text": "European Accessibility Act: dal 28 giugno 2025 valgono obblighi di accessibilità per molti servizi digitali rivolti ai consumatori. In Italia, D.Lgs. 82/2022.\n\nRiguarda anche l'e-commerce. Il riferimento tecnico è WCAG 2.1, livello AA. Le microimprese di servizi (meno di 10 dipendenti, fatturato o bilancio fino a 2 milioni) sono esenti.\n\nSe vendi online e non sei sicuro di rientrare nell'esenzione, è il momento di verificarlo.\n\nInformazione generale, non è una consulenza legale.\n\n#Accessibilità #Ecommerce #EAA",
@@ -29,17 +18,6 @@
       "assets": [
         {
           "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R47.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b0ae291b8ec87c6cecf7900",
-      "dueAt": "2026-12-19T10:00:00.000Z",
-      "text": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Chi lavora davvero al progetto?\n2. A chi è intestato il dominio?\n3. Con quale tecnologia, e perché?\n4. Quando si pensa a Google?\n5. Cosa succede dopo il lancio?\n\nLe nostre risposte: Lorenzo e Tommaso. A te. Next.js, codice scritto a mano. Dal primo giorno. Supporto post-lancio, incluso.\n\nPrezzi pubblici, tempi reali, limiti chiari.\n\n#PMI #Consigli #WebDesign",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R63.mp4",
           "tipo": "video/mp4"
         }
       ]

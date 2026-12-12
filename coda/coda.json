@@ -2403,9 +2403,8 @@
           "testo": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Chi lavora davvero al progetto?\n2. A chi è intestato il dominio?\n3. Con quale tecnologia, e perché?\n4. Quando si pensa a Google?\n5. Cosa succede dopo il lancio?\n\nLe nostre risposte: Lorenzo e Tommaso. A te. Next.js, codice scritto a mano. Dal primo giorno. Supporto post-lancio, incluso.\n\nPrezzi pubblici, tempi reali, limiti chiari.\n\n#PMI #Consigli #WebDesign",
           "video": "media/reel/R63.mp4",
           "stato": "programmato",
-          "bufferId": "6b0ae291b8ec87c6cecf7900",
-          "programmatoIl": "2026-11-28T14:17:53.992Z",
-          "daAggiornare": true
+          "bufferId": "6b1da6416424bceeb236270c",
+          "programmatoIl": "2026-12-12T19:53:37.339Z"
         }
       }
     },
@@ -2764,7 +2763,9 @@
         "linkedin": {
           "testo": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994 in Giappone per un motivo molto concreto: tracciare i ricambi delle auto in fabbrica. (Denso Wave)\n\nOggi è sui menu dei ristoranti e sui biglietti da visita. Un buon promemoria: gli strumenti che durano nascono quasi sempre per risolvere un problema pratico, non per stupire.\n\n#QRCode #Curiosità #Innovazione",
           "video": "media/reel/R59.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b1da641466ad54a07898674",
+          "programmatoIl": "2026-12-12T19:53:37.860Z"
         }
       }
     },
