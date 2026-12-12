@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 12/12/2026, 20:53:37
+Ultimo controllo: 12/12/2026, 21:50:04
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 12/12/2026, 20:53:37
 
 ### linkedin
 
-- 13/12/26, 11:00 · 
+- 13/12/26, 11:00 · Cinque domande da fare a un'agenzia prima di firmare: 1. Chi lavora da
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc
 - 18/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
@@ -49,7 +49,7 @@ Ultimo controllo: 12/12/2026, 20:53:37
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
-- 01/01/27, 18:30 · 
+- 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 
 
 ## Ultime sostituzioni automatiche
