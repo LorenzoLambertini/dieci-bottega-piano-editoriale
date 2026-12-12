@@ -98,6 +98,17 @@
           "tipo": "video/mp4"
         }
       ]
+    },
+    {
+      "id": "6b1c73422db604a508a59b80",
+      "dueAt": "2026-12-30T17:30:00.000Z",
+      "text": "Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 1987.\n\nE il registro dei domini .it è ancora oggi gestito dal CNR, a Pisa, presso l'Istituto di Informatica e Telematica.\n\nUna piccola curiosità che dice una cosa grande: l'Italia c'era fin dall'inizio. Tanti siti delle nostre imprese, invece, sono rimasti a quell'epoca.\n\n#Domini #StoriaDelWeb #Italia",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R57.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
     }
   ]
 }
