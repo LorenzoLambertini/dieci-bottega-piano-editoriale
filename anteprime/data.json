@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T19:53+00:00",
+ "aggiornato": "2026-12-13T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -78,8 +78,8 @@
    "id": "S07",
    "titolo": "Sito del lunedì: il menu in PDF",
    "tipo": "reel",
-   "quando": "2026-12-14 18:30",
-   "dueAt": "2026-12-14T17:30:00.000Z",
+   "quando": "2027-01-11 18:30",
+   "dueAt": "2027-01-11T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -477,8 +477,8 @@
    "id": "S02",
    "titolo": "Il numero che non si clicca",
    "tipo": "reel",
-   "quando": "2026-12-17 18:30",
-   "dueAt": "2026-12-17T17:30:00.000Z",
+   "quando": "2027-01-14 18:30",
+   "dueAt": "2027-01-14T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -508,8 +508,8 @@
    "id": "R47",
    "titolo": "Imprese che usano l’AI",
    "tipo": "reel",
-   "quando": "2026-12-18 18:30",
-   "dueAt": "2026-12-18T17:30:00.000Z",
+   "quando": "2026-12-14 18:30",
+   "dueAt": "2026-12-14T17:30:00.000Z",
    "slide": [],
    "poster": "img/R47_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R47.mp4",
@@ -530,37 +530,6 @@
     "linkedin": {
      "stato": "programmato",
      "testo": "Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'intelligenza artificiale. Il doppio del 2024. (Istat, Imprese e ICT)\n\nMa la media nasconde una frattura: nelle grandi imprese siamo al 53,1%, nelle PMI al 15,7%.\n\nNon è una questione di budget. Molte automazioni utili a una piccola attività costano meno di un abbonamento software.\n\n#IntelligenzaArtificiale #Istat #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R63",
-   "titolo": "Cinque domande",
-   "tipo": "reel",
-   "quando": "2026-12-13 11:00",
-   "dueAt": "2026-12-13T10:00:00.000Z",
-   "slide": [],
-   "poster": "img/R63_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R63.mp4",
-   "durata": 26,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Prima di firmare, cinque domande da fare a un'agenzia.\nChi lavora davvero al progetto? A chi è intestato il dominio? Con quale tecnologia, e perché? Quando si pensa a Google? Cosa succede dopo il lancio?\nLe nostre risposte: Lorenzo e Tommaso. A te. Next.js, codice a mano. Dal primo giorno. Supporto post-lancio, incluso. Prezzi pubblici, tempi reali, limiti chiari.\n#sitiweb #pmiitaliane #consigli #bottegadigitale #bologna",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Prima di firmare con un'agenzia, fai queste 5 domande: chi lavora al progetto? A chi è intestato il dominio? Con che tecnologia? Quando si pensa a Google? Cosa succede dopo?\n\nSalvalo per quando ti servirà.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Chi lavora davvero al progetto?\n2. A chi è intestato il dominio?\n3. Con quale tecnologia, e perché?\n4. Quando si pensa a Google?\n5. Cosa succede dopo il lancio?\n\nLe nostre risposte: Lorenzo e Tommaso. A te. Next.js, codice scritto a mano. Dal primo giorno. Supporto post-lancio, incluso.\n\nPrezzi pubblici, tempi reali, limiti chiari.\n\n#PMI #Consigli #WebDesign",
      "formato": "video",
      "errore": null
     }
@@ -816,7 +785,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994 in Giappone per un motivo molto concreto: tracciare i ricambi delle auto in fabbrica. (Denso Wave)\n\nOggi è sui menu dei ristoranti e sui biglietti da visita. Un buon promemoria: gli strumenti che durano nascono quasi sempre per risolvere un problema pratico, non per stupire.\n\n#QRCode #Curiosità #Innovazione",
      "formato": "video",
      "errore": null
@@ -917,11 +886,42 @@
    }
   },
   {
+   "id": "R85",
+   "titolo": "Come leggono il sito",
+   "tipo": "reel",
+   "quando": "2027-01-27 18:30",
+   "dueAt": "2027-01-27T17:30:00.000Z",
+   "slide": [],
+   "poster": "img/R85_poster.jpg",
+   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R85.mp4",
+   "durata": 25,
+   "canali": {
+    "instagram": {
+     "stato": "da_programmare",
+     "testo": "Come leggono il tuo sito?\nNon leggono parola per parola. Due passate in alto, poi giù a sinistra. Le prime parole decidono quasi tutto (fonte: Nielsen Norman Group, eyetracking).\nPer questo pesiamo ogni parola. Soprattutto le prime.\n#copywriting #ux #webdesign #sitiweb #bottegadigitale",
+     "formato": "video",
+     "errore": null
+    },
+    "facebook": {
+     "stato": "da_programmare",
+     "testo": "Come leggono il tuo sito? Non parola per parola: due occhiate in alto, poi giù a sinistra.\n\nPer questo pesiamo ogni parola, soprattutto le prime.",
+     "formato": "video",
+     "errore": null
+    },
+    "linkedin": {
+     "stato": "da_programmare",
+     "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
+     "formato": "video",
+     "errore": null
+    }
+   }
+  },
+  {
    "id": "R66",
    "titolo": "Quale caricamento",
    "tipo": "reel",
-   "quando": "2027-01-07 18:30",
-   "dueAt": "2027-01-07T17:30:00.000Z",
+   "quando": "2026-12-18 18:30",
+   "dueAt": "2026-12-18T17:30:00.000Z",
    "slide": [],
    "poster": "img/R66_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R66.mp4",
@@ -1044,8 +1044,8 @@
    "id": "R69",
    "titolo": "Errori di accessibilita",
    "tipo": "reel",
-   "quando": "2027-01-11 18:30",
-   "dueAt": "2027-01-11T17:30:00.000Z",
+   "quando": "2027-01-07 18:30",
+   "dueAt": "2027-01-07T17:30:00.000Z",
    "slide": [],
    "poster": "img/R69_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R69.mp4",
@@ -1137,8 +1137,8 @@
    "id": "R74",
    "titolo": "Il carrello abbandonato",
    "tipo": "reel",
-   "quando": "2027-01-14 18:30",
-   "dueAt": "2027-01-14T17:30:00.000Z",
+   "quando": "2026-12-17 18:30",
+   "dueAt": "2026-12-17T17:30:00.000Z",
    "slide": [],
    "poster": "img/R74_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R74.mp4",
