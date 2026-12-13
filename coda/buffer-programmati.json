@@ -1,12 +1,45 @@
 {
   "linkedin": [
     {
+      "id": "6b1ef76cbee0e9daaefe660f",
+      "dueAt": "2026-12-14T17:30:00.000Z",
+      "text": "Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'intelligenza artificiale. Il doppio del 2024. (Istat, Imprese e ICT)\n\nMa la media nasconde una frattura: nelle grandi imprese siamo al 53,1%, nelle PMI al 15,7%.\n\nNon è una questione di budget. Molte automazioni utili a una piccola attività costano meno di un abbonamento software.\n\n#IntelligenzaArtificiale #Istat #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R47.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6b0784859f6dda31ccaee1a3",
       "dueAt": "2026-12-15T17:30:00.000Z",
       "text": "European Accessibility Act: dal 28 giugno 2025 valgono obblighi di accessibilità per molti servizi digitali rivolti ai consumatori. In Italia, D.Lgs. 82/2022.\n\nRiguarda anche l'e-commerce. Il riferimento tecnico è WCAG 2.1, livello AA. Le microimprese di servizi (meno di 10 dipendenti, fatturato o bilancio fino a 2 milioni) sono esenti.\n\nSe vendi online e non sei sicuro di rientrare nell'esenzione, è il momento di verificarlo.\n\nInformazione generale, non è una consulenza legale.\n\n#Accessibilità #Ecommerce #EAA",
       "assets": [
         {
           "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R58.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b1ef770409ff957988d7d19",
+      "dueAt": "2026-12-17T17:30:00.000Z",
+      "text": "Il 48% di chi abbandona un carrello online lo fa per i costi extra troppo alti: spedizione, tasse, commissioni scoperte all'ultimo passaggio. (Baymard Institute)\n\nLa soluzione non è sempre abbassare i prezzi. Spesso basta mostrarli prima: costi chiari dalla scheda prodotto, niente sorprese al checkout.\n\n#Ecommerce #Checkout #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R74.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b1ef775cc218f1d97c59905",
+      "dueAt": "2026-12-18T17:30:00.000Z",
+      "text": "Per Google il contenuto principale di una pagina deve comparire entro 2,5 secondi (LCP, web.dev).\n\nNel 2016, in 3G, una homepage mobile ci metteva in media 19 secondi. (Google)\n\nLe connessioni sono migliorate, ma molti siti si sono appesantiti nella stessa misura. Una rotellina che gira non è un dettaglio grafico: è il momento in cui il cliente decide se aspettare.\n\n#Performance #CoreWebVitals #UX",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R66.mp4",
           "tipo": "video/mp4"
         }
       ]
@@ -73,17 +106,6 @@
       "assets": [
         {
           "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R57.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
-      "id": "6b1da641466ad54a07898674",
-      "dueAt": "2027-01-01T17:30:00.000Z",
-      "text": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994 in Giappone per un motivo molto concreto: tracciare i ricambi delle auto in fabbrica. (Denso Wave)\n\nOggi è sui menu dei ristoranti e sui biglietti da visita. Un buon promemoria: gli strumenti che durano nascono quasi sempre per risolvere un problema pratico, non per stupire.\n\n#QRCode #Curiosità #Innovazione",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R59.mp4",
           "tipo": "video/mp4"
         }
       ]

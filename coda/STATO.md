@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 13/12/2026, 20:52:21
+Ultimo controllo: 13/12/2026, 21:00:13
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,10 +40,10 @@ Ultimo controllo: 13/12/2026, 20:52:21
 
 ### linkedin
 
-- 14/12/26, 18:30 · 
+- 14/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc
-- 17/12/26, 18:30 · 
-- 18/12/26, 18:30 · 
+- 17/12/26, 18:30 · Il 48% di chi abbandona un carrello online lo fa per i costi extra tro
+- 18/12/26, 18:30 · Per Google il contenuto principale di una pagina deve comparire entro 
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
