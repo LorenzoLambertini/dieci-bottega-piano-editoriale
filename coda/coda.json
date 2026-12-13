@@ -1776,8 +1776,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-12-14 18:30",
-      "dueAt": "2026-12-14T17:30:00.000Z",
+      "quando": "2027-01-11 18:30",
+      "dueAt": "2027-01-11T17:30:00.000Z",
       "nota": "Da girare: Lorenzo in camera + registrazione schermo da telefono: menu PDF vs menu HTML su trattoria fittizia. Quando il video è pronto va in media/strategia/S07.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2333,8 +2333,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-12-17 18:30",
-      "dueAt": "2026-12-17T17:30:00.000Z",
+      "quando": "2027-01-14 18:30",
+      "dueAt": "2027-01-14T17:30:00.000Z",
       "nota": "Da girare: Lorenzo in camera + 2 registrazioni schermo da iPhone (numero testo / numero cliccabile) su sito fittizio. Quando il video è pronto va in media/strategia/S02.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2359,8 +2359,8 @@
       "titolo": "Imprese che usano l’AI",
       "formato": "Quiz",
       "tipo": "reel",
-      "quando": "2026-12-18 18:30",
-      "dueAt": "2026-12-18T17:30:00.000Z",
+      "quando": "2026-12-14 18:30",
+      "dueAt": "2026-12-14T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Imprese italiane che usano l'AI nel 2025: il 4%, il 50% o il 16,4%?\nRispondi nei commenti. Nel video il dato Istat, quanto è cresciuto in un anno e la differenza enorme tra grandi imprese e PMI.\n#intelligenzaartificiale #istat #pmiitaliane #digitale #automazioni",
@@ -2377,7 +2377,8 @@
           "video": "media/reel/R47.mp4",
           "stato": "programmato",
           "bufferId": "6b0a21242a2e4f66cae6caba",
-          "programmatoIl": "2026-11-28T00:32:36.168Z"
+          "programmatoIl": "2026-11-28T00:32:36.168Z",
+          "daAggiornare": true
         }
       }
     },
@@ -2901,8 +2902,8 @@
       "titolo": "Quale caricamento",
       "formato": "A o B?",
       "tipo": "reel",
-      "quando": "2027-01-07 18:30",
-      "dueAt": "2027-01-07T17:30:00.000Z",
+      "quando": "2026-12-18 18:30",
+      "dueAt": "2026-12-18T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Quale caricamento ti fa restare? A o B nei commenti.\nPer Google il contenuto principale deve comparire entro 2,5 secondi. Nel video quanto ci metteva in media una homepage mobile qualche anno fa.\n#velocita #corewebvitals #ux #sitiweb #pmiitaliane",
@@ -3001,8 +3002,8 @@
       "titolo": "Errori di accessibilita",
       "formato": "Quiz",
       "tipo": "reel",
-      "quando": "2027-01-11 18:30",
-      "dueAt": "2027-01-11T17:30:00.000Z",
+      "quando": "2027-01-07 18:30",
+      "dueAt": "2027-01-07T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Il milione di siti più visitati al mondo: quante home page hanno errori di accessibilità? Il 25%, il 60% o il 95,9%?\nRispondi nei commenti. Nel video la risposta e l'errore più comune, quello che si vede a occhio nudo. Fonte: WebAIM Million.\n#accessibilita #webaim #webdesign #sitiweb #pmiitaliane",
@@ -3076,8 +3077,8 @@
       "titolo": "Il carrello abbandonato",
       "formato": "Quiz",
       "tipo": "reel",
-      "quando": "2027-01-14 18:30",
-      "dueAt": "2027-01-14T17:30:00.000Z",
+      "quando": "2026-12-17 18:30",
+      "dueAt": "2026-12-17T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Perché tanti abbandonano il carrello? Per i colori, per troppe foto o per i costi extra?\nRispondi nei commenti. Nel video la percentuale e cosa intendiamo per costi extra. Fonte: Baymard Institute.\n#ecommerce #carrello #ux #pmiitaliane #vendereonline",
