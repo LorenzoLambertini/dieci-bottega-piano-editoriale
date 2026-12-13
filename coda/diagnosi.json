@@ -729,6 +729,32 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b1da6416424bceeb236270c",
+        "dueAt": "2026-12-13T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Ch",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b1da641466ad54a07898674",
+        "dueAt": "2027-01-01T17:30:00.000Z",
+        "sentAt": null,
+        "text": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b1c73422db604a508a59b80",
         "dueAt": "2026-12-30T17:30:00.000Z",
         "sentAt": null,
@@ -807,19 +833,6 @@
         "via": "buffer"
       },
       {
-        "id": "6b0ae291b8ec87c6cecf7900",
-        "dueAt": "2026-12-19T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Ch",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
         "id": "6b0a21242a2e4f66cae6caba",
         "dueAt": "2026-12-18T17:30:00.000Z",
         "sentAt": null,
@@ -837,19 +850,6 @@
         "dueAt": "2026-12-15T17:30:00.000Z",
         "sentAt": null,
         "text": "European Accessibility Act: dal 28 giugno 2025 valgono obbli",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b019d2b846b0ee9070e9c08",
-        "dueAt": "2026-12-12T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Vero. Si chiama mobile-first indexing: Google usa la version",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1083,6 +1083,19 @@
         "via": "buffer"
       },
       {
+        "id": "6b019d2b846b0ee9070e9c08",
+        "dueAt": "2026-12-12T10:00:00.000Z",
+        "sentAt": "2026-12-12T10:03:34.366Z",
+        "text": "Vero. Si chiama mobile-first indexing: Google usa la version",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
         "id": "6b00d232d9cbb430a1029521",
         "dueAt": "2026-12-10T17:30:00.000Z",
         "sentAt": "2026-12-10T17:34:37.594Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6aef80c851492b796ef8b9bc",
-        "dueAt": "2026-11-08T10:00:00.000Z",
-        "sentAt": "2026-11-08T10:00:59.992Z",
-        "text": "Un'animazione che non serve la storia è solo un effetto. Ed ",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Fri, 11 Dec 2026 22:04:40 GMT 2888614",
-    "media/reel/R07.mp4": "200 Fri, 11 Dec 2026 22:04:40 GMT 3173777",
-    "index.html": "200 Fri, 11 Dec 2026 22:04:40 GMT 104461"
+    "media/reel/R02.mp4": "200 Sat, 12 Dec 2026 20:50:48 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sat, 12 Dec 2026 20:50:48 GMT 3173777",
+    "index.html": "200 Sat, 12 Dec 2026 20:50:48 GMT 104461"
   }
 }
