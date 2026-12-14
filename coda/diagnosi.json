@@ -729,10 +729,10 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b1da6416424bceeb236270c",
-        "dueAt": "2026-12-13T10:00:00.000Z",
+        "id": "6b1ef775cc218f1d97c59905",
+        "dueAt": "2026-12-18T17:30:00.000Z",
         "sentAt": null,
-        "text": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Ch",
+        "text": "Per Google il contenuto principale di una pagina deve compar",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -742,10 +742,23 @@
         "via": "buffer"
       },
       {
-        "id": "6b1da641466ad54a07898674",
-        "dueAt": "2027-01-01T17:30:00.000Z",
+        "id": "6b1ef770409ff957988d7d19",
+        "dueAt": "2026-12-17T17:30:00.000Z",
         "sentAt": null,
-        "text": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994",
+        "text": "Il 48% di chi abbandona un carrello online lo fa per i costi",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b1ef76cbee0e9daaefe660f",
+        "dueAt": "2026-12-14T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Nel 2025 il 16,4% delle imprese italiane con almeno 10 addet",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -833,19 +846,6 @@
         "via": "buffer"
       },
       {
-        "id": "6b0a21242a2e4f66cae6caba",
-        "dueAt": "2026-12-18T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Nel 2025 il 16,4% delle imprese italiane con almeno 10 addet",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
         "id": "6b0784859f6dda31ccaee1a3",
         "dueAt": "2026-12-15T17:30:00.000Z",
         "sentAt": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b1da6416424bceeb236270c",
+        "dueAt": "2026-12-13T10:00:00.000Z",
+        "sentAt": "2026-12-13T10:00:53.220Z",
+        "text": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Ch",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b1b0307625585b8a1cac88b",
         "dueAt": "2026-12-11T17:30:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6af0d29251492b796e5a68b3",
-        "dueAt": "2026-11-09T17:30:00.000Z",
-        "sentAt": "2026-11-09T17:31:45.833Z",
-        "text": "Chiudere il banner dei cookie con la X non significa accetta",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Sat, 12 Dec 2026 20:50:48 GMT 2888614",
-    "media/reel/R07.mp4": "200 Sat, 12 Dec 2026 20:50:48 GMT 3173777",
-    "index.html": "200 Sat, 12 Dec 2026 20:50:48 GMT 104461"
+    "media/reel/R02.mp4": "200 Sun, 13 Dec 2026 20:05:54 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sun, 13 Dec 2026 20:05:54 GMT 0",
+    "index.html": "200 Sun, 13 Dec 2026 20:05:54 GMT 104461"
   }
 }
