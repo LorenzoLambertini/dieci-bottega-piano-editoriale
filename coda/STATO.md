@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 14/12/2026, 08:02:47
+Ultimo controllo: 14/12/2026, 23:51:08
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -22,7 +22,6 @@ Ultimo controllo: 14/12/2026, 08:02:47
 | 2026-12-19 11:00 | S12 | 10 giorni in 40 secondi | manca_video | manca_video | manca_video |
 | 2026-12-15 18:30 | R58 | Accessibilita | da_programmare | da_programmare | programmato |
 | 2027-01-14 18:30 | S02 | Il numero che non si clicca | manca_video | manca_video | manca_video |
-| 2026-12-14 18:30 | R47 | Imprese che usano l’AI | da_programmare | da_programmare | programmato |
 | 2026-12-20 11:00 | R49 | Chi risponde entro un’ora | da_programmare | da_programmare | programmato |
 | 2026-12-21 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | programmato |
@@ -30,17 +29,17 @@ Ultimo controllo: 14/12/2026, 08:02:47
 | 2026-12-24 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | programmato |
 | 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | programmato |
 | 2026-12-28 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | programmato |
-| 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | da_programmare |
+| 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | programmato |
 | 2027-01-02 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | da_programmare |
 | 2027-01-03 11:00 | R62 | Piu voci nel menu | da_programmare | da_programmare | da_programmare |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | da_programmare |
 | 2027-01-27 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | da_programmare |
+| 2026-12-18 18:30 | R66 | Quale caricamento | da_programmare | da_programmare | programmato |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 14/12/26, 18:30 · Nel 2025 il 16,4% delle imprese italiane con almeno 10 addetti usa l'i
 - 15/12/26, 18:30 · European Accessibility Act: dal 28 giugno 2025 valgono obblighi di acc
 - 17/12/26, 18:30 · Il 48% di chi abbandona un carrello online lo fa per i costi extra tro
 - 18/12/26, 18:30 · Per Google il contenuto principale di una pagina deve comparire entro 
@@ -50,6 +49,7 @@ Ultimo controllo: 14/12/2026, 08:02:47
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
+- 01/01/27, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche
