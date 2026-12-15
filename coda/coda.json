@@ -1848,8 +1848,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-16 18:30",
-      "dueAt": "2026-12-16T17:30:00.000Z",
+      "quando": "2027-01-19 18:30",
+      "dueAt": "2027-01-19T17:30:00.000Z",
       "nota": "Da girare: Lorenzo o Tommaso in camera + mani su tastiera/telefono con ricerca Google di un nome fittizio. Quando il video è pronto va in media/strategia/S03.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2639,8 +2639,8 @@
       "titolo": "Rispondere alle recensioni",
       "formato": "A o B?",
       "tipo": "reel",
-      "quando": "2026-12-24 18:30",
-      "dueAt": "2026-12-24T17:30:00.000Z",
+      "quando": "2026-12-16 18:30",
+      "dueAt": "2026-12-16T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Arriva una recensione. Come reagisci? A o B nei commenti.\nRispondere mostra che tieni ai clienti. E nel video c'è un dettaglio che pochi sanno su cosa succede quando rispondi. Fonte: Google, guida del Profilo dell'Attività.\n#recensioni #googlebusiness #clienti #pmiitaliane #bologna",
@@ -2657,7 +2657,8 @@
           "video": "media/reel/R56.mp4",
           "stato": "programmato",
           "bufferId": "6b141f44d6128a66acb03cdc",
-          "programmatoIl": "2026-12-05T14:27:16.464Z"
+          "programmatoIl": "2026-12-05T14:27:16.464Z",
+          "daAggiornare": true
         }
       }
     },
@@ -3205,8 +3206,8 @@
       "titolo": "Il cookie wall",
       "formato": "Quiz",
       "tipo": "reel",
-      "quando": "2027-01-19 18:30",
-      "dueAt": "2027-01-19T17:30:00.000Z",
+      "quando": "2026-12-24 18:30",
+      "dueAt": "2026-12-24T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Il cookie wall, cioè bloccare il sito finché non accetti: è sempre ammesso, non è ammesso o solo per l'e-commerce?\nRispondi nei commenti. Nel video la risposta del Garante Privacy (linee guida 2021).\n#cookie #privacy #gdpr #sitiweb #pmiitaliane",
