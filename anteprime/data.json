@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T19:51+00:00",
+ "aggiornato": "2026-12-15T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -156,8 +156,8 @@
    "id": "S03",
    "titolo": "Il passaparola non basta",
    "tipo": "reel",
-   "quando": "2026-12-16 18:30",
-   "dueAt": "2026-12-16T17:30:00.000Z",
+   "quando": "2027-01-19 18:30",
+   "dueAt": "2027-01-19T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -443,37 +443,6 @@
    }
   },
   {
-   "id": "R58",
-   "titolo": "Accessibilita",
-   "tipo": "reel",
-   "quando": "2026-12-15 18:30",
-   "dueAt": "2026-12-15T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R58_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R58.mp4",
-   "durata": 26,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Il tuo e-commerce è accessibile?\nEuropean Accessibility Act: dal 28 giugno 2025 valgono obblighi per molti servizi digitali ai consumatori (in Italia, D.Lgs. 82/2022). Riguarda anche l'e-commerce. Riferimento tecnico: WCAG 2.1, livello AA. Le microimprese di servizi sono esenti.\nInformazione generale, non è una consulenza legale.\n#accessibilita #eaa #ecommerce #pmiitaliane #sitiweb",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Il tuo e-commerce è accessibile?\n\nDal 28 giugno 2025 l'accessibilità è un obbligo per molti servizi digitali, e-commerce compreso. Le microimprese di servizi sono esenti.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "European Accessibility Act: dal 28 giugno 2025 valgono obblighi di accessibilità per molti servizi digitali rivolti ai consumatori. In Italia, D.Lgs. 82/2022.\n\nRiguarda anche l'e-commerce. Il riferimento tecnico è WCAG 2.1, livello AA. Le microimprese di servizi (meno di 10 dipendenti, fatturato o bilancio fino a 2 milioni) sono esenti.\n\nSe vendi online e non sei sicuro di rientrare nell'esenzione, è il momento di verificarlo.\n\nInformazione generale, non è una consulenza legale.\n\n#Accessibilità #Ecommerce #EAA",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "S02",
    "titolo": "Il numero che non si clicca",
    "tipo": "reel",
@@ -641,8 +610,8 @@
    "id": "R56",
    "titolo": "Rispondere alle recensioni",
    "tipo": "reel",
-   "quando": "2026-12-24 18:30",
-   "dueAt": "2026-12-24T17:30:00.000Z",
+   "quando": "2026-12-16 18:30",
+   "dueAt": "2026-12-16T17:30:00.000Z",
    "slide": [],
    "poster": "img/R56_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R56.mp4",
@@ -754,7 +723,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994 in Giappone per un motivo molto concreto: tracciare i ricambi delle auto in fabbrica. (Denso Wave)\n\nOggi è sui menu dei ristoranti e sui biglietti da visita. Un buon promemoria: gli strumenti che durano nascono quasi sempre per risolvere un problema pratico, non per stupire.\n\n#QRCode #Curiosità #Innovazione",
      "formato": "video",
      "errore": null
@@ -1261,8 +1230,8 @@
    "id": "R84",
    "titolo": "Il cookie wall",
    "tipo": "reel",
-   "quando": "2027-01-19 18:30",
-   "dueAt": "2027-01-19T17:30:00.000Z",
+   "quando": "2026-12-24 18:30",
+   "dueAt": "2026-12-24T17:30:00.000Z",
    "slide": [],
    "poster": "img/R84_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R84.mp4",
