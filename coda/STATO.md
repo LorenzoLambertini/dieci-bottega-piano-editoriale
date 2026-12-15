@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 14/12/2026, 23:51:08
+Ultimo controllo: 15/12/2026, 14:18:11
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 14/12/2026, 23:51:08
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
-- 01/01/27, 18:30 · 
+- 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 
 
 ## Ultime sostituzioni automatiche
