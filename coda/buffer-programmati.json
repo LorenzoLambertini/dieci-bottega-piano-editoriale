@@ -1,6 +1,17 @@
 {
   "linkedin": [
     {
+      "id": "6b219a6cc91e8ca8224150b0",
+      "dueAt": "2026-12-16T17:30:00.000Z",
+      "text": "Rispondere alle recensioni su Google mostra ai potenziali clienti che tieni al parere di chi ti ha scelto.\n\nE c'è un dettaglio che pochi conoscono: quando rispondi, chi ha scritto la recensione riceve una notifica. È un secondo contatto con un cliente, gratuito. (Google, guida del Profilo dell'Attività)\n\nUna risposta breve, personale, anche alle recensioni negative. Due minuti al giorno.\n\n#Recensioni #GoogleBusiness #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R56.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6b1ef770409ff957988d7d19",
       "dueAt": "2026-12-17T17:30:00.000Z",
       "text": "Il 48% di chi abbandona un carrello online lo fa per i costi extra troppo alti: spedizione, tasse, commissioni scoperte all'ultimo passaggio. (Baymard Institute)\n\nLa soluzione non è sempre abbassare i prezzi. Spesso basta mostrarli prima: costi chiari dalla scheda prodotto, niente sorprese al checkout.\n\n#Ecommerce #Checkout #PMI",
@@ -40,6 +51,17 @@
       "assets": [
         {
           "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R51.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b219a6d62f2d14a9bfce114",
+      "dueAt": "2026-12-24T17:30:00.000Z",
+      "text": "Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non accetta i cookie, non è ammesso: il sito si deve poter usare anche senza accettare. (Garante Privacy, linee guida 2021)\n\nSe il tuo sito lo fa, va corretto.\n\nInformazione generale, non è una consulenza legale.\n\n#GDPR #Cookie #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R84.mp4",
           "tipo": "video/mp4"
         }
       ]

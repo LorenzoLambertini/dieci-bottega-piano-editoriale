@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 15/12/2026, 20:52:13
+Ultimo controllo: 16/12/2026, 02:19:02
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,12 +40,12 @@ Ultimo controllo: 15/12/2026, 20:52:13
 
 ### linkedin
 
-- 16/12/26, 18:30 · 
+- 16/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
 - 17/12/26, 18:30 · Il 48% di chi abbandona un carrello online lo fa per i costi extra tro
 - 18/12/26, 18:30 · Per Google il contenuto principale di una pagina deve comparire entro 
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
-- 24/12/26, 18:30 · 
+- 24/12/26, 18:30 · Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non ac
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
