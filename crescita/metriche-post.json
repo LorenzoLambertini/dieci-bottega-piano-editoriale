@@ -1,11 +1,27 @@
 [
   {
     "canale": "linkedin",
+    "bufferId": "6b219a6cc91e8ca8224150b0",
+    "contenuto": "R56",
+    "titolo": "Rispondere alle recensioni",
+    "uscito": "2026-12-16T17:31:59.015Z",
+    "aggiornato": "2026-12-16T17:36:39.029Z",
+    "metriche": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0
+    }
+  },
+  {
+    "canale": "linkedin",
     "bufferId": "6b1ef76cbee0e9daaefe660f",
     "contenuto": "R47",
     "titolo": "Imprese che usano l’AI",
     "uscito": "2026-12-14T17:32:06.159Z",
-    "aggiornato": "2026-12-15T17:35:23.740Z",
+    "aggiornato": "2026-12-16T17:36:39.018Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -21,7 +37,7 @@
     "contenuto": "R63",
     "titolo": "Cinque domande",
     "uscito": "2026-12-13T10:00:53.220Z",
-    "aggiornato": "2026-12-15T17:35:23.702Z",
+    "aggiornato": "2026-12-16T17:36:39.024Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -37,7 +53,7 @@
     "contenuto": "R53",
     "titolo": "Tre secondi",
     "uscito": "2026-12-11T17:31:53.939Z",
-    "aggiornato": "2026-12-15T17:35:23.724Z",
+    "aggiornato": "2026-12-16T17:36:39.020Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -53,7 +69,7 @@
     "contenuto": "R83",
     "titolo": "Perche su Maps",
     "uscito": "2026-12-09T17:32:05.518Z",
-    "aggiornato": "2026-12-15T17:35:23.728Z",
+    "aggiornato": "2026-12-16T17:36:38.993Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -69,7 +85,7 @@
     "contenuto": "R75",
     "titolo": "Cosa e un funnel",
     "uscito": "2026-12-07T17:31:12.314Z",
-    "aggiornato": "2026-12-16T02:15:33.215Z",
+    "aggiornato": "2026-12-16T17:36:39.022Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -85,7 +101,7 @@
     "contenuto": "R73",
     "titolo": "Lead caldi",
     "uscito": "2026-12-05T10:00:47.460Z",
-    "aggiornato": "2026-12-16T02:15:33.215Z",
+    "aggiornato": "2026-12-16T17:36:39.013Z",
     "metriche": {
       "reactions": 0,
       "comments": 1,
@@ -104,7 +120,7 @@
     "contenuto": "R52",
     "titolo": "Le foto stock",
     "uscito": "2026-12-04T17:31:46.687Z",
-    "aggiornato": "2026-12-15T17:35:23.711Z",
+    "aggiornato": "2026-12-16T17:36:39.044Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -120,7 +136,7 @@
     "contenuto": "R70",
     "titolo": "Cosa e la GEO",
     "uscito": "2026-12-03T17:31:47.378Z",
-    "aggiornato": "2026-12-16T02:15:33.215Z",
+    "aggiornato": "2026-12-16T17:36:39.015Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -136,7 +152,7 @@
     "contenuto": "R46",
     "titolo": "Quale titolo",
     "uscito": "2026-12-02T17:32:06.107Z",
-    "aggiornato": "2026-12-15T17:35:23.713Z",
+    "aggiornato": "2026-12-16T17:36:38.986Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -152,7 +168,7 @@
     "contenuto": "R68",
     "titolo": "Il giorno undici",
     "uscito": "2026-12-01T17:32:05.202Z",
-    "aggiornato": "2026-12-15T17:35:23.704Z",
+    "aggiornato": "2026-12-16T17:36:39.045Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -168,7 +184,7 @@
     "contenuto": "R44",
     "titolo": "Banner cookie dopo sei mesi",
     "uscito": "2026-12-08T17:33:02.639Z",
-    "aggiornato": "2026-12-16T02:15:33.215Z",
+    "aggiornato": "2026-12-16T17:36:38.988Z",
     "metriche": {
       "reactions": 0,
       "comments": 1,
@@ -187,7 +203,7 @@
     "contenuto": "R39",
     "titolo": "Accessibilita e microimprese",
     "uscito": "2026-11-30T17:32:00.185Z",
-    "aggiornato": "2026-12-15T17:35:23.753Z",
+    "aggiornato": "2026-12-16T17:36:39.038Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -203,7 +219,7 @@
     "contenuto": "R55",
     "titolo": "Basta Instagram",
     "uscito": "2026-11-29T10:00:42.901Z",
-    "aggiornato": "2026-12-15T17:35:23.726Z",
+    "aggiornato": "2026-12-16T17:36:39.011Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -219,7 +235,7 @@
     "contenuto": "R43",
     "titolo": "Tre mesi",
     "uscito": "2026-11-27T17:31:01.300Z",
-    "aggiornato": "2026-12-15T17:35:23.712Z",
+    "aggiornato": "2026-12-16T17:36:38.999Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -235,14 +251,17 @@
     "contenuto": "R58",
     "titolo": "Accessibilita",
     "uscito": "2026-12-15T17:34:04.072Z",
-    "aggiornato": "2026-12-15T17:35:23.679Z",
+    "aggiornato": "2026-12-16T17:36:38.997Z",
     "metriche": {
       "reactions": 0,
-      "comments": 0,
-      "engagementRate": 0,
-      "impressions": 0,
-      "reach": 0,
-      "shares": 0
+      "comments": 1,
+      "engagementRate": 50,
+      "impressions": 2,
+      "reach": 1,
+      "shares": 0,
+      "views": 5,
+      "totalTimeWatched": 0.98,
+      "viewers": 4
     }
   },
   {
@@ -251,7 +270,7 @@
     "contenuto": "R36",
     "titolo": "Il nome su Maps",
     "uscito": "2026-11-25T17:30:39.819Z",
-    "aggiornato": "2026-12-15T17:35:23.725Z",
+    "aggiornato": "2026-12-16T17:36:39.040Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -267,7 +286,7 @@
     "contenuto": "R50",
     "titolo": "La X del banner",
     "uscito": "2026-11-24T17:30:34.834Z",
-    "aggiornato": "2026-12-15T17:35:23.821Z",
+    "aggiornato": "2026-12-16T17:36:39.055Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -283,7 +302,7 @@
     "contenuto": "R65",
     "titolo": "AI nelle imprese",
     "uscito": "2026-11-26T17:32:27.105Z",
-    "aggiornato": "2026-12-15T17:35:23.708Z",
+    "aggiornato": "2026-12-16T17:36:39.033Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -299,7 +318,7 @@
     "contenuto": "R29",
     "titolo": "Le voci nel menu",
     "uscito": "2026-11-23T17:31:45.919Z",
-    "aggiornato": "2026-12-15T17:35:23.706Z",
+    "aggiornato": "2026-12-16T17:36:39.009Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -315,7 +334,7 @@
     "contenuto": "R33",
     "titolo": "Con cosa e fatto",
     "uscito": "2026-11-22T10:00:53.427Z",
-    "aggiornato": "2026-12-15T17:35:23.703Z",
+    "aggiornato": "2026-12-16T17:36:39.042Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -331,7 +350,7 @@
     "contenuto": "R42",
     "titolo": "Google guarda il telefono",
     "uscito": "2026-12-12T10:03:34.366Z",
-    "aggiornato": "2026-12-15T17:35:23.722Z",
+    "aggiornato": "2026-12-16T17:36:39.025Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -347,7 +366,7 @@
     "contenuto": "R41",
     "titolo": "Testo accessibile",
     "uscito": "2026-12-10T17:34:37.594Z",
-    "aggiornato": "2026-12-15T17:35:23.729Z",
+    "aggiornato": "2026-12-16T17:36:39.019Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -363,7 +382,7 @@
     "contenuto": "R60",
     "titolo": "La scheda Google",
     "uscito": "2026-11-20T17:31:14.528Z",
-    "aggiornato": "2026-12-15T17:35:23.705Z",
+    "aggiornato": "2026-12-16T17:36:38.991Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -379,7 +398,7 @@
     "contenuto": "R32",
     "titolo": "Microimprese esenti",
     "uscito": "2026-11-18T17:31:58.232Z",
-    "aggiornato": "2026-12-15T17:35:23.748Z",
+    "aggiornato": "2026-12-16T17:36:39.050Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -395,7 +414,7 @@
     "contenuto": "R48",
     "titolo": "Di chi e il sito",
     "uscito": "2026-11-17T17:32:07.104Z",
-    "aggiornato": "2026-12-15T17:35:23.709Z",
+    "aggiornato": "2026-12-16T17:36:39.023Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -411,7 +430,7 @@
     "contenuto": "R34",
     "titolo": "AI Mode in italiano",
     "uscito": "2026-11-16T17:31:48.820Z",
-    "aggiornato": "2026-12-15T17:35:23.751Z",
+    "aggiornato": "2026-12-16T17:36:39.012Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -427,7 +446,7 @@
     "contenuto": "R28",
     "titolo": "Quando ci scrivi",
     "uscito": "2026-11-15T10:00:43.777Z",
-    "aggiornato": "2026-12-15T17:35:23.815Z",
+    "aggiornato": "2026-12-16T17:36:39.054Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -443,7 +462,7 @@
     "contenuto": "R37",
     "titolo": "Cosa misura l’INP",
     "uscito": "2026-12-06T10:02:45.089Z",
-    "aggiornato": "2026-12-15T17:35:23.701Z",
+    "aggiornato": "2026-12-16T17:36:39.026Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -459,7 +478,7 @@
     "contenuto": "R40",
     "titolo": "Un protocollo",
     "uscito": "2026-11-13T17:31:27.108Z",
-    "aggiornato": "2026-12-15T17:35:23.723Z",
+    "aggiornato": "2026-12-16T17:36:38.989Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -475,7 +494,7 @@
     "contenuto": "R24",
     "titolo": "Il tempo LCP",
     "uscito": "2026-11-12T17:31:23.600Z",
-    "aggiornato": "2026-12-15T17:35:23.754Z",
+    "aggiornato": "2026-12-16T17:36:39.008Z",
     "metriche": {
       "reactions": 1,
       "comments": 0,
@@ -494,7 +513,7 @@
     "contenuto": "R38",
     "titolo": "Ti riconosci",
     "uscito": "2026-11-11T17:31:44.006Z",
-    "aggiornato": "2026-12-15T17:35:23.757Z",
+    "aggiornato": "2026-12-16T17:36:39.031Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -510,7 +529,7 @@
     "contenuto": "R27",
     "titolo": "Il ranking locale",
     "uscito": "2026-11-10T17:31:44.193Z",
-    "aggiornato": "2026-12-15T17:35:23.758Z",
+    "aggiornato": "2026-12-16T17:36:39.010Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -526,7 +545,7 @@
     "contenuto": "R22",
     "titolo": "La X accetta i cookie",
     "uscito": "2026-11-09T17:31:45.833Z",
-    "aggiornato": "2026-12-15T17:35:23.727Z",
+    "aggiornato": "2026-12-16T17:36:38.998Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -542,7 +561,7 @@
     "contenuto": "R25",
     "titolo": "Solo un effetto",
     "uscito": "2026-11-08T10:00:59.992Z",
-    "aggiornato": "2026-12-15T17:35:23.769Z",
+    "aggiornato": "2026-12-16T17:36:39.048Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -558,7 +577,7 @@
     "contenuto": "R31",
     "titolo": "Banner cookie in regola",
     "uscito": "2026-11-28T10:02:53.077Z",
-    "aggiornato": "2026-12-15T17:35:23.741Z",
+    "aggiornato": "2026-12-16T17:36:39.014Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -574,7 +593,7 @@
     "contenuto": "R11",
     "titolo": "La foto del chi siamo",
     "uscito": "2026-11-06T17:31:36.485Z",
-    "aggiornato": "2026-12-15T17:35:23.749Z",
+    "aggiornato": "2026-12-16T17:36:39.016Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -622,7 +641,7 @@
     "contenuto": null,
     "titolo": "Quando la pagina si sposta mentre carica e il bottone ti sca",
     "uscito": "2026-11-21T10:02:41.489Z",
-    "aggiornato": "2026-12-15T17:35:23.744Z",
+    "aggiornato": "2026-12-16T17:36:39.021Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -670,7 +689,7 @@
     "contenuto": "R21",
     "titolo": "Quale menu",
     "uscito": "2026-11-14T10:01:44.853Z",
-    "aggiornato": "2026-12-15T17:35:23.759Z",
+    "aggiornato": "2026-12-16T17:36:39.052Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,
@@ -686,7 +705,7 @@
     "contenuto": "R19",
     "titolo": "Quante imprese hanno un sito",
     "uscito": "2026-11-07T10:02:36.619Z",
-    "aggiornato": "2026-12-15T17:35:23.819Z",
+    "aggiornato": "2026-12-16T17:36:38.990Z",
     "metriche": {
       "reactions": 0,
       "comments": 0,

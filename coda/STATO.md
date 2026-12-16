@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 16/12/2026, 17:03:07
+Ultimo controllo: 17/12/2026, 00:26:20
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -25,22 +25,21 @@ Ultimo controllo: 16/12/2026, 17:03:07
 | 2026-12-21 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | programmato |
 | 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | programmato |
-| 2026-12-16 18:30 | R56 | Rispondere alle recensioni | da_programmare | da_programmare | programmato |
 | 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | programmato |
 | 2026-12-28 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | programmato |
 | 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | programmato |
-| 2027-01-02 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | da_programmare |
+| 2027-01-02 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | programmato |
 | 2027-01-03 11:00 | R62 | Piu voci nel menu | da_programmare | da_programmare | da_programmare |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | da_programmare |
 | 2027-01-27 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | da_programmare |
 | 2026-12-18 18:30 | R66 | Quale caricamento | da_programmare | da_programmare | programmato |
 | 2027-01-08 18:30 | R88 | Prima di scorrere | da_programmare | da_programmare | da_programmare |
+| 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 16/12/26, 18:30 · Rispondere alle recensioni su Google mostra ai potenziali clienti che 
 - 17/12/26, 18:30 · Il 48% di chi abbandona un carrello online lo fa per i costi extra tro
 - 18/12/26, 18:30 · Per Google il contenuto principale di una pagina deve comparire entro 
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
@@ -50,6 +49,7 @@ Ultimo controllo: 16/12/2026, 17:03:07
 - 28/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
+- 02/01/27, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche
