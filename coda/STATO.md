@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 16/12/2026, 09:03:57
+Ultimo controllo: 16/12/2026, 17:03:07
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
