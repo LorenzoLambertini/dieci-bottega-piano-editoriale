@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T19:51+00:00",
+ "aggiornato": "2026-12-16T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -601,37 +601,6 @@
     "linkedin": {
      "stato": "programmato",
      "testo": "Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44% di chi lo vide. (The Drum)\n\nIl testo diceva: \"Hai mai cliccato qui con il mouse? Lo farai.\"\n\nOggi i tassi di clic sono una frazione di allora. Non perché la pubblicità sia peggiorata, ma perché l'attenzione si è fatta preziosa. Ed è proprio per questo che un sito chiaro, veloce e onesto vale più di un banner in più.\n\n#StoriaDelWeb #Marketing #Curiosità",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R56",
-   "titolo": "Rispondere alle recensioni",
-   "tipo": "reel",
-   "quando": "2026-12-16 18:30",
-   "dueAt": "2026-12-16T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R56_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R56.mp4",
-   "durata": 30,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Arriva una recensione. Come reagisci? A o B nei commenti.\nRispondere mostra che tieni ai clienti. E nel video c'è un dettaglio che pochi sanno su cosa succede quando rispondi. Fonte: Google, guida del Profilo dell'Attività.\n#recensioni #googlebusiness #clienti #pmiitaliane #bologna",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Arriva una recensione su Google. Rispondi o lasci perdere? A o B?\n\nScrivi qui sotto come fai di solito.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Rispondere alle recensioni su Google mostra ai potenziali clienti che tieni al parere di chi ti ha scelto.\n\nE c'è un dettaglio che pochi conoscono: quando rispondi, chi ha scritto la recensione riceve una notifica. È un secondo contatto con un cliente, gratuito. (Google, guida del Profilo dell'Attività)\n\nUna risposta breve, personale, anche alle recensioni negative. Due minuti al giorno.\n\n#Recensioni #GoogleBusiness #PMI",
      "formato": "video",
      "errore": null
     }
@@ -1250,7 +1219,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non accetta i cookie, non è ammesso: il sito si deve poter usare anche senza accettare. (Garante Privacy, linee guida 2021)\n\nSe il tuo sito lo fa, va corretto.\n\nInformazione generale, non è una consulenza legale.\n\n#GDPR #Cookie #PMI",
      "formato": "video",
      "errore": null
