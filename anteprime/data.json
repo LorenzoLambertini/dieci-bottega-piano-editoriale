@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T19:51+00:00",
+ "aggiornato": "2026-12-17T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -723,7 +723,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
      "formato": "video",
      "errore": null
@@ -1035,37 +1035,6 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti, citazioni e dati: nello studio di Aggarwal et al. (KDD 2024) hanno portato fino al 40% di visibilità in più nelle risposte generate.\n\nLe vecchie scorciatoie della SEO qui non pagano. Paga la sostanza.\n\n#GEO #SEO #Contenuti",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R74",
-   "titolo": "Il carrello abbandonato",
-   "tipo": "reel",
-   "quando": "2026-12-17 18:30",
-   "dueAt": "2026-12-17T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R74_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R74.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Perché tanti abbandonano il carrello? Per i colori, per troppe foto o per i costi extra?\nRispondi nei commenti. Nel video la percentuale e cosa intendiamo per costi extra. Fonte: Baymard Institute.\n#ecommerce #carrello #ux #pmiitaliane #vendereonline",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Perché tante persone abbandonano il carrello? Per i colori, per troppe foto o per i costi extra?\n\nScrivi la tua. Se vendi online, la risposta ti riguarda.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Il 48% di chi abbandona un carrello online lo fa per i costi extra troppo alti: spedizione, tasse, commissioni scoperte all'ultimo passaggio. (Baymard Institute)\n\nLa soluzione non è sempre abbassare i prezzi. Spesso basta mostrarli prima: costi chiari dalla scheda prodotto, niente sorprese al checkout.\n\n#Ecommerce #Checkout #PMI",
      "formato": "video",
      "errore": null
     }
