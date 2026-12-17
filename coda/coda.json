@@ -2817,7 +2817,9 @@
         "linkedin": {
           "testo": "Falso. Più scelte significano più tempo per decidere: è la legge di Hick-Hyman, formulata negli anni '50 e ancora valida.\n\nUn menu con quindici voci non dà più possibilità al cliente. Gli dà più fatica.\n\nPer una landing page la regola è ancora più netta: una pagina, un obiettivo.\n\n#UX #Menu #LandingPage",
           "video": "media/reel/R62.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b2450984487d8c969feaee0",
+          "programmatoIl": "2026-12-17T21:14:01.181Z"
         }
       }
     },

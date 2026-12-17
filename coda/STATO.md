@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 17/12/2026, 12:44:50
+Ultimo controllo: 17/12/2026, 22:14:02
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -29,7 +29,7 @@ Ultimo controllo: 17/12/2026, 12:44:50
 | 2026-12-28 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | programmato |
 | 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | programmato |
 | 2027-01-02 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | programmato |
-| 2027-01-03 11:00 | R62 | Piu voci nel menu | da_programmare | da_programmare | da_programmare |
+| 2027-01-03 11:00 | R62 | Piu voci nel menu | da_programmare | da_programmare | programmato |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | da_programmare |
 | 2027-01-27 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | da_programmare |
 | 2026-12-18 18:30 | R66 | Quale caricamento | da_programmare | da_programmare | programmato |
@@ -40,7 +40,6 @@ Ultimo controllo: 17/12/2026, 12:44:50
 
 ### linkedin
 
-- 17/12/26, 18:30 · Il 48% di chi abbandona un carrello online lo fa per i costi extra tro
 - 18/12/26, 18:30 · Per Google il contenuto principale di una pagina deve comparire entro 
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
@@ -50,6 +49,7 @@ Ultimo controllo: 17/12/2026, 12:44:50
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 02/01/27, 11:00 · Google misura l'esperienza su un sito con tre numeri, i Core Web Vital
+- 03/01/27, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche

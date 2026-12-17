@@ -729,6 +729,19 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b2450984487d8c969feaee0",
+        "dueAt": "2027-01-03T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Falso. Più scelte significano più tempo per decidere: è la l",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b231e1bb6be098f593e8c4d",
         "dueAt": "2027-01-02T10:00:00.000Z",
         "sentAt": null,
@@ -772,19 +785,6 @@
         "dueAt": "2026-12-18T17:30:00.000Z",
         "sentAt": null,
         "text": "Per Google il contenuto principale di una pagina deve compar",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b1ef770409ff957988d7d19",
-        "dueAt": "2026-12-17T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Il 48% di chi abbandona un carrello online lo fa per i costi",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -866,6 +866,19 @@
         "dueAt": "2026-12-16T17:30:00.000Z",
         "sentAt": "2026-12-16T17:31:59.015Z",
         "text": "Rispondere alle recensioni su Google mostra ai potenziali cl",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
+        "id": "6b1ef770409ff957988d7d19",
+        "dueAt": "2026-12-17T17:30:00.000Z",
+        "sentAt": "2026-12-17T17:33:38.376Z",
+        "text": "Il 48% di chi abbandona un carrello online lo fa per i costi",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6af61863b3f03c1403ea569f",
-        "dueAt": "2026-11-13T17:30:00.000Z",
-        "sentAt": "2026-11-13T17:31:27.108Z",
-        "text": "\"È tutto nei dettagli\" non è una tagline. È un protocollo.\n\n",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Wed, 16 Dec 2026 19:53:26 GMT 2888614",
-    "media/reel/R07.mp4": "200 Wed, 16 Dec 2026 19:53:26 GMT 3173777",
-    "index.html": "200 Wed, 16 Dec 2026 19:53:26 GMT 104461"
+    "media/reel/R02.mp4": "200 Thu, 17 Dec 2026 19:52:57 GMT 2888614",
+    "media/reel/R07.mp4": "200 Thu, 17 Dec 2026 19:52:56 GMT 3173777",
+    "index.html": "200 Thu, 17 Dec 2026 19:52:56 GMT 104461"
   }
 }
