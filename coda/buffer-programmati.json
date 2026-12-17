@@ -98,6 +98,17 @@
           "tipo": "video/mp4"
         }
       ]
+    },
+    {
+      "id": "6b231e1bb6be098f593e8c4d",
+      "dueAt": "2027-01-02T10:00:00.000Z",
+      "text": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R80.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
     }
   ]
 }
