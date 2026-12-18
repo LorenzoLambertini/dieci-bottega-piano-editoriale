@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 17/12/2026, 22:14:02
+Ultimo controllo: 18/12/2026, 12:25:46
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 17/12/2026, 22:14:02
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 02/01/27, 11:00 · Google misura l'esperienza su un sito con tre numeri, i Core Web Vital
-- 03/01/27, 11:00 · 
+- 03/01/27, 11:00 · Falso. Più scelte significano più tempo per decidere: è la legge di Hi
 
 
 ## Ultime sostituzioni automatiche
