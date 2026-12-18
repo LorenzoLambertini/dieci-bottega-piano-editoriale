@@ -729,10 +729,10 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b2450984487d8c969feaee0",
-        "dueAt": "2027-01-03T10:00:00.000Z",
+        "id": "6b25a110a59049041a60182b",
+        "dueAt": "2027-01-05T17:30:00.000Z",
         "sentAt": null,
-        "text": "Falso. Più scelte significano più tempo per decidere: è la l",
+        "text": "Bastano 50 millisecondi per farsi un'opinione su un sito. Me",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -742,10 +742,23 @@
         "via": "buffer"
       },
       {
-        "id": "6b231e1bb6be098f593e8c4d",
-        "dueAt": "2027-01-02T10:00:00.000Z",
+        "id": "6b258ee581f4f96425e6d595",
+        "dueAt": "2027-01-03T10:00:00.000Z",
         "sentAt": null,
         "text": "Google misura l'esperienza su un sito con tre numeri, i Core",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b258ee4e7c97fdf6b30140b",
+        "dueAt": "2026-12-19T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Falso. Più scelte significano più tempo per decidere: è la l",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -772,19 +785,6 @@
         "dueAt": "2027-01-01T17:30:00.000Z",
         "sentAt": null,
         "text": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b1ef775cc218f1d97c59905",
-        "dueAt": "2026-12-18T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Per Google il contenuto principale di una pagina deve compar",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -866,6 +866,19 @@
         "dueAt": "2026-12-16T17:30:00.000Z",
         "sentAt": "2026-12-16T17:31:59.015Z",
         "text": "Rispondere alle recensioni su Google mostra ai potenziali cl",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
+        "id": "6b1ef775cc218f1d97c59905",
+        "dueAt": "2026-12-18T17:30:00.000Z",
+        "sentAt": "2026-12-18T17:33:51.805Z",
+        "text": "Per Google il contenuto principale di una pagina deve compar",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6af851024b28296eb1572a9f",
-        "dueAt": "2026-12-06T10:00:00.000Z",
-        "sentAt": "2026-12-06T10:02:45.089Z",
-        "text": "INP, Interaction to Next Paint, misura quanto il sito rispon",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Thu, 17 Dec 2026 19:52:57 GMT 2888614",
-    "media/reel/R07.mp4": "200 Thu, 17 Dec 2026 19:52:56 GMT 3173777",
-    "index.html": "200 Thu, 17 Dec 2026 19:52:56 GMT 104461"
+    "media/reel/R02.mp4": "200 Fri, 18 Dec 2026 19:54:01 GMT 2888614",
+    "media/reel/R07.mp4": "200 Fri, 18 Dec 2026 19:54:01 GMT 3173777",
+    "index.html": "200 Fri, 18 Dec 2026 19:54:01 GMT 104461"
   }
 }

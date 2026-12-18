@@ -1,12 +1,12 @@
 {
   "linkedin": [
     {
-      "id": "6b1ef775cc218f1d97c59905",
-      "dueAt": "2026-12-18T17:30:00.000Z",
-      "text": "Per Google il contenuto principale di una pagina deve comparire entro 2,5 secondi (LCP, web.dev).\n\nNel 2016, in 3G, una homepage mobile ci metteva in media 19 secondi. (Google)\n\nLe connessioni sono migliorate, ma molti siti si sono appesantiti nella stessa misura. Una rotellina che gira non è un dettaglio grafico: è il momento in cui il cliente decide se aspettare.\n\n#Performance #CoreWebVitals #UX",
+      "id": "6b258ee4e7c97fdf6b30140b",
+      "dueAt": "2026-12-19T10:00:00.000Z",
+      "text": "Falso. Più scelte significano più tempo per decidere: è la legge di Hick-Hyman, formulata negli anni '50 e ancora valida.\n\nUn menu con quindici voci non dà più possibilità al cliente. Gli dà più fatica.\n\nPer una landing page la regola è ancora più netta: una pagina, un obiettivo.\n\n#UX #Menu #LandingPage",
       "assets": [
         {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R66.mp4",
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R62.mp4",
           "tipo": "video/mp4"
         }
       ]
@@ -89,8 +89,8 @@
       ]
     },
     {
-      "id": "6b231e1bb6be098f593e8c4d",
-      "dueAt": "2027-01-02T10:00:00.000Z",
+      "id": "6b258ee581f4f96425e6d595",
+      "dueAt": "2027-01-03T10:00:00.000Z",
       "text": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
       "assets": [
         {
@@ -100,12 +100,12 @@
       ]
     },
     {
-      "id": "6b2450984487d8c969feaee0",
-      "dueAt": "2027-01-03T10:00:00.000Z",
-      "text": "Falso. Più scelte significano più tempo per decidere: è la legge di Hick-Hyman, formulata negli anni '50 e ancora valida.\n\nUn menu con quindici voci non dà più possibilità al cliente. Gli dà più fatica.\n\nPer una landing page la regola è ancora più netta: una pagina, un obiettivo.\n\n#UX #Menu #LandingPage",
+      "id": "6b258ee52b182f5020c3695a",
+      "dueAt": "2027-01-05T17:30:00.000Z",
+      "text": "Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un battito di ciglia.\n\nE dopo mezzo secondo quel giudizio resta quasi uguale. (Lindgaard et al., 2006)\n\nVuol dire che la prima impressione non la fanno i testi, che nessuno ha ancora letto. La fanno ordine, spazio, colori, qualità delle immagini.\n\n#PrimaImpressione #WebDesign #UX",
       "assets": [
         {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R62.mp4",
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R64.mp4",
           "tipo": "video/mp4"
         }
       ]

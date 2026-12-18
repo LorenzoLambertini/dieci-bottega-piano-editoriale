@@ -2790,10 +2790,8 @@
         "linkedin": {
           "testo": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
           "video": "media/reel/R80.mp4",
-          "stato": "programmato",
-          "bufferId": "6b231e1bb6be098f593e8c4d",
-          "programmatoIl": "2026-12-16T23:26:19.888Z",
-          "daAggiornare": true
+          "stato": "gia_in_buffer",
+          "bufferId": "6b258ee581f4f96425e6d595"
         }
       }
     },
@@ -2818,10 +2816,8 @@
         "linkedin": {
           "testo": "Falso. Più scelte significano più tempo per decidere: è la legge di Hick-Hyman, formulata negli anni '50 e ancora valida.\n\nUn menu con quindici voci non dà più possibilità al cliente. Gli dà più fatica.\n\nPer una landing page la regola è ancora più netta: una pagina, un obiettivo.\n\n#UX #Menu #LandingPage",
           "video": "media/reel/R62.mp4",
-          "stato": "programmato",
-          "bufferId": "6b2450984487d8c969feaee0",
-          "programmatoIl": "2026-12-17T21:14:01.181Z",
-          "daAggiornare": true
+          "stato": "gia_in_buffer",
+          "bufferId": "6b258ee4e7c97fdf6b30140b"
         }
       }
     },
@@ -2873,7 +2869,9 @@
         "linkedin": {
           "testo": "Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un battito di ciglia.\n\nE dopo mezzo secondo quel giudizio resta quasi uguale. (Lindgaard et al., 2006)\n\nVuol dire che la prima impressione non la fanno i testi, che nessuno ha ancora letto. La fanno ordine, spazio, colori, qualità delle immagini.\n\n#PrimaImpressione #WebDesign #UX",
           "video": "media/reel/R64.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b25a110a59049041a60182b",
+          "programmatoIl": "2026-12-18T21:09:36.565Z"
         }
       }
     },
