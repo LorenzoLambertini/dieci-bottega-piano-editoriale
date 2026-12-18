@@ -2224,8 +2224,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Conversione",
-      "quando": "2026-12-19 11:00",
-      "dueAt": "2026-12-19T10:00:00.000Z",
+      "quando": "2027-01-02 11:00",
+      "dueAt": "2027-01-02T10:00:00.000Z",
       "nota": "Da girare: Registrare lo schermo durante un progetto reale (es. prossimo cliente o rifacimento Villa Pet Sitter) giorno per giorno, serve il permesso del cliente. Quando il video è pronto va in media/strategia/S12.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2774,8 +2774,8 @@
       "titolo": "I tre numeri di Google",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-02 11:00",
-      "dueAt": "2027-01-02T10:00:00.000Z",
+      "quando": "2027-01-03 11:00",
+      "dueAt": "2027-01-03T10:00:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Google misura il tuo sito con tre numeri.\nLCP, entro 2,5 secondi: quanto ci mette a comparire il contenuto principale. INP, entro 200 millisecondi: quanto risponde quando tocchi. CLS, entro 0,1: quanto si sposta mentre carica.\nSi chiamano Core Web Vitals. Noi li chiamiamo performance vere.\n#corewebvitals #seo #velocita #sitiweb #webdesign",
@@ -2792,7 +2792,8 @@
           "video": "media/reel/R80.mp4",
           "stato": "programmato",
           "bufferId": "6b231e1bb6be098f593e8c4d",
-          "programmatoIl": "2026-12-16T23:26:19.888Z"
+          "programmatoIl": "2026-12-16T23:26:19.888Z",
+          "daAggiornare": true
         }
       }
     },
@@ -2801,8 +2802,8 @@
       "titolo": "Piu voci nel menu",
       "formato": "Vero o falso?",
       "tipo": "reel",
-      "quando": "2027-01-03 11:00",
-      "dueAt": "2027-01-03T10:00:00.000Z",
+      "quando": "2026-12-19 11:00",
+      "dueAt": "2026-12-19T10:00:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Vero o falso: \"Più voci metti nel menu, più è facile scegliere.\"\nVota nei commenti, poi guarda la risposta. Indizio: c'è una legge della psicologia degli anni '50 che ne parla.\n#ux #menu #verofalso #webdesign #sitiweb",
@@ -2819,7 +2820,8 @@
           "video": "media/reel/R62.mp4",
           "stato": "programmato",
           "bufferId": "6b2450984487d8c969feaee0",
-          "programmatoIl": "2026-12-17T21:14:01.181Z"
+          "programmatoIl": "2026-12-17T21:14:01.181Z",
+          "daAggiornare": true
         }
       }
     },
