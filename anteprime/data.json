@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T19:51+00:00",
+ "aggiornato": "2026-12-18T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -415,8 +415,8 @@
    "id": "S12",
    "titolo": "10 giorni in 40 secondi",
    "tipo": "reel",
-   "quando": "2026-12-19 11:00",
-   "dueAt": "2026-12-19T10:00:00.000Z",
+   "quando": "2027-01-02 11:00",
+   "dueAt": "2027-01-02T10:00:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -703,8 +703,8 @@
    "id": "R80",
    "titolo": "I tre numeri di Google",
    "tipo": "reel",
-   "quando": "2027-01-02 11:00",
-   "dueAt": "2027-01-02T10:00:00.000Z",
+   "quando": "2027-01-03 11:00",
+   "dueAt": "2027-01-03T10:00:00.000Z",
    "slide": [],
    "poster": "img/R80_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R80.mp4",
@@ -734,8 +734,8 @@
    "id": "R62",
    "titolo": "Piu voci nel menu",
    "tipo": "reel",
-   "quando": "2027-01-03 11:00",
-   "dueAt": "2027-01-03T10:00:00.000Z",
+   "quando": "2026-12-19 11:00",
+   "dueAt": "2026-12-19T10:00:00.000Z",
    "slide": [],
    "poster": "img/R62_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R62.mp4",
@@ -754,7 +754,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Falso. Più scelte significano più tempo per decidere: è la legge di Hick-Hyman, formulata negli anni '50 e ancora valida.\n\nUn menu con quindici voci non dà più possibilità al cliente. Gli dà più fatica.\n\nPer una landing page la regola è ancora più netta: una pagina, un obiettivo.\n\n#UX #Menu #LandingPage",
      "formato": "video",
      "errore": null
@@ -818,37 +818,6 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R66",
-   "titolo": "Quale caricamento",
-   "tipo": "reel",
-   "quando": "2026-12-18 18:30",
-   "dueAt": "2026-12-18T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R66_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R66.mp4",
-   "durata": 30,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Quale caricamento ti fa restare? A o B nei commenti.\nPer Google il contenuto principale deve comparire entro 2,5 secondi. Nel video quanto ci metteva in media una homepage mobile qualche anno fa.\n#velocita #corewebvitals #ux #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Due modi di caricare la stessa pagina: rotellina che gira, o contenuto che compare subito. Quale ti fa restare, A o B?",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Per Google il contenuto principale di una pagina deve comparire entro 2,5 secondi (LCP, web.dev).\n\nNel 2016, in 3G, una homepage mobile ci metteva in media 19 secondi. (Google)\n\nLe connessioni sono migliorate, ma molti siti si sono appesantiti nella stessa misura. Una rotellina che gira non è un dettaglio grafico: è il momento in cui il cliente decide se aspettare.\n\n#Performance #CoreWebVitals #UX",
      "formato": "video",
      "errore": null
     }
