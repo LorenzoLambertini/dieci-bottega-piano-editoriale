@@ -729,6 +729,19 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b26618e87352906be19dc83",
+        "dueAt": "2027-01-07T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Il 95,9% delle home page del milione di siti più visitati al",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b25a110a59049041a60182b",
         "dueAt": "2027-01-05T17:30:00.000Z",
         "sentAt": null,
@@ -746,19 +759,6 @@
         "dueAt": "2027-01-03T10:00:00.000Z",
         "sentAt": null,
         "text": "Google misura l'esperienza su un sito con tre numeri, i Core",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b258ee4e7c97fdf6b30140b",
-        "dueAt": "2026-12-19T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Falso. Più scelte significano più tempo per decidere: è la l",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b258ee4e7c97fdf6b30140b",
+        "dueAt": "2026-12-19T10:00:00.000Z",
+        "sentAt": "2026-12-19T10:01:39.711Z",
+        "text": "Falso. Più scelte significano più tempo per decidere: è la l",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b219a6cc91e8ca8224150b0",
         "dueAt": "2026-12-16T17:30:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6af8bb48918fe79d2e9eae6f",
-        "dueAt": "2026-11-15T10:00:00.000Z",
-        "sentAt": "2026-11-15T10:00:43.777Z",
-        "text": "Cosa succede quando scrivi a Dieci Bottega:\n\n1. Risposta ent",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Fri, 18 Dec 2026 19:54:01 GMT 2888614",
-    "media/reel/R07.mp4": "200 Fri, 18 Dec 2026 19:54:01 GMT 3173777",
-    "index.html": "200 Fri, 18 Dec 2026 19:54:01 GMT 104461"
+    "media/reel/R02.mp4": "200 Sat, 19 Dec 2026 19:53:17 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sat, 19 Dec 2026 19:53:17 GMT 3173777",
+    "index.html": "200 Sat, 19 Dec 2026 19:53:17 GMT 104461"
   }
 }

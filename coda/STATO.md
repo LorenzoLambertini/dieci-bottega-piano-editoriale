@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 19/12/2026, 11:50:54
+Ultimo controllo: 19/12/2026, 21:16:20
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 19/12/2026, 11:50:54
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 03/01/27, 11:00 · Google misura l'esperienza su un sito con tre numeri, i Core Web Vital
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
-- 07/01/27, 18:30 · 
+- 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
 
 
 ## Ultime sostituzioni automatiche
