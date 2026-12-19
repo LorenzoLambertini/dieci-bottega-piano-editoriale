@@ -3023,7 +3023,9 @@
         "linkedin": {
           "testo": "Il 95,9% delle home page del milione di siti più visitati al mondo ha errori di accessibilità rilevabili automaticamente. (WebAIM Million)\n\nL'errore più comune? Testo a basso contrasto, presente nell'83,9% delle home page.\n\nÈ anche il più facile da correggere. Basta scegliere colori pensando a chi legge, non solo a come appare in una presentazione.\n\n#Accessibilità #WebAIM #WebDesign",
           "video": "media/reel/R69.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b26618e87352906be19dc83",
+          "programmatoIl": "2026-12-19T10:50:54.910Z"
         }
       }
     },

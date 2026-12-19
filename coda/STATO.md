@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 18/12/2026, 22:09:37
+Ultimo controllo: 19/12/2026, 11:50:54
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -29,18 +29,17 @@ Ultimo controllo: 18/12/2026, 22:09:37
 | 2026-12-28 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | programmato |
 | 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | programmato |
 | 2027-01-03 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | gia_in_buffer |
-| 2026-12-19 11:00 | R62 | Piu voci nel menu | da_programmare | da_programmare | gia_in_buffer |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | programmato |
 | 2027-01-27 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | da_programmare |
 | 2027-01-08 18:30 | R88 | Prima di scorrere | da_programmare | da_programmare | da_programmare |
 | 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | da_programmare |
 | 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | da_programmare |
+| 2027-01-07 18:30 | R69 | Errori di accessibilita | da_programmare | da_programmare | programmato |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 19/12/26, 11:00 · Falso. Più scelte significano più tempo per decidere: è la legge di Hi
 - 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non ac
@@ -49,7 +48,8 @@ Ultimo controllo: 18/12/2026, 22:09:37
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 03/01/27, 11:00 · Google misura l'esperienza su un sito con tre numeri, i Core Web Vital
-- 05/01/27, 18:30 · 
+- 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
+- 07/01/27, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche
