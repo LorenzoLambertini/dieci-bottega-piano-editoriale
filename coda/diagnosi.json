@@ -729,6 +729,19 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b2831d91ade8fa540bccd6a",
+        "dueAt": "2026-12-21T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Il 57% del tempo su una pagina si passa nella parte visibile",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b26618e87352906be19dc83",
         "dueAt": "2027-01-07T17:30:00.000Z",
         "sentAt": null,
@@ -837,19 +850,6 @@
         "dueAt": "2026-12-22T17:30:00.000Z",
         "sentAt": null,
         "text": "Testo leggibile, bottoni grandi, niente zoom. Sono le tre co",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b0c34c0ccd8867028fef651",
-        "dueAt": "2026-12-20T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Solo il 37% delle aziende risponde a un nuovo contatto entro",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1070,6 +1070,19 @@
         "via": "buffer"
       },
       {
+        "id": "6b0c34c0ccd8867028fef651",
+        "dueAt": "2026-12-20T10:00:00.000Z",
+        "sentAt": "2026-12-20T10:03:50.846Z",
+        "text": "Solo il 37% delle aziende risponde a un nuovo contatto entro",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
         "id": "6b0b30561a50ad40506141b7",
         "dueAt": "2026-11-29T10:00:00.000Z",
         "sentAt": "2026-11-29T10:00:42.901Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6afa0cfdee359588b54bf071",
-        "dueAt": "2026-11-16T17:30:00.000Z",
-        "sentAt": "2026-11-16T17:31:48.820Z",
-        "text": "Dall'8 ottobre 2025 AI Mode di Google è disponibile anche in",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Sat, 19 Dec 2026 19:53:17 GMT 2888614",
-    "media/reel/R07.mp4": "200 Sat, 19 Dec 2026 19:53:17 GMT 3173777",
-    "index.html": "200 Sat, 19 Dec 2026 19:53:17 GMT 104461"
+    "media/reel/R02.mp4": "200 Sun, 20 Dec 2026 19:53:26 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sun, 20 Dec 2026 19:53:26 GMT 3173777",
+    "index.html": "200 Sun, 20 Dec 2026 19:53:26 GMT 104461"
   }
 }

@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 20/12/2026, 20:51:53
+Ultimo controllo: 20/12/2026, 21:34:45
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 20/12/2026, 20:51:53
 
 ### linkedin
 
-- 21/12/26, 18:30 · 
+- 21/12/26, 18:30 · Il 57% del tempo su una pagina si passa nella parte visibile senza sco
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non ac
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
