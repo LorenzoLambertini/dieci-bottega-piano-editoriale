@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 19/12/2026, 21:16:20
+Ultimo controllo: 20/12/2026, 11:54:48
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -21,7 +21,6 @@ Ultimo controllo: 19/12/2026, 21:16:20
 | 2027-01-06 18:30 | S09 | Le 5 domande | manca_video | manca_video | manca_video |
 | 2027-01-02 11:00 | S12 | 10 giorni in 40 secondi | manca_video | manca_video | manca_video |
 | 2027-01-14 18:30 | S02 | Il numero che non si clicca | manca_video | manca_video | manca_video |
-| 2026-12-20 11:00 | R49 | Chi risponde entro un’ora | da_programmare | da_programmare | programmato |
 | 2026-12-21 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-22 18:30 | R51 | La versione da telefono | da_programmare | da_programmare | programmato |
 | 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | programmato |
@@ -31,16 +30,16 @@ Ultimo controllo: 19/12/2026, 21:16:20
 | 2027-01-03 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | gia_in_buffer |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | programmato |
 | 2027-01-27 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | da_programmare |
-| 2027-01-08 18:30 | R88 | Prima di scorrere | da_programmare | da_programmare | da_programmare |
+| 2027-01-08 18:30 | R88 | Prima di scorrere | da_programmare | da_programmare | programmato |
 | 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | da_programmare |
 | 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | da_programmare |
 | 2027-01-07 18:30 | R69 | Errori di accessibilita | da_programmare | da_programmare | programmato |
+| 2027-01-12 18:30 | R71 | La scheda Google | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 20/12/26, 11:00 · Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. I
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non ac
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
@@ -50,6 +49,7 @@ Ultimo controllo: 19/12/2026, 21:16:20
 - 03/01/27, 11:00 · Google misura l'esperienza su un sito con tre numeri, i Core Web Vital
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
 - 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
+- 08/01/27, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche

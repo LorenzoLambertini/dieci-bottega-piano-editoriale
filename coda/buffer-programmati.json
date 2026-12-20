@@ -1,17 +1,6 @@
 {
   "linkedin": [
     {
-      "id": "6b0c34c0ccd8867028fef651",
-      "dueAt": "2026-12-20T10:00:00.000Z",
-      "text": "Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. Il tempo medio di risposta è di 42 ore: quasi due giorni. (Harvard Business Review)\n\nNel frattempo il cliente ha scritto ad altri tre.\n\nLa velocità di risposta è il vantaggio competitivo più economico che esista. Basta un modulo che arriva al telefono giusto e un promemoria se nessuno ha risposto.\n\n#Vendite #Lead #PMI",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R49.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
       "id": "6b0f24c9786142508d674f7c",
       "dueAt": "2026-12-22T17:30:00.000Z",
       "text": "Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni minime di un sito pensato per il telefono.\n\nE non è solo una questione di comodità: Google usa la versione mobile del sito per indicizzarlo. Se da telefono il sito è una versione rimpicciolita del desktop, è quella che Google valuta.\n\nFonte: Google Search Central, mobile-first indexing\n\n#MobileFirst #UX #SEO",
