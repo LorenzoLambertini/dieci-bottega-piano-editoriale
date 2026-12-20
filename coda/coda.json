@@ -2442,8 +2442,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Conversione",
-      "quando": "2026-12-21 18:30",
-      "dueAt": "2026-12-21T17:30:00.000Z",
+      "quando": "2027-01-08 18:30",
+      "dueAt": "2027-01-08T17:30:00.000Z",
       "nota": "Da girare: SOLO con un sito vero ricevuto via commento SITO e permesso scritto del titolare. Se non arriva, sostituire con un altro audit fittizio. Quando il video è pronto va in media/strategia/S10.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2468,6 +2468,13 @@
           "da": "2026-11-23 18:30",
           "a": "2026-12-21 18:30",
           "conContenuto": "R29",
+          "manuale": true
+        },
+        {
+          "il": "2026-12-20T20:00:00.000Z",
+          "da": "2026-12-21 18:30",
+          "a": "2027-01-08 18:30",
+          "conContenuto": "R88",
           "manuale": true
         }
       ]
@@ -2932,8 +2939,8 @@
       "titolo": "Prima di scorrere",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-08 18:30",
-      "dueAt": "2027-01-08T17:30:00.000Z",
+      "quando": "2026-12-21 18:30",
+      "dueAt": "2026-12-21T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Prima di scorrere, hai già deciso?\nIl 57% del tempo si passa nella parte che vedi senza scorrere (fonte: Nielsen Norman Group). Sopra la piega servono tre cose: chi sei, in una riga. Cosa fai, senza gergo. Come contattarti, con un tocco.\nIl primo schermo lavora di più.\n#homepage #ux #webdesign #sitiweb #pmiitaliane",
@@ -2950,7 +2957,8 @@
           "video": "media/reel/R88.mp4",
           "stato": "programmato",
           "bufferId": "6b27b3f8c7a6e541bd2ba32b",
-          "programmatoIl": "2026-12-20T10:54:48.659Z"
+          "programmatoIl": "2026-12-20T10:54:48.659Z",
+          "daAggiornare": true
         }
       }
     },
