@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T19:51+00:00",
+ "aggiornato": "2026-12-20T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -474,42 +474,11 @@
    }
   },
   {
-   "id": "R49",
-   "titolo": "Chi risponde entro un’ora",
-   "tipo": "reel",
-   "quando": "2026-12-20 11:00",
-   "dueAt": "2026-12-20T10:00:00.000Z",
-   "slide": [],
-   "poster": "img/R49_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R49.mp4",
-   "durata": 29,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Quante aziende rispondono a un contatto entro un'ora? Il 37%, il 70% o il 90%?\nRispondi nei commenti. Nel video la percentuale vera e il tempo medio di risposta, che fa riflettere. Fonte: Harvard Business Review.\n#clienti #vendite #crm #pmiitaliane #automazioni",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Quante aziende rispondono a un nuovo contatto entro un'ora? Il 37%, il 70% o il 90%?\n\nScrivi la tua. Tu quanto ci metti di solito?",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Solo il 37% delle aziende risponde a un nuovo contatto entro un'ora. Il tempo medio di risposta è di 42 ore: quasi due giorni. (Harvard Business Review)\n\nNel frattempo il cliente ha scritto ad altri tre.\n\nLa velocità di risposta è il vantaggio competitivo più economico che esista. Basta un modulo che arriva al telefono giusto e un promemoria se nessuno ha risposto.\n\n#Vendite #Lead #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "S10",
    "titolo": "Sito del lunedì: audit su richiesta",
    "tipo": "reel",
-   "quando": "2026-12-21 18:30",
-   "dueAt": "2026-12-21T17:30:00.000Z",
+   "quando": "2027-01-08 18:30",
+   "dueAt": "2027-01-08T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -540,6 +509,13 @@
      "da": "2026-11-23 18:30",
      "a": "2026-12-21 18:30",
      "conContenuto": "R29",
+     "manuale": true
+    },
+    {
+     "il": "2026-12-20T20:00:00.000Z",
+     "da": "2026-12-21 18:30",
+     "a": "2027-01-08 18:30",
+     "conContenuto": "R88",
      "manuale": true
     }
    ]
@@ -796,8 +772,8 @@
    "id": "R88",
    "titolo": "Prima di scorrere",
    "tipo": "reel",
-   "quando": "2027-01-08 18:30",
-   "dueAt": "2027-01-08T17:30:00.000Z",
+   "quando": "2026-12-21 18:30",
+   "dueAt": "2026-12-21T17:30:00.000Z",
    "slide": [],
    "poster": "img/R88_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R88.mp4",
@@ -816,7 +792,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Il 57% del tempo su una pagina si passa nella parte visibile senza scorrere. (Nielsen Norman Group)\n\nLì servono tre cose:\nChi sei · in una riga.\nCosa fai · senza gergo.\nCome contattarti · con un tocco.\n\nIl primo schermo lavora più di tutto il resto della pagina. Merita la stessa cura.\n\n#Homepage #UX #PMI",
      "formato": "video",
      "errore": null
