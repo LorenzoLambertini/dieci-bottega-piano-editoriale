@@ -2982,7 +2982,9 @@
         "linkedin": {
           "testo": "Il 46,1% delle persone giudica la credibilità di un sito anche dal suo design. Per i siti di finanza si arriva al 54,6%. (Stanford Web Credibility Project)\n\nQuasi una persona su due decide se fidarsi prima di leggere cosa offri.\n\nIl design non è decorazione. È la prima prova di serietà.\n\n#WebDesign #Credibilità #PMI",
           "video": "media/reel/R67.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b29b7a357f52dcb11e1e3c3",
+          "programmatoIl": "2026-12-21T23:34:59.186Z"
         }
       }
     },

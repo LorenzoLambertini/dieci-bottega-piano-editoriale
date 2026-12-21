@@ -729,10 +729,10 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b2831d91ade8fa540bccd6a",
-        "dueAt": "2026-12-21T17:30:00.000Z",
+        "id": "6b29b7a357f52dcb11e1e3c3",
+        "dueAt": "2027-01-09T10:00:00.000Z",
         "sentAt": null,
-        "text": "Il 57% del tempo su una pagina si passa nella parte visibile",
+        "text": "Il 46,1% delle persone giudica la credibilità di un sito anc",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b2831d91ade8fa540bccd6a",
+        "dueAt": "2026-12-21T17:30:00.000Z",
+        "sentAt": "2026-12-21T17:32:33.434Z",
+        "text": "Il 57% del tempo su una pagina si passa nella parte visibile",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b258ee4e7c97fdf6b30140b",
         "dueAt": "2026-12-19T10:00:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6afb5e7f5c671a37dd56d560",
-        "dueAt": "2026-11-17T17:30:00.000Z",
-        "sentAt": "2026-11-17T17:32:07.104Z",
-        "text": "Quattro domande da fare oggi a chi gestisce il tuo sito:\n\n1.",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Sun, 20 Dec 2026 19:53:26 GMT 2888614",
-    "media/reel/R07.mp4": "200 Sun, 20 Dec 2026 19:53:26 GMT 3173777",
-    "index.html": "200 Sun, 20 Dec 2026 19:53:26 GMT 104461"
+    "media/reel/R02.mp4": "200 Mon, 21 Dec 2026 19:53:16 GMT 2888614",
+    "media/reel/R07.mp4": "200 Mon, 21 Dec 2026 19:53:16 GMT 3173777",
+    "index.html": "200 Mon, 21 Dec 2026 19:53:16 GMT 104461"
   }
 }

@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 21/12/2026, 14:08:28
+Ultimo controllo: 22/12/2026, 00:34:59
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -30,17 +30,16 @@ Ultimo controllo: 21/12/2026, 14:08:28
 | 2027-01-03 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | gia_in_buffer |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | programmato |
 | 2027-01-27 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | da_programmare |
-| 2026-12-21 18:30 | R88 | Prima di scorrere | da_programmare | da_programmare | programmato |
-| 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | da_programmare |
+| 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | programmato |
 | 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | da_programmare |
 | 2027-01-07 18:30 | R69 | Errori di accessibilita | da_programmare | da_programmare | programmato |
 | 2027-01-12 18:30 | R71 | La scheda Google | da_programmare | da_programmare | da_programmare |
+| 2027-01-13 18:30 | R72 | Parole chiave e AI | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 21/12/26, 18:30 · Il 57% del tempo su una pagina si passa nella parte visibile senza sco
 - 22/12/26, 18:30 · Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni m
 - 24/12/26, 18:30 · Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non ac
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
@@ -50,6 +49,7 @@ Ultimo controllo: 21/12/2026, 14:08:28
 - 03/01/27, 11:00 · Google misura l'esperienza su un sito con tre numeri, i Core Web Vital
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
 - 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
+- 09/01/27, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche

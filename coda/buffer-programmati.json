@@ -1,17 +1,6 @@
 {
   "linkedin": [
     {
-      "id": "6b2831d91ade8fa540bccd6a",
-      "dueAt": "2026-12-21T17:30:00.000Z",
-      "text": "Il 57% del tempo su una pagina si passa nella parte visibile senza scorrere. (Nielsen Norman Group)\n\nLì servono tre cose:\nChi sei · in una riga.\nCosa fai · senza gergo.\nCome contattarti · con un tocco.\n\nIl primo schermo lavora più di tutto il resto della pagina. Merita la stessa cura.\n\n#Homepage #UX #PMI",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R88.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
       "id": "6b0f24c9786142508d674f7c",
       "dueAt": "2026-12-22T17:30:00.000Z",
       "text": "Testo leggibile, bottoni grandi, niente zoom. Sono le tre condizioni minime di un sito pensato per il telefono.\n\nE non è solo una questione di comodità: Google usa la versione mobile del sito per indicizzarlo. Se da telefono il sito è una versione rimpicciolita del desktop, è quella che Google valuta.\n\nFonte: Google Search Central, mobile-first indexing\n\n#MobileFirst #UX #SEO",
