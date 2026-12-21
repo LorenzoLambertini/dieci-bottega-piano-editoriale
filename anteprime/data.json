@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T19:51+00:00",
+ "aggiornato": "2026-12-21T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -763,37 +763,6 @@
     "linkedin": {
      "stato": "da_programmare",
      "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R88",
-   "titolo": "Prima di scorrere",
-   "tipo": "reel",
-   "quando": "2026-12-21 18:30",
-   "dueAt": "2026-12-21T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R88_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R88.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Prima di scorrere, hai già deciso?\nIl 57% del tempo si passa nella parte che vedi senza scorrere (fonte: Nielsen Norman Group). Sopra la piega servono tre cose: chi sei, in una riga. Cosa fai, senza gergo. Come contattarti, con un tocco.\nIl primo schermo lavora di più.\n#homepage #ux #webdesign #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Prima di scorrere, il cliente ha già deciso.\n\nNella prima schermata del tuo sito servono tre cose: chi sei, cosa fai, come contattarti con un tocco.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Il 57% del tempo su una pagina si passa nella parte visibile senza scorrere. (Nielsen Norman Group)\n\nLì servono tre cose:\nChi sei · in una riga.\nCosa fai · senza gergo.\nCome contattarti · con un tocco.\n\nIl primo schermo lavora più di tutto il resto della pagina. Merita la stessa cura.\n\n#Homepage #UX #PMI",
      "formato": "video",
      "errore": null
     }
