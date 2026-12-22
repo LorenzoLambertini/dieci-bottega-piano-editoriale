@@ -98,6 +98,17 @@
           "tipo": "video/mp4"
         }
       ]
+    },
+    {
+      "id": "6b29b7a357f52dcb11e1e3c3",
+      "dueAt": "2027-01-09T10:00:00.000Z",
+      "text": "Il 46,1% delle persone giudica la credibilità di un sito anche dal suo design. Per i siti di finanza si arriva al 54,6%. (Stanford Web Credibility Project)\n\nQuasi una persona su due decide se fidarsi prima di leggere cosa offri.\n\nIl design non è decorazione. È la prima prova di serietà.\n\n#WebDesign #Credibilità #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R67.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
     }
   ]
 }
