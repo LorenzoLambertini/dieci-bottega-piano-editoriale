@@ -1820,8 +1820,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-12-23 18:30",
-      "dueAt": "2026-12-23T17:30:00.000Z",
+      "quando": "2027-01-27 18:30",
+      "dueAt": "2027-01-27T17:30:00.000Z",
       "nota": "Da girare: Riprese telefono in mano di sera (luce calda) + Lorenzo in camera. Due siti fittizi di fisioterapisti. Quando il video è pronto va in media/strategia/S05.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2727,8 +2727,8 @@
       "titolo": "Metterci la faccia",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2026-12-28 18:30",
-      "dueAt": "2026-12-28T17:30:00.000Z",
+      "quando": "2026-12-23 18:30",
+      "dueAt": "2026-12-23T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Foto stock o la tua faccia?\nLe foto decorative gli utenti le ignorano. Le foto di chi lavora davvero in azienda le guardano, con attenzione (fonte: Nielsen Norman Group).\nMetterci la faccia. Niente testimonial inventati.\n#fotografia #chisiamo #webdesign #pmiitaliane #bottegadigitale",
@@ -2745,7 +2745,8 @@
           "video": "media/reel/R78.mp4",
           "stato": "programmato",
           "bufferId": "6b19a6003c728527582c416f",
-          "programmatoIl": "2026-12-09T19:03:28.784Z"
+          "programmatoIl": "2026-12-09T19:03:28.784Z",
+          "daAggiornare": true
         }
       }
     },
@@ -2887,8 +2888,8 @@
       "titolo": "Come leggono il sito",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-27 18:30",
-      "dueAt": "2027-01-27T17:30:00.000Z",
+      "quando": "2027-01-13 18:30",
+      "dueAt": "2027-01-13T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Come leggono il tuo sito?\nNon leggono parola per parola. Due passate in alto, poi giù a sinistra. Le prime parole decidono quasi tutto (fonte: Nielsen Norman Group, eyetracking).\nPer questo pesiamo ogni parola. Soprattutto le prime.\n#copywriting #ux #webdesign #sitiweb #bottegadigitale",
@@ -3070,8 +3071,8 @@
       "titolo": "Parole chiave e AI",
       "formato": "Vero o falso?",
       "tipo": "reel",
-      "quando": "2027-01-13 18:30",
-      "dueAt": "2027-01-13T17:30:00.000Z",
+      "quando": "2026-12-28 18:30",
+      "dueAt": "2026-12-28T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Vero o falso: \"Ripetere le parole chiave ti fa citare dalle AI.\"\nVota nei commenti. Nel video cosa funziona davvero secondo lo studio sulla GEO, e quanto può pesare.\n#geo #seo #intelligenzaartificiale #verofalso #sitiweb",
