@@ -2744,9 +2744,8 @@
           "testo": "Foto stock o la tua faccia?\n\nGli utenti ignorano le foto decorative. Guardano con attenzione le foto di chi lavora davvero in azienda. (Nielsen Norman Group)\n\nPer una piccola impresa è il vantaggio più sottovalutato: la fiducia passa dalle persone, e le persone ce le hai già.\n\nMetterci la faccia. Niente testimonial inventati.\n\n#Fiducia #WebDesign #PMI",
           "video": "media/reel/R78.mp4",
           "stato": "programmato",
-          "bufferId": "6b19a6003c728527582c416f",
-          "programmatoIl": "2026-12-09T19:03:28.784Z",
-          "daAggiornare": true
+          "bufferId": "6b2ad4fc686d599fa8743a54",
+          "programmatoIl": "2026-12-22T19:52:29.069Z"
         }
       }
     },
@@ -3087,7 +3086,9 @@
         "linkedin": {
           "testo": "Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti, citazioni e dati: nello studio di Aggarwal et al. (KDD 2024) hanno portato fino al 40% di visibilità in più nelle risposte generate.\n\nLe vecchie scorciatoie della SEO qui non pagano. Paga la sostanza.\n\n#GEO #SEO #Contenuti",
           "video": "media/reel/R72.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b2ad4fd686d599fa8743a88",
+          "programmatoIl": "2026-12-22T19:52:29.793Z"
         }
       }
     },
