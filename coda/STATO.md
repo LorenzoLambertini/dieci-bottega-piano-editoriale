@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 22/12/2026, 20:52:29
+Ultimo controllo: 22/12/2026, 22:58:15
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,10 +40,10 @@ Ultimo controllo: 22/12/2026, 20:52:29
 
 ### linkedin
 
-- 23/12/26, 18:30 · 
+- 23/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 - 24/12/26, 18:30 · Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non ac
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
-- 28/12/26, 18:30 · 
+- 28/12/26, 18:30 · Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti,
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 03/01/27, 11:00 · Google misura l'esperienza su un sito con tre numeri, i Core Web Vital
