@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T19:52+00:00",
+ "aggiornato": "2026-12-23T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -577,37 +577,6 @@
     "linkedin": {
      "stato": "programmato",
      "testo": "Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 1987.\n\nE il registro dei domini .it è ancora oggi gestito dal CNR, a Pisa, presso l'Istituto di Informatica e Telematica.\n\nUna piccola curiosità che dice una cosa grande: l'Italia c'era fin dall'inizio. Tanti siti delle nostre imprese, invece, sono rimasti a quell'epoca.\n\n#Domini #StoriaDelWeb #Italia",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R78",
-   "titolo": "Metterci la faccia",
-   "tipo": "reel",
-   "quando": "2026-12-23 18:30",
-   "dueAt": "2026-12-23T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R78_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R78.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Foto stock o la tua faccia?\nLe foto decorative gli utenti le ignorano. Le foto di chi lavora davvero in azienda le guardano, con attenzione (fonte: Nielsen Norman Group).\nMetterci la faccia. Niente testimonial inventati.\n#fotografia #chisiamo #webdesign #pmiitaliane #bottegadigitale",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Foto stock o la tua faccia?\n\nLe persone guardano le foto di chi lavora davvero in azienda. Le foto da catalogo le saltano. Mettici la faccia.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Foto stock o la tua faccia?\n\nGli utenti ignorano le foto decorative. Guardano con attenzione le foto di chi lavora davvero in azienda. (Nielsen Norman Group)\n\nPer una piccola impresa è il vantaggio più sottovalutato: la fiducia passa dalle persone, e le persone ce le hai già.\n\nMetterci la faccia. Niente testimonial inventati.\n\n#Fiducia #WebDesign #PMI",
      "formato": "video",
      "errore": null
     }
