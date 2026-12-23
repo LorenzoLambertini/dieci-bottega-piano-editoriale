@@ -3009,7 +3009,9 @@
         "linkedin": {
           "testo": "Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50).\n\nÈ il motivo per cui una landing page funziona: una pagina, un obiettivo, un bottone. Niente menu con quindici voci, niente distrazioni.\n\nQuando l'obiettivo è farsi contattare, ogni elemento che non porta lì è un ostacolo.\n\n#LandingPage #UX #PMI",
           "video": "media/reel/R90.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b2c437f3bd26f9f13fe8a2f",
+          "programmatoIl": "2026-12-23T21:56:15.460Z"
         }
       }
     },

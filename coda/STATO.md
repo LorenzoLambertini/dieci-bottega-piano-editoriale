@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 23/12/2026, 13:25:18
+Ultimo controllo: 23/12/2026, 22:56:15
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -24,23 +24,22 @@ Ultimo controllo: 23/12/2026, 13:25:18
 | 2027-01-08 18:30 | S10 | Sito del lunedì: audit su richiesta | manca_video | manca_video | manca_video |
 | 2026-12-26 11:00 | R54 | Il primo banner | da_programmare | da_programmare | programmato |
 | 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | programmato |
-| 2026-12-23 18:30 | R78 | Metterci la faccia | da_programmare | da_programmare | programmato |
 | 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | programmato |
 | 2027-01-03 11:00 | R80 | I tre numeri di Google | da_programmare | da_programmare | gia_in_buffer |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | programmato |
 | 2027-01-13 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | da_programmare |
 | 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | programmato |
-| 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | da_programmare |
+| 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | programmato |
 | 2027-01-07 18:30 | R69 | Errori di accessibilita | da_programmare | da_programmare | programmato |
 | 2027-01-12 18:30 | R71 | La scheda Google | da_programmare | da_programmare | da_programmare |
 | 2026-12-28 18:30 | R72 | Parole chiave e AI | da_programmare | da_programmare | programmato |
 | 2027-01-15 18:30 | R76 | Form o WhatsApp | da_programmare | da_programmare | da_programmare |
+| 2027-01-16 11:00 | R77 | Quanti domini .it | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 23/12/26, 18:30 · Foto stock o la tua faccia? Gli utenti ignorano le foto decorative. Gu
 - 24/12/26, 18:30 · Il cookie wall, cioè bloccare l'accesso al sito finché l'utente non ac
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti,
@@ -50,6 +49,7 @@ Ultimo controllo: 23/12/2026, 13:25:18
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
 - 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
 - 09/01/27, 11:00 · Il 46,1% delle persone giudica la credibilità di un sito anche dal suo
+- 10/01/27, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche
