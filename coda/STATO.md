@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 24/12/2026, 20:52:15
+Ultimo controllo: 24/12/2026, 22:59:26
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 24/12/2026, 20:52:15
 
 ### linkedin
 
-- 25/12/26, 18:30 · 
+- 25/12/26, 18:30 · Il giudizio estetico su un sito si forma in 50 millisecondi, prima di 
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti,
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 

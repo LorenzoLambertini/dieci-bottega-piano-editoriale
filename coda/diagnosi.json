@@ -729,6 +729,19 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b2d77efbc1a406ff0bd4208",
+        "dueAt": "2026-12-25T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Il giudizio estetico su un sito si forma in 50 millisecondi,",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b2c437f3bd26f9f13fe8a2f",
         "dueAt": "2027-01-10T10:00:00.000Z",
         "sentAt": null,
@@ -798,19 +811,6 @@
         "dueAt": "2027-01-03T10:00:00.000Z",
         "sentAt": null,
         "text": "Google misura l'esperienza su un sito con tre numeri, i Core",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b219a6d62f2d14a9bfce114",
-        "dueAt": "2026-12-24T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Il cookie wall, cioè bloccare l'accesso al sito finché l'ute",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -892,6 +892,19 @@
         "dueAt": "2026-12-19T10:00:00.000Z",
         "sentAt": "2026-12-19T10:01:39.711Z",
         "text": "Falso. Più scelte significano più tempo per decidere: è la l",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
+        "id": "6b219a6d62f2d14a9bfce114",
+        "dueAt": "2026-12-24T17:30:00.000Z",
+        "sentAt": "2026-12-24T17:33:03.291Z",
+        "text": "Il cookie wall, cioè bloccare l'accesso al sito finché l'ute",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6b00d232d9cbb430a1029521",
-        "dueAt": "2026-12-10T17:30:00.000Z",
-        "sentAt": "2026-12-10T17:34:37.594Z",
-        "text": "Il testo grigio chiaro su fondo bianco è elegante sul monito",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Wed, 23 Dec 2026 19:53:48 GMT 2888614",
-    "media/reel/R07.mp4": "200 Wed, 23 Dec 2026 19:53:48 GMT 3173777",
-    "index.html": "200 Wed, 23 Dec 2026 19:53:48 GMT 104461"
+    "media/reel/R02.mp4": "200 Thu, 24 Dec 2026 19:53:41 GMT 2888614",
+    "media/reel/R07.mp4": "200 Thu, 24 Dec 2026 19:53:41 GMT 3173777",
+    "index.html": "200 Thu, 24 Dec 2026 19:53:35 GMT 104461"
   }
 }
