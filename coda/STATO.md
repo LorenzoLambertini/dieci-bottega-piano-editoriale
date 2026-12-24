@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 23/12/2026, 22:56:15
+Ultimo controllo: 24/12/2026, 13:34:12
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 23/12/2026, 22:56:15
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
 - 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
 - 09/01/27, 11:00 · Il 46,1% delle persone giudica la credibilità di un sito anche dal suo
-- 10/01/27, 11:00 · 
+- 10/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 
 
 ## Ultime sostituzioni automatiche
