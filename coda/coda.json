@@ -1884,8 +1884,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-25 18:30",
-      "dueAt": "2026-12-25T17:30:00.000Z",
+      "quando": "2027-01-25 18:30",
+      "dueAt": "2027-01-25T17:30:00.000Z",
       "nota": "Da girare: Animazione notifiche (possiamo farla in motion) + Lorenzo o Tommaso in camera. Quando il video è pronto va in media/strategia/S06.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -1916,6 +1916,12 @@
           "da": "2026-12-03 18:30",
           "a": "2026-12-25 18:30",
           "conContenuto": "R70"
+        },
+        {
+          "il": "2026-12-24T20:00:00Z",
+          "da": "2026-12-25 18:30",
+          "a": "2027-01-25 18:30",
+          "conContenuto": "R93"
         }
       ]
     },
@@ -3378,8 +3384,8 @@
       "titolo": "Il primo sguardo",
       "formato": "A o B?",
       "tipo": "reel",
-      "quando": "2027-01-25 18:30",
-      "dueAt": "2027-01-25T17:30:00.000Z",
+      "quando": "2026-12-25 18:30",
+      "dueAt": "2026-12-25T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Primo sguardo: quale sito di uno studio dentistico ispira fiducia? A o B nei commenti.\nOrdine, spazio, un messaggio chiaro. Nel video in quanto tempo si forma il giudizio estetico: prima ancora di leggere. Fonte: Lindgaard et al.\n#webdesign #primaimpressione #fiducia #sitiweb #pmiitaliane",
@@ -3396,7 +3402,15 @@
           "video": "media/reel/R93.mp4",
           "stato": "da_programmare"
         }
-      }
+      },
+      "sostituzioni": [
+        {
+          "il": "2026-12-24T20:00:00Z",
+          "da": "2027-01-25 18:30",
+          "a": "2026-12-25 18:30",
+          "conContenuto": "S06"
+        }
+      ]
     },
     {
       "id": "R94",
