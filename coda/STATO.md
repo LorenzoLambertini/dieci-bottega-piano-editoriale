@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 25/12/2026, 13:20:17
+Ultimo controllo: 25/12/2026, 22:57:36
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -31,7 +31,7 @@ Ultimo controllo: 25/12/2026, 13:20:17
 | 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | programmato |
 | 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | programmato |
 | 2027-01-07 18:30 | R69 | Errori di accessibilita | da_programmare | da_programmare | programmato |
-| 2027-01-12 18:30 | R71 | La scheda Google | da_programmare | da_programmare | da_programmare |
+| 2027-01-12 18:30 | R71 | La scheda Google | da_programmare | da_programmare | programmato |
 | 2026-12-28 18:30 | R72 | Parole chiave e AI | da_programmare | da_programmare | programmato |
 | 2027-01-15 18:30 | R76 | Form o WhatsApp | da_programmare | da_programmare | da_programmare |
 | 2027-01-16 11:00 | R77 | Quanti domini .it | da_programmare | da_programmare | da_programmare |
@@ -40,7 +40,6 @@ Ultimo controllo: 25/12/2026, 13:20:17
 
 ### linkedin
 
-- 25/12/26, 18:30 · Il giudizio estetico su un sito si forma in 50 millisecondi, prima di 
 - 26/12/26, 11:00 · Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44
 - 28/12/26, 18:30 · Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti,
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
@@ -50,6 +49,7 @@ Ultimo controllo: 25/12/2026, 13:20:17
 - 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
 - 09/01/27, 11:00 · Il 46,1% delle persone giudica la credibilità di un sito anche dal suo
 - 10/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
+- 12/01/27, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche
