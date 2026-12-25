@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T19:52+00:00",
+ "aggiornato": "2026-12-25T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -1145,45 +1145,6 @@
      "errore": null
     }
    }
-  },
-  {
-   "id": "R93",
-   "titolo": "Il primo sguardo",
-   "tipo": "reel",
-   "quando": "2026-12-25 18:30",
-   "dueAt": "2026-12-25T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R93_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R93.mp4",
-   "durata": 30,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Primo sguardo: quale sito di uno studio dentistico ispira fiducia? A o B nei commenti.\nOrdine, spazio, un messaggio chiaro. Nel video in quanto tempo si forma il giudizio estetico: prima ancora di leggere. Fonte: Lindgaard et al.\n#webdesign #primaimpressione #fiducia #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Primo sguardo: il sito di uno studio dentistico ordinato e chiaro, o pieno di colori e offerte? Quale ti ispira fiducia, A o B?",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "da_programmare",
-     "testo": "Il giudizio estetico su un sito si forma in 50 millisecondi, prima di leggere una sola parola. (Lindgaard et al., 2006)\n\nPer uno studio dentistico, come per ogni attività dove conta la fiducia, la scelta è chiara: ordine, spazio, un messaggio solo.\n\nI colori accesi e le offerte lampeggianti funzionano al mercato. Non quando qualcuno deve affidarti la propria salute.\n\n#WebDesign #Fiducia #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   },
-   "sostituzioni": [
-    {
-     "il": "2026-12-24T20:00:00Z",
-     "da": "2027-01-25 18:30",
-     "a": "2026-12-25 18:30",
-     "conContenuto": "S06"
-    }
-   ]
   },
   {
    "id": "R94",
