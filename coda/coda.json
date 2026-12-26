@@ -2803,9 +2803,8 @@
         "linkedin": {
           "testo": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
           "video": "media/reel/R80.mp4",
-          "stato": "programmato",
-          "bufferId": "6b258ee581f4f96425e6d595",
-          "daAggiornare": true
+          "stato": "gia_in_buffer",
+          "bufferId": "6b301ac66a8dfd2bf75da8c8"
         }
       }
     },
@@ -3019,8 +3018,8 @@
           "testo": "Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50).\n\nÈ il motivo per cui una landing page funziona: una pagina, un obiettivo, un bottone. Niente menu con quindici voci, niente distrazioni.\n\nQuando l'obiettivo è farsi contattare, ogni elemento che non porta lì è un ostacolo.\n\n#LandingPage #UX #PMI",
           "video": "media/reel/R90.mp4",
           "stato": "programmato",
-          "bufferId": "6b2c437f3bd26f9f13fe8a2f",
-          "programmatoIl": "2026-12-23T21:56:15.460Z"
+          "bufferId": "6b302994e70c382fd897df9f",
+          "programmatoIl": "2026-12-26T20:54:44.178Z"
         }
       }
     },
@@ -3073,8 +3072,8 @@
           "testo": "Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una delle prime cose che il cliente guarda su Maps prima di muoversi.\n\nE un'altra regola spesso ignorata: una sola scheda per sede. I doppioni confondono Google e creano problemi su Maps. (Google, linee guida del Profilo dell'Attività)\n\nControlla la tua scheda oggi: orari di Natale compresi.\n\n#GoogleMaps #SEOLocale #PMI",
           "video": "media/reel/R71.mp4",
           "stato": "programmato",
-          "bufferId": "6b2ee6d06a8dfd2bf7f31789",
-          "programmatoIl": "2026-12-25T21:57:36.625Z"
+          "bufferId": "6b302994eecc05c0d3ab18d9",
+          "programmatoIl": "2026-12-26T20:54:44.907Z"
         }
       }
     },
@@ -3355,7 +3354,8 @@
         "linkedin": {
           "testo": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
           "video": "media/reel/R91.mp4",
-          "stato": "da_programmare"
+          "stato": "gia_in_buffer",
+          "bufferId": "6b301ac63b7750b7ea22a516"
         }
       }
     },

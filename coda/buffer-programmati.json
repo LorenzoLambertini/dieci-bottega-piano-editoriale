@@ -1,6 +1,17 @@
 {
   "linkedin": [
     {
+      "id": "6b301ac66a8dfd2bf75da8c8",
+      "dueAt": "2026-12-27T10:00:00.000Z",
+      "text": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R80.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6b2ad4fd686d599fa8743a88",
       "dueAt": "2026-12-28T17:30:00.000Z",
       "text": "Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti, citazioni e dati: nello studio di Aggarwal et al. (KDD 2024) hanno portato fino al 40% di visibilità in più nelle risposte generate.\n\nLe vecchie scorciatoie della SEO qui non pagano. Paga la sostanza.\n\n#GEO #SEO #Contenuti",
@@ -34,12 +45,12 @@
       ]
     },
     {
-      "id": "6b258ee581f4f96425e6d595",
+      "id": "6b301ac63b7750b7ea22a516",
       "dueAt": "2027-01-03T10:00:00.000Z",
-      "text": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
+      "text": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
       "assets": [
         {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R80.mp4",
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R91.mp4",
           "tipo": "video/mp4"
         }
       ]
