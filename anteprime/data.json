@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-25T19:51+00:00",
+ "aggiornato": "2026-12-26T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
    "titolo": "Sito del lunedì: il ristorante",
    "tipo": "reel",
-   "quando": "2026-12-27 11:00",
-   "dueAt": "2026-12-27T10:00:00.000Z",
+   "quando": "2027-01-23 11:00",
+   "dueAt": "2027-01-23T10:00:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -527,37 +527,6 @@
    ]
   },
   {
-   "id": "R54",
-   "titolo": "Il primo banner",
-   "tipo": "reel",
-   "quando": "2026-12-26 11:00",
-   "dueAt": "2026-12-26T10:00:00.000Z",
-   "slide": [],
-   "poster": "img/R54_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R54.mp4",
-   "durata": 29,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Il primo banner pubblicitario della storia, 1994. Quanti lo cliccarono? Il 4%, il 14% o il 44%?\nRispondi nei commenti. Nel video la risposta, e cosa c'era scritto sopra. Avevano ragione.\n#storiadelweb #web #curiosita #marketing #bottegadigitale",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Il primo banner pubblicitario della storia, 1994. Quanti lo cliccarono? Il 4%, il 14% o il 44%?\n\nScrivi la tua. Il testo che c'era sopra è geniale.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Il primo banner pubblicitario della storia è del 1994. Lo cliccò il 44% di chi lo vide. (The Drum)\n\nIl testo diceva: \"Hai mai cliccato qui con il mouse? Lo farai.\"\n\nOggi i tassi di clic sono una frazione di allora. Non perché la pubblicità sia peggiorata, ma perché l'attenzione si è fatta preziosa. Ed è proprio per questo che un sito chiaro, veloce e onesto vale più di un banner in più.\n\n#StoriaDelWeb #Marketing #Curiosità",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R57",
    "titolo": "Il primo dominio .it",
    "tipo": "reel",
@@ -623,8 +592,8 @@
    "id": "R80",
    "titolo": "I tre numeri di Google",
    "tipo": "reel",
-   "quando": "2027-01-03 11:00",
-   "dueAt": "2027-01-03T10:00:00.000Z",
+   "quando": "2026-12-27 11:00",
+   "dueAt": "2026-12-27T10:00:00.000Z",
    "slide": [],
    "poster": "img/R80_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R80.mp4",
@@ -643,7 +612,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "gia_in_buffer",
+     "stato": "programmato",
      "testo": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
      "formato": "video",
      "errore": null
@@ -705,7 +674,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
      "formato": "video",
      "errore": null
@@ -829,7 +798,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una delle prime cose che il cliente guarda su Maps prima di muoversi.\n\nE un'altra regola spesso ignorata: una sola scheda per sede. I doppioni confondono Google e creano problemi su Maps. (Google, linee guida del Profilo dell'Attività)\n\nControlla la tua scheda oggi: orari di Natale compresi.\n\n#GoogleMaps #SEOLocale #PMI",
      "formato": "video",
      "errore": null
@@ -1088,8 +1057,8 @@
    "id": "R91",
    "titolo": "Quale checkout",
    "tipo": "reel",
-   "quando": "2027-01-23 11:00",
-   "dueAt": "2027-01-23T10:00:00.000Z",
+   "quando": "2027-01-03 11:00",
+   "dueAt": "2027-01-03T10:00:00.000Z",
    "slide": [],
    "poster": "img/R91_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R91.mp4",
