@@ -2909,7 +2909,9 @@
         "linkedin": {
           "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
           "video": "media/reel/R85.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b2fa8ccb240e18b87ea2574",
+          "programmatoIl": "2026-12-26T11:45:16.421Z"
         }
       }
     },
