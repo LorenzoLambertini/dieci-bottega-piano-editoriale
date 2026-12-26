@@ -1706,8 +1706,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Attrazione",
-      "quando": "2026-12-27 11:00",
-      "dueAt": "2026-12-27T10:00:00.000Z",
+      "quando": "2027-01-23 11:00",
+      "dueAt": "2027-01-23T10:00:00.000Z",
       "nota": "Da girare: Lorenzo in camera + registrazione schermo del sito fittizio «Osteria del Portico» (da creare, niente siti reali). Quando il video è pronto va in media/strategia/S01.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2787,8 +2787,8 @@
       "titolo": "I tre numeri di Google",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-03 11:00",
-      "dueAt": "2027-01-03T10:00:00.000Z",
+      "quando": "2026-12-27 11:00",
+      "dueAt": "2026-12-27T10:00:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Google misura il tuo sito con tre numeri.\nLCP, entro 2,5 secondi: quanto ci mette a comparire il contenuto principale. INP, entro 200 millisecondi: quanto risponde quando tocchi. CLS, entro 0,1: quanto si sposta mentre carica.\nSi chiamano Core Web Vitals. Noi li chiamiamo performance vere.\n#corewebvitals #seo #velocita #sitiweb #webdesign",
@@ -2803,8 +2803,9 @@
         "linkedin": {
           "testo": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
           "video": "media/reel/R80.mp4",
-          "stato": "gia_in_buffer",
-          "bufferId": "6b258ee581f4f96425e6d595"
+          "stato": "programmato",
+          "bufferId": "6b258ee581f4f96425e6d595",
+          "daAggiornare": true
         }
       }
     },
@@ -3338,8 +3339,8 @@
       "titolo": "Quale checkout",
       "formato": "A o B?",
       "tipo": "reel",
-      "quando": "2027-01-23 11:00",
-      "dueAt": "2027-01-23T10:00:00.000Z",
+      "quando": "2027-01-03 11:00",
+      "dueAt": "2027-01-03T10:00:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Quale checkout fa comprare? A o B nei commenti.\nCosti chiari da subito, niente sorprese. Nel video quanti abbandonano il carrello per i costi extra. Fonte: Baymard Institute.\n#ecommerce #checkout #ux #pmiitaliane #vendereonline",
