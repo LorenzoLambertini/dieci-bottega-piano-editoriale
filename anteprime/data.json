@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T19:51+00:00",
+ "aggiornato": "2026-12-27T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -589,37 +589,6 @@
    }
   },
   {
-   "id": "R80",
-   "titolo": "I tre numeri di Google",
-   "tipo": "reel",
-   "quando": "2026-12-27 11:00",
-   "dueAt": "2026-12-27T10:00:00.000Z",
-   "slide": [],
-   "poster": "img/R80_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R80.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Google misura il tuo sito con tre numeri.\nLCP, entro 2,5 secondi: quanto ci mette a comparire il contenuto principale. INP, entro 200 millisecondi: quanto risponde quando tocchi. CLS, entro 0,1: quanto si sposta mentre carica.\nSi chiamano Core Web Vitals. Noi li chiamiamo performance vere.\n#corewebvitals #seo #velocita #sitiweb #webdesign",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Google misura il tuo sito con tre numeri: quanto ci mette a comparire, quanto risponde quando tocchi, quanto si sposta mentre carica.\n\nNoi li chiamiamo performance vere.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R64",
    "titolo": "50 millisecondi",
    "tipo": "reel",
@@ -860,7 +829,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
      "formato": "video",
      "errore": null
@@ -1077,7 +1046,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "gia_in_buffer",
      "testo": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
      "formato": "video",
      "errore": null
