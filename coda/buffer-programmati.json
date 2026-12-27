@@ -1,17 +1,6 @@
 {
   "linkedin": [
     {
-      "id": "6b301ac66a8dfd2bf75da8c8",
-      "dueAt": "2026-12-27T10:00:00.000Z",
-      "text": "Google misura l'esperienza su un sito con tre numeri, i Core Web Vitals:\n\nLCP ≤ 2,5 s · quanto ci mette a comparire il contenuto principale.\nINP ≤ 200 ms · quanto risponde quando tocchi.\nCLS ≤ 0,1 · quanto si sposta mentre carica.\n\nFonte: web.dev, soglie \"buone\".\n\nSono misurati sui dispositivi reali dei visitatori. Noi li chiamiamo performance vere.\n\n#CoreWebVitals #SEO #Performance",
-      "assets": [
-        {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R80.mp4",
-          "tipo": "video/mp4"
-        }
-      ]
-    },
-    {
       "id": "6b2ad4fd686d599fa8743a88",
       "dueAt": "2026-12-28T17:30:00.000Z",
       "text": "Ripetere le parole chiave non ti fa citare dalle AI. Funzionano fonti, citazioni e dati: nello studio di Aggarwal et al. (KDD 2024) hanno portato fino al 40% di visibilità in più nelle risposte generate.\n\nLe vecchie scorciatoie della SEO qui non pagano. Paga la sostanza.\n\n#GEO #SEO #Contenuti",
@@ -89,7 +78,7 @@
       ]
     },
     {
-      "id": "6b2c437f3bd26f9f13fe8a2f",
+      "id": "6b302994e70c382fd897df9f",
       "dueAt": "2027-01-10T10:00:00.000Z",
       "text": "Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50).\n\nÈ il motivo per cui una landing page funziona: una pagina, un obiettivo, un bottone. Niente menu con quindici voci, niente distrazioni.\n\nQuando l'obiettivo è farsi contattare, ogni elemento che non porta lì è un ostacolo.\n\n#LandingPage #UX #PMI",
       "assets": [
@@ -100,7 +89,7 @@
       ]
     },
     {
-      "id": "6b2ee6d06a8dfd2bf7f31789",
+      "id": "6b302994eecc05c0d3ab18d9",
       "dueAt": "2027-01-12T17:30:00.000Z",
       "text": "Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una delle prime cose che il cliente guarda su Maps prima di muoversi.\n\nE un'altra regola spesso ignorata: una sola scheda per sede. I doppioni confondono Google e creano problemi su Maps. (Google, linee guida del Profilo dell'Attività)\n\nControlla la tua scheda oggi: orari di Natale compresi.\n\n#GoogleMaps #SEOLocale #PMI",
       "assets": [

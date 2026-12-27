@@ -3152,7 +3152,9 @@
         "linkedin": {
           "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
           "video": "media/reel/R76.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b30fc157ef1858d8511f028",
+          "programmatoIl": "2026-12-27T11:52:53.901Z"
         }
       }
     },
