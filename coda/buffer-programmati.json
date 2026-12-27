@@ -98,6 +98,17 @@
           "tipo": "video/mp4"
         }
       ]
+    },
+    {
+      "id": "6b30fc157ef1858d8511f028",
+      "dueAt": "2027-01-15T17:30:00.000Z",
+      "text": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R76.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
     }
   ]
 }

@@ -729,6 +729,19 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b30fc157ef1858d8511f028",
+        "dueAt": "2027-01-15T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei ",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b302994eecc05c0d3ab18d9",
         "dueAt": "2027-01-12T17:30:00.000Z",
         "sentAt": null,
@@ -746,19 +759,6 @@
         "dueAt": "2027-01-10T10:00:00.000Z",
         "sentAt": null,
         "text": "Più scelte, più tempo per decidere (legge di Hick-Hyman, ann",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b301ac66a8dfd2bf75da8c8",
-        "dueAt": "2026-12-27T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Google misura l'esperienza su un sito con tre numeri, i Core",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -861,6 +861,19 @@
     ],
     "sending": [],
     "sent": [
+      {
+        "id": "6b301ac66a8dfd2bf75da8c8",
+        "dueAt": "2026-12-27T10:00:00.000Z",
+        "sentAt": "2026-12-27T10:01:26.236Z",
+        "text": "Google misura l'esperienza su un sito con tre numeri, i Core",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
       {
         "id": "6b2d77efbc1a406ff0bd4208",
         "dueAt": "2026-12-25T17:30:00.000Z",
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6b034787cc364169c17e78df",
-        "dueAt": "2026-11-23T17:30:00.000Z",
-        "sentAt": "2026-11-23T17:31:45.919Z",
-        "text": "Più scelte, più tempo per decidere. La legge di Hick-Hyman è",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Sat, 26 Dec 2026 19:52:20 GMT 2888614",
-    "media/reel/R07.mp4": "200 Sat, 26 Dec 2026 19:52:20 GMT 3173777",
-    "index.html": "200 Sat, 26 Dec 2026 19:52:21 GMT 104461"
+    "media/reel/R02.mp4": "200 Sun, 27 Dec 2026 19:52:25 GMT 2888614",
+    "media/reel/R07.mp4": "200 Sun, 27 Dec 2026 19:52:31 GMT 3173777",
+    "index.html": "200 Sun, 27 Dec 2026 19:52:25 GMT 104461"
   }
 }

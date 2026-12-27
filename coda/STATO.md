@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 27/12/2026, 12:52:53
+Ultimo controllo: 27/12/2026, 22:27:02
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 27/12/2026, 12:52:53
 - 09/01/27, 11:00 · Il 46,1% delle persone giudica la credibilità di un sito anche dal suo
 - 10/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 - 12/01/27, 18:30 · Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una del
-- 15/01/27, 18:30 · 
+- 15/01/27, 18:30 · Meno passaggi, conversazione più veloce. Un modulo con sei campi chied
 
 
 ## Ultime sostituzioni automatiche
