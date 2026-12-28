@@ -1932,8 +1932,8 @@
       "tipo": "reel",
       "serie": "Strategia Reels",
       "obiettivo": "Consapevolezza",
-      "quando": "2026-12-29 18:30",
-      "dueAt": "2026-12-29T17:30:00.000Z",
+      "quando": "2027-01-16 11:00",
+      "dueAt": "2027-01-16T10:00:00.000Z",
       "nota": "Da girare: Lorenzo in camera + split screen di due siti fittizi (da creare). Niente nomi di ditte reali. Quando il video è pronto va in media/strategia/S11.mp4 e lo stato passa a da_programmare.",
       "canali": {
         "instagram": {
@@ -2893,8 +2893,8 @@
       "titolo": "Come leggono il sito",
       "formato": "Informativo",
       "tipo": "reel",
-      "quando": "2027-01-13 18:30",
-      "dueAt": "2027-01-13T17:30:00.000Z",
+      "quando": "2026-12-29 18:30",
+      "dueAt": "2026-12-29T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Come leggono il tuo sito?\nNon leggono parola per parola. Due passate in alto, poi giù a sinistra. Le prime parole decidono quasi tutto (fonte: Nielsen Norman Group, eyetracking).\nPer questo pesiamo ogni parola. Soprattutto le prime.\n#copywriting #ux #webdesign #sitiweb #bottegadigitale",
@@ -2911,7 +2911,8 @@
           "video": "media/reel/R85.mp4",
           "stato": "programmato",
           "bufferId": "6b2fa8ccb240e18b87ea2574",
-          "programmatoIl": "2026-12-26T11:45:16.421Z"
+          "programmatoIl": "2026-12-26T11:45:16.421Z",
+          "daAggiornare": true
         }
       }
     },
@@ -3163,8 +3164,8 @@
       "titolo": "Quanti domini .it",
       "formato": "Quiz",
       "tipo": "reel",
-      "quando": "2027-01-16 11:00",
-      "dueAt": "2027-01-16T10:00:00.000Z",
+      "quando": "2027-01-13 18:30",
+      "dueAt": "2027-01-13T17:30:00.000Z",
       "canali": {
         "instagram": {
           "testo": "Quanti domini .it sono registrati? 350 mila, 3,5 milioni o 35 milioni?\nRispondi nei commenti. Nel video il numero esatto e quando è stato registrato il primo. Fonte: Registro .it, CNR.\n#dominio #italia #curiosita #sitiweb #storiadelweb",
