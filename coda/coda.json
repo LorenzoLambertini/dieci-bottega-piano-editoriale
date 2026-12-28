@@ -2910,9 +2910,8 @@
           "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
           "video": "media/reel/R85.mp4",
           "stato": "programmato",
-          "bufferId": "6b2fa8ccb240e18b87ea2574",
-          "programmatoIl": "2026-12-26T11:45:16.421Z",
-          "daAggiornare": true
+          "bufferId": "6b32bde0308dc3a0c64048a5",
+          "programmatoIl": "2026-12-28T19:52:01.044Z"
         }
       }
     },
@@ -3153,9 +3152,7 @@
         "linkedin": {
           "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
           "video": "media/reel/R76.mp4",
-          "stato": "programmato",
-          "bufferId": "6b30fc157ef1858d8511f028",
-          "programmatoIl": "2026-12-27T11:52:53.901Z"
+          "stato": "da_programmare"
         }
       }
     },
@@ -3180,7 +3177,9 @@
         "linkedin": {
           "testo": "In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 2023, Registro .it).\n\nIl primo fu cnr.it, il 23 dicembre 1987.\n\nTre milioni e mezzo di indirizzi. La differenza non la fa averne uno: la fa cosa c'è quando qualcuno lo apre.\n\n#Domini #Italia #Curiosità",
           "video": "media/reel/R77.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b32bde1fc98c371424cbd26",
+          "programmatoIl": "2026-12-28T19:52:01.833Z"
         }
       }
     },
