@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T19:51+00:00",
+ "aggiornato": "2026-12-29T19:50+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -620,37 +620,6 @@
    }
   },
   {
-   "id": "R85",
-   "titolo": "Come leggono il sito",
-   "tipo": "reel",
-   "quando": "2026-12-29 18:30",
-   "dueAt": "2026-12-29T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R85_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R85.mp4",
-   "durata": 25,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Come leggono il tuo sito?\nNon leggono parola per parola. Due passate in alto, poi giù a sinistra. Le prime parole decidono quasi tutto (fonte: Nielsen Norman Group, eyetracking).\nPer questo pesiamo ogni parola. Soprattutto le prime.\n#copywriting #ux #webdesign #sitiweb #bottegadigitale",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Come leggono il tuo sito? Non parola per parola: due occhiate in alto, poi giù a sinistra.\n\nPer questo pesiamo ogni parola, soprattutto le prime.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R67",
    "titolo": "Credibilita e design",
    "tipo": "reel",
@@ -798,7 +767,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "programmato",
+     "stato": "da_programmare",
      "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
      "formato": "video",
      "errore": null
@@ -829,7 +798,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 2023, Registro .it).\n\nIl primo fu cnr.it, il 23 dicembre 1987.\n\nTre milioni e mezzo di indirizzi. La differenza non la fa averne uno: la fa cosa c'è quando qualcuno lo apre.\n\n#Domini #Italia #Curiosità",
      "formato": "video",
      "errore": null
