@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 29/12/2026, 14:39:01
+Ultimo controllo: 29/12/2026, 23:42:58
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -25,22 +25,21 @@ Ultimo controllo: 29/12/2026, 14:39:01
 | 2026-12-30 18:30 | R57 | Il primo dominio .it | da_programmare | da_programmare | programmato |
 | 2027-01-01 18:30 | R59 | Cosa significa QR | da_programmare | da_programmare | programmato |
 | 2027-01-05 18:30 | R64 | 50 millisecondi | da_programmare | da_programmare | programmato |
-| 2026-12-29 18:30 | R85 | Come leggono il sito | da_programmare | da_programmare | programmato |
 | 2027-01-09 11:00 | R67 | Credibilita e design | da_programmare | da_programmare | programmato |
 | 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | programmato |
 | 2027-01-07 18:30 | R69 | Errori di accessibilita | da_programmare | da_programmare | programmato |
 | 2027-01-12 18:30 | R71 | La scheda Google | da_programmare | da_programmare | programmato |
-| 2027-01-15 18:30 | R76 | Form o WhatsApp | da_programmare | da_programmare | da_programmare |
+| 2027-01-15 18:30 | R76 | Form o WhatsApp | da_programmare | da_programmare | programmato |
 | 2027-01-13 18:30 | R77 | Quanti domini .it | da_programmare | da_programmare | programmato |
 | 2027-01-17 11:00 | R79 | Cosa misura il CLS | da_programmare | da_programmare | da_programmare |
 | 2027-01-18 18:30 | R82 | Il primo dominio .it | da_programmare | da_programmare | da_programmare |
 | 2027-01-20 18:30 | R86 | Il dominio intestato | da_programmare | da_programmare | da_programmare |
+| 2027-01-21 18:30 | R87 | Una scheda per sede | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 29/12/26, 18:30 · Come leggono davvero un sito i tuoi clienti? Non parola per parola. Du
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 03/01/27, 11:00 · Costi chiari da subito, niente sorprese. Il 48% di chi abbandona un ca
@@ -50,6 +49,7 @@ Ultimo controllo: 29/12/2026, 14:39:01
 - 10/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 - 12/01/27, 18:30 · Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una del
 - 13/01/27, 18:30 · In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 202
+- 15/01/27, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche
