@@ -1,6 +1,17 @@
 {
   "linkedin": [
     {
+      "id": "6b32bde0308dc3a0c64048a5",
+      "dueAt": "2026-12-29T17:30:00.000Z",
+      "text": "Come leggono davvero un sito i tuoi clienti?\n\nNon parola per parola. Due passate in alto, poi giù lungo il margine sinistro. Le prime parole di ogni riga decidono quasi tutto. (Nielsen Norman Group, eyetracking)\n\nPer questo pesiamo ogni parola di un sito. Soprattutto le prime.\n\n#Copywriting #UX #WebDesign",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R85.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6b1c73422db604a508a59b80",
       "dueAt": "2026-12-30T17:30:00.000Z",
       "text": "Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 1987.\n\nE il registro dei domini .it è ancora oggi gestito dal CNR, a Pisa, presso l'Istituto di Informatica e Telematica.\n\nUna piccola curiosità che dice una cosa grande: l'Italia c'era fin dall'inizio. Tanti siti delle nostre imprese, invece, sono rimasti a quell'epoca.\n\n#Domini #StoriaDelWeb #Italia",
@@ -89,12 +100,12 @@
       ]
     },
     {
-      "id": "6b30fc157ef1858d8511f028",
-      "dueAt": "2027-01-15T17:30:00.000Z",
-      "text": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
+      "id": "6b32bde1fc98c371424cbd26",
+      "dueAt": "2027-01-13T17:30:00.000Z",
+      "text": "In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 2023, Registro .it).\n\nIl primo fu cnr.it, il 23 dicembre 1987.\n\nTre milioni e mezzo di indirizzi. La differenza non la fa averne uno: la fa cosa c'è quando qualcuno lo apre.\n\n#Domini #Italia #Curiosità",
       "assets": [
         {
-          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R76.mp4",
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R77.mp4",
           "tipo": "video/mp4"
         }
       ]

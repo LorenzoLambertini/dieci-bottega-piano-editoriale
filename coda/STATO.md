@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 28/12/2026, 20:52:01
+Ultimo controllo: 29/12/2026, 02:05:49
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 28/12/2026, 20:52:01
 
 ### linkedin
 
-- 29/12/26, 18:30 · 
+- 29/12/26, 18:30 · Come leggono davvero un sito i tuoi clienti? Non parola per parola. Du
 - 30/12/26, 18:30 · Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 03/01/27, 11:00 · Costi chiari da subito, niente sorprese. Il 48% di chi abbandona un ca
@@ -49,7 +49,7 @@ Ultimo controllo: 28/12/2026, 20:52:01
 - 09/01/27, 11:00 · Il 46,1% delle persone giudica la credibilità di un sito anche dal suo
 - 10/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 - 12/01/27, 18:30 · Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una del
-- 13/01/27, 18:30 · 
+- 13/01/27, 18:30 · In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 202
 
 
 ## Ultime sostituzioni automatiche
