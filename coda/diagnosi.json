@@ -729,8 +729,21 @@
     "needs_approval": [],
     "scheduled": [
       {
-        "id": "6b343771f825697b2278f256",
+        "id": "6b3560d0897ea29066af1cd2",
         "dueAt": "2027-01-15T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Per ogni sede è ammessa una sola scheda su Google. I doppion",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b3560cf6fcef7f14c2593eb",
+        "dueAt": "2026-12-31T17:30:00.000Z",
         "sentAt": null,
         "text": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei ",
         "channelService": "linkedin",
@@ -837,19 +850,6 @@
         "dueAt": "2027-01-01T17:30:00.000Z",
         "sentAt": null,
         "text": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b1c73422db604a508a59b80",
-        "dueAt": "2026-12-30T17:30:00.000Z",
-        "sentAt": null,
-        "text": "Il primo dominio .it della storia è cnr.it, registrato il 23",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1022,6 +1022,19 @@
         "dueAt": "2026-12-13T10:00:00.000Z",
         "sentAt": "2026-12-13T10:00:53.220Z",
         "text": "Cinque domande da fare a un'agenzia prima di firmare:\n\n1. Ch",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
+        "id": "6b1c73422db604a508a59b80",
+        "dueAt": "2026-12-30T17:30:00.000Z",
+        "sentAt": "2026-12-30T17:35:31.407Z",
+        "text": "Il primo dominio .it della storia è cnr.it, registrato il 23",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6b070252304332fdc8e04e4c",
-        "dueAt": "2026-11-25T17:30:00.000Z",
-        "sentAt": "2026-11-25T17:30:39.819Z",
-        "text": "Su Google Maps il nome dell'attività deve essere quello real",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Tue, 29 Dec 2026 19:52:07 GMT 2888614",
-    "media/reel/R07.mp4": "200 Tue, 29 Dec 2026 19:52:14 GMT 3173777",
-    "index.html": "200 Tue, 29 Dec 2026 19:52:13 GMT 104461"
+    "media/reel/R02.mp4": "200 Wed, 30 Dec 2026 19:53:47 GMT 2888614",
+    "media/reel/R07.mp4": "200 Wed, 30 Dec 2026 19:53:47 GMT 3173777",
+    "index.html": "200 Wed, 30 Dec 2026 19:53:47 GMT 104461"
   }
 }

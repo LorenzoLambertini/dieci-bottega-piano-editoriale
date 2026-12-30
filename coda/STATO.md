@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 30/12/2026, 20:51:44
+Ultimo controllo: 30/12/2026, 23:47:03
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,7 +40,7 @@ Ultimo controllo: 30/12/2026, 20:51:44
 
 ### linkedin
 
-- 31/12/26, 18:30 · 
+- 31/12/26, 18:30 · Meno passaggi, conversazione più veloce. Un modulo con sei campi chied
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 03/01/27, 11:00 · Costi chiari da subito, niente sorprese. Il 48% di chi abbandona un ca
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
@@ -49,7 +49,7 @@ Ultimo controllo: 30/12/2026, 20:51:44
 - 10/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 - 12/01/27, 18:30 · Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una del
 - 13/01/27, 18:30 · In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 202
-- 15/01/27, 18:30 · 
+- 15/01/27, 18:30 · Per ogni sede è ammessa una sola scheda su Google. I doppioni creano p
 
 
 ## Ultime sostituzioni automatiche
