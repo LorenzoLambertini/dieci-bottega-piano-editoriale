@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 29/12/2026, 23:42:58
+Ultimo controllo: 30/12/2026, 13:55:12
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 29/12/2026, 23:42:58
 - 10/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 - 12/01/27, 18:30 · Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una del
 - 13/01/27, 18:30 · In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 202
-- 15/01/27, 18:30 · 
+- 15/01/27, 18:30 · Meno passaggi, conversazione più veloce. Un modulo con sei campi chied
 
 
 ## Ultime sostituzioni automatiche
