@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T19:50+00:00",
+ "aggiornato": "2026-12-30T19:52+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -350,8 +350,8 @@
    "id": "S08",
    "titolo": "Cosa c'è in 800 €",
    "tipo": "reel",
-   "quando": "2026-12-31 18:30",
-   "dueAt": "2026-12-31T17:30:00.000Z",
+   "quando": "2027-01-21 18:30",
+   "dueAt": "2027-01-21T17:30:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -525,37 +525,6 @@
      "manuale": true
     }
    ]
-  },
-  {
-   "id": "R57",
-   "titolo": "Il primo dominio .it",
-   "tipo": "reel",
-   "quando": "2026-12-30 18:30",
-   "dueAt": "2026-12-30T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R57_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R57.mp4",
-   "durata": 29,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Il primo dominio .it della storia: quando nasce? Nel 1995, nel 1987 o nel 2001?\nRispondi nei commenti. Nel video la data, il nome del dominio e chi gestisce ancora oggi il registro del .it.\n#dominio #storiadelweb #curiosita #italia #sitiweb",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Il primo dominio .it della storia: quando nasce? Nel 1987, nel 1995 o nel 2001?\n\nScrivi la tua.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Il primo dominio .it della storia è cnr.it, registrato il 23 dicembre 1987.\n\nE il registro dei domini .it è ancora oggi gestito dal CNR, a Pisa, presso l'Istituto di Informatica e Telematica.\n\nUna piccola curiosità che dice una cosa grande: l'Italia c'era fin dall'inizio. Tanti siti delle nostre imprese, invece, sono rimasti a quell'epoca.\n\n#Domini #StoriaDelWeb #Italia",
-     "formato": "video",
-     "errore": null
-    }
-   }
   },
   {
    "id": "R59",
@@ -747,8 +716,8 @@
    "id": "R76",
    "titolo": "Form o WhatsApp",
    "tipo": "reel",
-   "quando": "2027-01-15 18:30",
-   "dueAt": "2027-01-15T17:30:00.000Z",
+   "quando": "2026-12-31 18:30",
+   "dueAt": "2026-12-31T17:30:00.000Z",
    "slide": [],
    "poster": "img/R76_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R76.mp4",
@@ -767,7 +736,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
      "formato": "video",
      "errore": null
@@ -902,8 +871,8 @@
    "id": "R87",
    "titolo": "Una scheda per sede",
    "tipo": "reel",
-   "quando": "2027-01-21 18:30",
-   "dueAt": "2027-01-21T17:30:00.000Z",
+   "quando": "2027-01-15 18:30",
+   "dueAt": "2027-01-15T17:30:00.000Z",
    "slide": [],
    "poster": "img/R87_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R87.mp4",
@@ -922,7 +891,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Per ogni sede è ammessa una sola scheda su Google. I doppioni creano problemi su Maps e possono portare alla sospensione.\n\nE il nome deve essere quello reale, senza parole chiave aggiunte. (Google, linee guida del Profilo dell'Attività)\n\nDue regole semplici che, da sole, mettono in ordine metà dei profili che vediamo.\n\n#GoogleBusiness #SEOLocale #PMI",
      "formato": "video",
      "errore": null
