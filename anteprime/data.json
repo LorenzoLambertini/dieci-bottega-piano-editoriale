@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T19:52+00:00",
+ "aggiornato": "2026-12-31T19:51+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -707,37 +707,6 @@
     "linkedin": {
      "stato": "programmato",
      "testo": "Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una delle prime cose che il cliente guarda su Maps prima di muoversi.\n\nE un'altra regola spesso ignorata: una sola scheda per sede. I doppioni confondono Google e creano problemi su Maps. (Google, linee guida del Profilo dell'Attività)\n\nControlla la tua scheda oggi: orari di Natale compresi.\n\n#GoogleMaps #SEOLocale #PMI",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
-   "id": "R76",
-   "titolo": "Form o WhatsApp",
-   "tipo": "reel",
-   "quando": "2026-12-31 18:30",
-   "dueAt": "2026-12-31T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R76_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R76.mp4",
-   "durata": 30,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "Quale contatto risponde prima: un modulo lungo o WhatsApp a un tocco? A o B nei commenti.\nMeno passaggi, conversazione più veloce. E rispondere entro un'ora cambia tutto: nel video quanto. Fonte: Harvard Business Review.\n#whatsapp #lead #ux #sitiweb #pmiitaliane",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "Per contattarti: un modulo lungo o WhatsApp a un tocco? Quale risponde prima, A o B?",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "Meno passaggi, conversazione più veloce.\n\nUn modulo con sei campi chiede al cliente di aspettare una risposta. Un bottone WhatsApp apre subito una conversazione.\n\nE la velocità conta: rispondere entro un'ora rende 7 volte più probabile qualificare il contatto. (Harvard Business Review)\n\n#WhatsApp #Lead #UX",
      "formato": "video",
      "errore": null
     }
