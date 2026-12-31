@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 31/12/2026, 14:13:33
+Ultimo controllo: 31/12/2026, 23:40:10
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -28,19 +28,18 @@ Ultimo controllo: 31/12/2026, 14:13:33
 | 2027-01-10 11:00 | R90 | Troppe scelte | da_programmare | da_programmare | programmato |
 | 2027-01-07 18:30 | R69 | Errori di accessibilita | da_programmare | da_programmare | programmato |
 | 2027-01-12 18:30 | R71 | La scheda Google | da_programmare | da_programmare | programmato |
-| 2026-12-31 18:30 | R76 | Form o WhatsApp | da_programmare | da_programmare | programmato |
 | 2027-01-13 18:30 | R77 | Quanti domini .it | da_programmare | da_programmare | programmato |
-| 2027-01-17 11:00 | R79 | Cosa misura il CLS | da_programmare | da_programmare | da_programmare |
+| 2027-01-17 11:00 | R79 | Cosa misura il CLS | da_programmare | da_programmare | programmato |
 | 2027-01-18 18:30 | R82 | Il primo dominio .it | da_programmare | da_programmare | da_programmare |
 | 2027-01-20 18:30 | R86 | Il dominio intestato | da_programmare | da_programmare | da_programmare |
 | 2027-01-15 18:30 | R87 | Una scheda per sede | da_programmare | da_programmare | programmato |
 | 2027-01-22 18:30 | R89 | Contatti senza risposta | da_programmare | da_programmare | da_programmare |
+| 2027-01-03 11:00 | R91 | Quale checkout | da_programmare | da_programmare | gia_in_buffer |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 31/12/26, 18:30 · Meno passaggi, conversazione più veloce. Un modulo con sei campi chied
 - 01/01/27, 18:30 · QR sta per Quick Response, risposta rapida. È nato nel 1994 in Giappon
 - 03/01/27, 11:00 · Costi chiari da subito, niente sorprese. Il 48% di chi abbandona un ca
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
@@ -50,6 +49,7 @@ Ultimo controllo: 31/12/2026, 14:13:33
 - 12/01/27, 18:30 · Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una del
 - 13/01/27, 18:30 · In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 202
 - 15/01/27, 18:30 · Per ogni sede è ammessa una sola scheda su Google. I doppioni creano p
+- 17/01/27, 11:00 · 
 
 
 ## Ultime sostituzioni automatiche
