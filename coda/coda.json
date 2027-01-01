@@ -3026,9 +3026,8 @@
           "testo": "Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50).\n\nÈ il motivo per cui una landing page funziona: una pagina, un obiettivo, un bottone. Niente menu con quindici voci, niente distrazioni.\n\nQuando l'obiettivo è farsi contattare, ogni elemento che non porta lì è un ostacolo.\n\n#LandingPage #UX #PMI",
           "video": "media/reel/R90.mp4",
           "stato": "programmato",
-          "bufferId": "6b302994e70c382fd897df9f",
-          "programmatoIl": "2026-12-26T20:54:44.178Z",
-          "daAggiornare": true
+          "bufferId": "6b3803dbbb0f54f22d9da503",
+          "programmatoIl": "2027-01-01T19:51:55.601Z"
         }
       },
       "sostituzioni": [
@@ -3250,7 +3249,9 @@
         "linkedin": {
           "testo": "Vero: il primo dominio .it è cnr.it, registrato il 23 dicembre 1987. (CNR)\n\nQuasi quarant'anni di web italiano. E una regola che vale ancora oggi: il dominio è la tua casa online, e va intestato a te.\n\n#Domini #StoriaDelWeb #Italia",
           "video": "media/reel/R82.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b3803dc5871fb99d598e213",
+          "programmatoIl": "2027-01-01T19:51:56.500Z"
         }
       }
     },
@@ -3379,9 +3380,9 @@
         "linkedin": {
           "testo": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
           "video": "media/reel/R91.mp4",
-          "stato": "gia_in_buffer",
-          "bufferId": "6b301ac63b7750b7ea22a516",
-          "daAggiornare": true
+          "stato": "programmato",
+          "bufferId": "6b3803da5491fab35052f125",
+          "programmatoIl": "2027-01-01T19:51:54.524Z"
         }
       },
       "sostituzioni": [
