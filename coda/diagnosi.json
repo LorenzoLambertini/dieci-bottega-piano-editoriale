@@ -729,6 +729,45 @@
     "needs_approval": [],
     "scheduled": [
       {
+        "id": "6b3803dc5871fb99d598e213",
+        "dueAt": "2027-01-18T17:30:00.000Z",
+        "sentAt": null,
+        "text": "Vero: il primo dominio .it è cnr.it, registrato il 23 dicemb",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b3803dbbb0f54f22d9da503",
+        "dueAt": "2027-01-03T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Più scelte, più tempo per decidere (legge di Hick-Hyman, ann",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
+        "id": "6b3803da5491fab35052f125",
+        "dueAt": "2027-01-02T10:00:00.000Z",
+        "sentAt": null,
+        "text": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abba",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "scheduled",
+        "via": "buffer"
+      },
+      {
         "id": "6b36d9c95871fb99d51cddfe",
         "dueAt": "2027-01-17T10:00:00.000Z",
         "sentAt": null,
@@ -781,32 +820,6 @@
         "via": "buffer"
       },
       {
-        "id": "6b302994e70c382fd897df9f",
-        "dueAt": "2027-01-10T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Più scelte, più tempo per decidere (legge di Hick-Hyman, ann",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b301ac63b7750b7ea22a516",
-        "dueAt": "2027-01-03T10:00:00.000Z",
-        "sentAt": null,
-        "text": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abba",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
         "id": "6b29b7a357f52dcb11e1e3c3",
         "dueAt": "2027-01-09T10:00:00.000Z",
         "sentAt": null,
@@ -837,19 +850,6 @@
         "dueAt": "2027-01-05T17:30:00.000Z",
         "sentAt": null,
         "text": "Bastano 50 millisecondi per farsi un'opinione su un sito. Me",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "scheduled",
-        "via": "buffer"
-      },
-      {
-        "id": "6b2072dc8f61f5c2da3a79fc",
-        "dueAt": "2027-01-01T17:30:00.000Z",
-        "sentAt": null,
-        "text": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -983,6 +983,19 @@
         "dueAt": "2026-12-16T17:30:00.000Z",
         "sentAt": "2026-12-16T17:31:59.015Z",
         "text": "Rispondere alle recensioni su Google mostra ai potenziali cl",
+        "channelService": "linkedin",
+        "error": null,
+        "notificationStatus": null,
+        "schedulingType": "automatic",
+        "shareMode": "customScheduled",
+        "status": "sent",
+        "via": "buffer"
+      },
+      {
+        "id": "6b2072dc8f61f5c2da3a79fc",
+        "dueAt": "2027-01-01T17:30:00.000Z",
+        "sentAt": "2027-01-01T17:34:19.565Z",
+        "text": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994",
         "channelService": "linkedin",
         "error": null,
         "notificationStatus": null,
@@ -1237,26 +1250,13 @@
         "shareMode": "customScheduled",
         "status": "sent",
         "via": "buffer"
-      },
-      {
-        "id": "6b088d80f0a96d0f2186ec78",
-        "dueAt": "2026-11-27T17:30:00.000Z",
-        "sentAt": "2026-11-27T17:31:01.300Z",
-        "text": "Perché un sito dovrebbe richiedere tre mesi?\n\nSpesso il temp",
-        "channelService": "linkedin",
-        "error": null,
-        "notificationStatus": null,
-        "schedulingType": "automatic",
-        "shareMode": "customScheduled",
-        "status": "sent",
-        "via": "buffer"
       }
     ]
   },
   "link": {
     "media/reel/R06b.mp4": "404  5254",
-    "media/reel/R02.mp4": "200 Thu, 31 Dec 2026 19:52:43 GMT 2888614",
-    "media/reel/R07.mp4": "200 Thu, 31 Dec 2026 19:52:38 GMT 3173777",
-    "index.html": "200 Thu, 31 Dec 2026 19:52:38 GMT 104461"
+    "media/reel/R02.mp4": "200 Fri, 01 Jan 2027 19:54:01 GMT 2888614",
+    "media/reel/R07.mp4": "200 Fri, 01 Jan 2027 19:54:02 GMT 3173777",
+    "index.html": "200 Fri, 01 Jan 2027 19:54:01 GMT 104461"
   }
 }

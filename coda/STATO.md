@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 01/01/2027, 20:51:56
+Ultimo controllo: 01/01/2027, 23:45:25
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -40,8 +40,8 @@ Ultimo controllo: 01/01/2027, 20:51:56
 
 ### linkedin
 
-- 02/01/27, 11:00 · 
-- 03/01/27, 11:00 · 
+- 02/01/27, 11:00 · Costi chiari da subito, niente sorprese. Il 48% di chi abbandona un ca
+- 03/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
 - 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
 - 09/01/27, 11:00 · Il 46,1% delle persone giudica la credibilità di un sito anche dal suo
@@ -49,7 +49,7 @@ Ultimo controllo: 01/01/2027, 20:51:56
 - 13/01/27, 18:30 · In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 202
 - 15/01/27, 18:30 · Per ogni sede è ammessa una sola scheda su Google. I doppioni creano p
 - 17/01/27, 11:00 · CLS, Cumulative Layout Shift, misura quanto la pagina si sposta mentre
-- 18/01/27, 18:30 · 
+- 18/01/27, 18:30 · Vero: il primo dominio .it è cnr.it, registrato il 23 dicembre 1987. (
 
 
 ## Ultime sostituzioni automatiche

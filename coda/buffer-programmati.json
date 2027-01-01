@@ -1,6 +1,28 @@
 {
   "linkedin": [
     {
+      "id": "6b3803da5491fab35052f125",
+      "dueAt": "2027-01-02T10:00:00.000Z",
+      "text": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R91.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b3803dbbb0f54f22d9da503",
+      "dueAt": "2027-01-03T10:00:00.000Z",
+      "text": "Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50).\n\nÈ il motivo per cui una landing page funziona: una pagina, un obiettivo, un bottone. Niente menu con quindici voci, niente distrazioni.\n\nQuando l'obiettivo è farsi contattare, ogni elemento che non porta lì è un ostacolo.\n\n#LandingPage #UX #PMI",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R90.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
       "id": "6b25a110a59049041a60182b",
       "dueAt": "2027-01-05T17:30:00.000Z",
       "text": "Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un battito di ciglia.\n\nE dopo mezzo secondo quel giudizio resta quasi uguale. (Lindgaard et al., 2006)\n\nVuol dire che la prima impressione non la fanno i testi, che nessuno ha ancora letto. La fanno ordine, spazio, colori, qualità delle immagini.\n\n#PrimaImpressione #WebDesign #UX",
@@ -73,6 +95,17 @@
       "assets": [
         {
           "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R79.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "6b3803dc5871fb99d598e213",
+      "dueAt": "2027-01-18T17:30:00.000Z",
+      "text": "Vero: il primo dominio .it è cnr.it, registrato il 23 dicembre 1987. (CNR)\n\nQuasi quarant'anni di web italiano. E una regola che vale ancora oggi: il dominio è la tua casa online, e va intestato a te.\n\n#Domini #StoriaDelWeb #Italia",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R82.mp4",
           "tipo": "video/mp4"
         }
       ]
