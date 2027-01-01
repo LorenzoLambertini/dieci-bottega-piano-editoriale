@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 31/12/2026, 23:40:10
+Ultimo controllo: 01/01/2027, 14:45:05
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -49,7 +49,7 @@ Ultimo controllo: 31/12/2026, 23:40:10
 - 12/01/27, 18:30 · Orari aggiornati, anche quelli stagionali. Sembra banale, ma è una del
 - 13/01/27, 18:30 · In Italia ci sono 3.504.320 domini .it registrati (dato di ottobre 202
 - 15/01/27, 18:30 · Per ogni sede è ammessa una sola scheda su Google. I doppioni creano p
-- 17/01/27, 11:00 · 
+- 17/01/27, 11:00 · CLS, Cumulative Layout Shift, misura quanto la pagina si sposta mentre
 
 
 ## Ultime sostituzioni automatiche

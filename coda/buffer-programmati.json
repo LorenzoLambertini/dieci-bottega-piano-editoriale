@@ -98,6 +98,17 @@
           "tipo": "video/mp4"
         }
       ]
+    },
+    {
+      "id": "6b36d9c95871fb99d51cddfe",
+      "dueAt": "2027-01-17T10:00:00.000Z",
+      "text": "CLS, Cumulative Layout Shift, misura quanto la pagina si sposta mentre carica. Un valore buono è entro 0,1. (web.dev, Core Web Vitals)\n\nÈ la metrica che spiega il bottone che \"scappa\" sotto il dito. Si sistema quasi sempre con dimensioni fisse per immagini, banner e caratteri.\n\n#CoreWebVitals #UX #Performance",
+      "assets": [
+        {
+          "src": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R79.mp4",
+          "tipo": "video/mp4"
+        }
+      ]
     }
   ]
 }
