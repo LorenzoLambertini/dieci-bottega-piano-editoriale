@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T19:51+00:00",
+ "aggiornato": "2027-01-01T19:52+00:00",
  "contenuti": [
   {
    "id": "S01",
@@ -421,8 +421,8 @@
    "id": "S12",
    "titolo": "10 giorni in 40 secondi",
    "tipo": "reel",
-   "quando": "2027-01-02 11:00",
-   "dueAt": "2027-01-02T10:00:00.000Z",
+   "quando": "2027-01-30 11:00",
+   "dueAt": "2027-01-30T10:00:00.000Z",
    "slide": [],
    "poster": null,
    "video": null,
@@ -446,7 +446,15 @@
      "formato": "video",
      "errore": null
     }
-   }
+   },
+   "sostituzioni": [
+    {
+     "il": "2027-01-01T20:00:00.000Z",
+     "da": "2027-01-02 11:00",
+     "a": "2027-01-30 11:00",
+     "conContenuto": "manuale"
+    }
+   ]
   },
   {
    "id": "S02",
@@ -527,37 +535,6 @@
    ]
   },
   {
-   "id": "R59",
-   "titolo": "Cosa significa QR",
-   "tipo": "reel",
-   "quando": "2027-01-01 18:30",
-   "dueAt": "2027-01-01T17:30:00.000Z",
-   "slide": [],
-   "poster": "img/R59_poster.jpg",
-   "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R59.mp4",
-   "durata": 29,
-   "canali": {
-    "instagram": {
-     "stato": "da_programmare",
-     "testo": "QR code: cosa significa QR? Quick Response, Quality Ranking o Quick Read?\nRispondi nei commenti. Nel video la risposta e per cosa è nato, nel 1994. Non te lo aspetti.\n#qrcode #curiosita #storiadeltech #pmiitaliane #bottegadigitale",
-     "formato": "video",
-     "errore": null
-    },
-    "facebook": {
-     "stato": "da_programmare",
-     "testo": "QR code: cosa vuol dire QR? Quick Response, Quality Ranking o Quick Read?\n\nScrivi la tua. E per cosa è nato, nel 1994, non te lo aspetti.",
-     "formato": "video",
-     "errore": null
-    },
-    "linkedin": {
-     "stato": "programmato",
-     "testo": "QR sta per Quick Response, risposta rapida.\n\nÈ nato nel 1994 in Giappone per un motivo molto concreto: tracciare i ricambi delle auto in fabbrica. (Denso Wave)\n\nOggi è sui menu dei ristoranti e sui biglietti da visita. Un buon promemoria: gli strumenti che durano nascono quasi sempre per risolvere un problema pratico, non per stupire.\n\n#QRCode #Curiosità #Innovazione",
-     "formato": "video",
-     "errore": null
-    }
-   }
-  },
-  {
    "id": "R64",
    "titolo": "50 millisecondi",
    "tipo": "reel",
@@ -623,8 +600,8 @@
    "id": "R90",
    "titolo": "Troppe scelte",
    "tipo": "reel",
-   "quando": "2027-01-10 11:00",
-   "dueAt": "2027-01-10T10:00:00.000Z",
+   "quando": "2027-01-03 11:00",
+   "dueAt": "2027-01-03T10:00:00.000Z",
    "slide": [],
    "poster": "img/R90_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R90.mp4",
@@ -648,7 +625,15 @@
      "formato": "video",
      "errore": null
     }
-   }
+   },
+   "sostituzioni": [
+    {
+     "il": "2027-01-01T20:00:00.000Z",
+     "da": "2027-01-10 11:00",
+     "a": "2027-01-03 11:00",
+     "conContenuto": "manuale"
+    }
+   ]
   },
   {
    "id": "R69",
@@ -767,7 +752,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "CLS, Cumulative Layout Shift, misura quanto la pagina si sposta mentre carica. Un valore buono è entro 0,1. (web.dev, Core Web Vitals)\n\nÈ la metrica che spiega il bottone che \"scappa\" sotto il dito. Si sistema quasi sempre con dimensioni fisse per immagini, banner e caratteri.\n\n#CoreWebVitals #UX #Performance",
      "formato": "video",
      "errore": null
@@ -798,7 +783,7 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "da_programmare",
+     "stato": "programmato",
      "testo": "Vero: il primo dominio .it è cnr.it, registrato il 23 dicembre 1987. (CNR)\n\nQuasi quarant'anni di web italiano. E una regola che vale ancora oggi: il dominio è la tua casa online, e va intestato a te.\n\n#Domini #StoriaDelWeb #Italia",
      "formato": "video",
      "errore": null
@@ -902,8 +887,8 @@
    "id": "R91",
    "titolo": "Quale checkout",
    "tipo": "reel",
-   "quando": "2027-01-03 11:00",
-   "dueAt": "2027-01-03T10:00:00.000Z",
+   "quando": "2027-01-02 11:00",
+   "dueAt": "2027-01-02T10:00:00.000Z",
    "slide": [],
    "poster": "img/R91_poster.jpg",
    "video": "https://lorenzolambertini.github.io/dieci-bottega-piano-editoriale/media/reel/R91.mp4",
@@ -922,12 +907,20 @@
      "errore": null
     },
     "linkedin": {
-     "stato": "gia_in_buffer",
+     "stato": "programmato",
      "testo": "Costi chiari da subito, niente sorprese.\n\nIl 48% di chi abbandona un carrello lo fa per costi extra troppo alti: spedizione, tasse, commissioni. (Baymard Institute)\n\nUn checkout che mostra il totale reale fin dall'inizio vende di più di uno che lo nasconde fino all'ultimo clic.\n\n#Ecommerce #Checkout #UX",
      "formato": "video",
      "errore": null
     }
-   }
+   },
+   "sostituzioni": [
+    {
+     "il": "2027-01-01T20:00:00.000Z",
+     "da": "2027-01-03 11:00",
+     "a": "2027-01-02 11:00",
+     "conContenuto": "manuale"
+    }
+   ]
   },
   {
    "id": "R92",
