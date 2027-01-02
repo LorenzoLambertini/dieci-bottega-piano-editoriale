@@ -3303,7 +3303,9 @@
         "linkedin": {
           "testo": "Il dominio del tuo sito a chi è intestato?\n\nSe è intestato all'agenzia, cambiare fornitore diventa difficile: il tuo indirizzo, le tue email, il tuo posizionamento su Google dipendono da qualcun altro.\n\nIl dominio va intestato a te. È la prima cosa che controlliamo, e la prima che consegniamo.\n\n#Dominio #Trasparenza #PMI",
           "video": "media/reel/R86.mp4",
-          "stato": "da_programmare"
+          "stato": "programmato",
+          "bufferId": "6b38ebb94ded4d9c9181adb1",
+          "programmatoIl": "2027-01-02T12:21:13.630Z"
         }
       }
     },

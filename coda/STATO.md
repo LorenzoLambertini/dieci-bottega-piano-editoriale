@@ -1,6 +1,6 @@
 # Stato coda social
 
-Ultimo controllo: 01/01/2027, 23:45:25
+Ultimo controllo: 02/01/2027, 13:21:13
 
 | Canale | Programmati su Buffer | Slot liberi |
 |---|---|---|
@@ -30,17 +30,16 @@ Ultimo controllo: 01/01/2027, 23:45:25
 | 2027-01-13 18:30 | R77 | Quanti domini .it | da_programmare | da_programmare | programmato |
 | 2027-01-17 11:00 | R79 | Cosa misura il CLS | da_programmare | da_programmare | programmato |
 | 2027-01-18 18:30 | R82 | Il primo dominio .it | da_programmare | da_programmare | programmato |
-| 2027-01-20 18:30 | R86 | Il dominio intestato | da_programmare | da_programmare | da_programmare |
+| 2027-01-20 18:30 | R86 | Il dominio intestato | da_programmare | da_programmare | programmato |
 | 2027-01-15 18:30 | R87 | Una scheda per sede | da_programmare | da_programmare | programmato |
 | 2027-01-22 18:30 | R89 | Contatti senza risposta | da_programmare | da_programmare | da_programmare |
-| 2027-01-02 11:00 | R91 | Quale checkout | da_programmare | da_programmare | programmato |
 | 2027-01-24 11:00 | R92 | Risposte alle recensioni | da_programmare | da_programmare | da_programmare |
+| 2027-01-26 18:30 | R94 | Il testo alternativo | da_programmare | da_programmare | da_programmare |
 
 ## Cosa c'è su Buffer adesso
 
 ### linkedin
 
-- 02/01/27, 11:00 · Costi chiari da subito, niente sorprese. Il 48% di chi abbandona un ca
 - 03/01/27, 11:00 · Più scelte, più tempo per decidere (legge di Hick-Hyman, anni '50). È 
 - 05/01/27, 18:30 · Bastano 50 millisecondi per farsi un'opinione su un sito. Meno di un b
 - 07/01/27, 18:30 · Il 95,9% delle home page del milione di siti più visitati al mondo ha 
@@ -50,6 +49,7 @@ Ultimo controllo: 01/01/2027, 23:45:25
 - 15/01/27, 18:30 · Per ogni sede è ammessa una sola scheda su Google. I doppioni creano p
 - 17/01/27, 11:00 · CLS, Cumulative Layout Shift, misura quanto la pagina si sposta mentre
 - 18/01/27, 18:30 · Vero: il primo dominio .it è cnr.it, registrato il 23 dicembre 1987. (
+- 20/01/27, 18:30 · 
 
 
 ## Ultime sostituzioni automatiche
